@@ -1,0 +1,235 @@
+codigo_dane,municipio,columna,fila_excel_original,valor_original,valor_verificado,tipo
+23464,Momil,acuerdo,20,Acuerdo No 20,Acuerdo No. 020 de 2020,Valor distinto
+23464,Momil,ubicacion__art,20,4,"Artículo 4 (Principios del sistema tributario municipal), con complementos en Art. 2 y Art. 6",Valor distinto
+23464,Momil,principios_tributarios__autonomia,20,No,Si,Valor distinto
+23464,Momil,principios_tributarios__buena_fe,20,No,Si,Valor distinto
+23464,Momil,principios_tributarios__celeridad,20,No,Si,Valor distinto
+23464,Momil,principios_tributarios__certeza_juridica,20,No,Si,Valor distinto
+23464,Momil,principios_tributarios__competencia_material,20,No,Si,Valor distinto
+23464,Momil,principios_tributarios__contradiccion,20,No,Si,Valor distinto
+23464,Momil,principios_tributarios__deber_de_contribuir,20,No,Si,Valor distinto
+23464,Momil,principios_tributarios__eficiencia,20,No,Si,Valor distinto
+23464,Momil,principios_tributarios__equidad,20,No,Si,Valor distinto
+23464,Momil,principios_tributarios__generalidad,20,No,Si,Valor distinto
+23464,Momil,principios_tributarios__irretroactividad,20,No,Si,Valor distinto
+23464,Momil,principios_tributarios__justicia,20,No,Si,Valor distinto
+23464,Momil,principios_tributarios__practicabilidad,20,Si,No,Valor distinto
+23464,Momil,principios_tributarios__predeterminacion_de_los_tributos,20,Si,No,Valor distinto
+23464,Momil,principios_tributarios__publicidad,20,No,Si,Valor distinto
+23464,Momil,principios_tributarios__suficiencia,20,No,Si,Valor distinto
+23464,Momil,principios_tributarios__universalidad,20,No,Si,Valor distinto
+23464,Momil,principios_tributarios__otros,20,No,Si,Valor distinto
+23464,Momil,principios_tributarios__cuales,20,,"Solidaridad (Art. 52), Aplicación de principios e integración normativa (Art. 4), Cobertura, Eficiencia energética, Eficiencia económica, Consecutividad, Estabilidad jurídica, Lesividad (mencionado en Art. 338 Parágrafo 1, aunque no forma parte de la lista de 41 principios solicitada), Moralidad (Art. 362), Colaboración entre entidades públicas (Art. 410), Sana crítica, presunción de veracidad, contradicción de la prueba",Faltante en la original
+23068,Ayapel,acuerdo,21,Acuerdo No 007,Acuerdo No. 007 de 2018,Valor distinto
+23068,Ayapel,ubicacion__art,21,5,Artículo 5 (Principios del Sistema Tributario) y Artículo 80 (Principios rectores del tributo de Alumbrado Público),Valor distinto
+23068,Ayapel,ubicacion__pag,21,2,Página 2 y Página 27,Valor distinto
+23068,Ayapel,principios_tributarios__autonomia,21,No,Si,Valor distinto
+23068,Ayapel,principios_tributarios__contradiccion,21,No,Si,Valor distinto
+23068,Ayapel,principios_tributarios__deber_de_contribuir,21,No,Si,Valor distinto
+23068,Ayapel,principios_tributarios__debido_proceso,21,No,Si,Valor distinto
+23068,Ayapel,principios_tributarios__irretroactividad,21,No,Si,Valor distinto
+23068,Ayapel,principios_tributarios__justicia,21,No,Si,Valor distinto
+23068,Ayapel,principios_tributarios__publicidad,21,No,Si,Valor distinto
+23068,Ayapel,principios_tributarios__suficiencia,21,No,Si,Valor distinto
+23068,Ayapel,principios_tributarios__otros,21,No,Si,Valor distinto
+23068,Ayapel,principios_tributarios__cuales,21,,"Estabilidad Jurídica (Art. 80.4, aplicable al impuesto de Alumbrado Público)",Faltante en la original
+23168,Chima,acuerdo,22,Acuerdo No 009 ,Acuerdo Municipal No 009 de 2022,Valor distinto
+23168,Chima,ubicacion__art,22,3,Art. 3 (Principios del Sistema Tributario) y Art. 338 (Principios de las actuaciones administrativas),Valor distinto
+23168,Chima,ubicacion__pag,22,2,2 y 148,Valor distinto
+23168,Chima,principios_tributarios__buena_fe,22,No,Si,Valor distinto
+23168,Chima,principios_tributarios__celeridad,22,No,Si,Valor distinto
+23168,Chima,principios_tributarios__contradiccion,22,No,Si,Valor distinto
+23168,Chima,principios_tributarios__deber_de_contribuir,22,No,Si,Valor distinto
+23168,Chima,principios_tributarios__debido_proceso,22,No,Si,Valor distinto
+23168,Chima,principios_tributarios__economia,22,No,Si,Valor distinto
+23168,Chima,principios_tributarios__eficacia,22,No,Si,Valor distinto
+23168,Chima,principios_tributarios__favorabilidad,22,No,Si,Valor distinto
+23168,Chima,principios_tributarios__gradualidad,22,No,Si,Valor distinto
+23168,Chima,principios_tributarios__igualdad,22,No,Si,Valor distinto
+23168,Chima,principios_tributarios__imparcialidad,22,No,Si,Valor distinto
+23168,Chima,principios_tributarios__irretroactividad,22,No,Si,Valor distinto
+23168,Chima,principios_tributarios__lesividad,22,No,Si,Valor distinto
+23168,Chima,principios_tributarios__proporcionalidad,22,No,Si,Valor distinto
+23168,Chima,principios_tributarios__proteccion_a_las_rentas,22,No,Si,Valor distinto
+23168,Chima,principios_tributarios__publicidad,22,No,Si,Valor distinto
+23168,Chima,principios_tributarios__transparencia,22,No,Si,Valor distinto
+23168,Chima,principios_tributarios__otros,22,No,Si,Valor distinto
+23168,Chima,principios_tributarios__cuales,22,,"Moralidad, Participación, Coordinación (Art. 338)",Faltante en la original
+23079,Buenavista,acuerdo,25,Acuerdo No 03,Acuerdo N° 015 de 2017,Valor distinto
+23079,Buenavista,anio_actualizacion,25,2021,2017,Valor distinto
+23079,Buenavista,ubicacion__art,25,3,"Art. 3 (Principios generales de la tributación), complementado por Art. 4 (Legalidad) y Art. 5 (Autonomía)",Valor distinto
+23079,Buenavista,ubicacion__pag,25,10,10-11,Valor distinto
+23079,Buenavista,principios_tributarios__autonomia,25,No,Si,Valor distinto
+23079,Buenavista,principios_tributarios__irretroactividad,25,No,Si,Valor distinto
+23079,Buenavista,principios_tributarios__justicia,25,No,Si,Valor distinto
+23079,Buenavista,principios_tributarios__legalidad,25,No,Si,Valor distinto
+23182,Chinu,acuerdo,26,Acuerdo No 017,Acuerdo N° 017 de 2020,Valor distinto
+23182,Chinu,anio_actualizacion,26,2022,2020,Valor distinto
+23182,Chinu,ubicacion__art,26,5,Artículo 5 y Artículo 8 (Principios del Sistema Tributario); complementado con Artículo 304 (Principios del procedimiento tributario),Valor distinto
+23182,Chinu,ubicacion__pag,26,3,3-5 (y 108 para Art. 304),Valor distinto
+23182,Chinu,principios_tributarios__buena_fe,26,No,Si,Valor distinto
+23182,Chinu,principios_tributarios__celeridad,26,No,Si,Valor distinto
+23182,Chinu,principios_tributarios__competencia_material,26,No,Si,Valor distinto
+23182,Chinu,principios_tributarios__contradiccion,26,No,Si,Valor distinto
+23182,Chinu,principios_tributarios__control_jurisdiccional,26,No,Si,Valor distinto
+23182,Chinu,principios_tributarios__deber_de_contribuir,26,No,Si,Valor distinto
+23182,Chinu,principios_tributarios__debido_proceso,26,No,Si,Valor distinto
+23182,Chinu,principios_tributarios__economia,26,No,Si,Valor distinto
+23182,Chinu,principios_tributarios__eficacia,26,No,Si,Valor distinto
+23182,Chinu,principios_tributarios__igualdad,26,No,Si,Valor distinto
+23182,Chinu,principios_tributarios__imparcialidad,26,No,Si,Valor distinto
+23182,Chinu,principios_tributarios__irretroactividad,26,No,Si,Valor distinto
+23182,Chinu,principios_tributarios__jerarquia_de_las_normas,26,No,Si,Valor distinto
+23182,Chinu,principios_tributarios__justicia,26,No,Si,Valor distinto
+23182,Chinu,principios_tributarios__legalidad,26,No,Si,Valor distinto
+23182,Chinu,principios_tributarios__proteccion_a_las_rentas,26,No,Si,Valor distinto
+23182,Chinu,principios_tributarios__publicidad,26,No,Si,Valor distinto
+23182,Chinu,principios_tributarios__representacion_popular,26,No,Si,Valor distinto
+23182,Chinu,principios_tributarios__respecto_por_los_derechos_fundamentales,26,No,Si,Valor distinto
+23182,Chinu,principios_tributarios__responsabilidad_del_estado,26,No,Si,Valor distinto
+23182,Chinu,principios_tributarios__unidad_de_presupuesto,26,No,Si,Valor distinto
+23090,Canalete,acuerdo,29,No lo refleja el acuerdo,Acuerdo No. 007 de 15 de junio de 2023,Valor distinto
+23090,Canalete,anio_actualizacion,29,2009,2023,Valor distinto
+23090,Canalete,ubicacion__art,29,2,Artículo 2 (Principios del sistema tributario),Valor distinto
+23090,Canalete,ubicacion__pag,29,1,7,Valor distinto
+23090,Canalete,principios_tributarios__contradiccion,29,No,Si,Valor distinto
+23090,Canalete,principios_tributarios__favorabilidad,29,No,Si,Valor distinto
+23090,Canalete,principios_tributarios__gradualidad,29,Si,No,Valor distinto
+23090,Canalete,principios_tributarios__justicia,29,No,Si,Valor distinto
+23090,Canalete,principios_tributarios__legalidad,29,Si,No,Valor distinto
+23090,Canalete,principios_tributarios__lesividad,29,No,Si,Valor distinto
+23090,Canalete,principios_tributarios__neutralidad,29,Si,No,Valor distinto
+23090,Canalete,principios_tributarios__publicidad,29,No,Si,Valor distinto
+23162,Cerete,acuerdo,30,Acuerdo No 017,"ACUERDO No. 017 (Diciembre 3 de 2017) - Por el cual se adopta el Estatuto de Rentas del Municipio de Cereté, Departamento de Córdoba",Valor distinto
+23162,Cerete,ubicacion__art,30,2,"Artículo 2. Principios del Sistema Tributario (desarrollado en numerales 1 a 14, páginas 2 a 5)",Valor distinto
+23162,Cerete,ubicacion__pag,30,2,2-5,Valor distinto
+23162,Cerete,principios_tributarios__celeridad,30,No,Si,Valor distinto
+23162,Cerete,principios_tributarios__contradiccion,30,No,Si,Valor distinto
+23162,Cerete,principios_tributarios__debido_proceso,30,No,Si,Valor distinto
+23162,Cerete,principios_tributarios__economia,30,No,Si,Valor distinto
+23162,Cerete,principios_tributarios__imparcialidad,30,No,Si,Valor distinto
+23162,Cerete,principios_tributarios__justicia,30,No,Si,Valor distinto
+23162,Cerete,principios_tributarios__lesividad,30,No,Si,Valor distinto
+23162,Cerete,principios_tributarios__publicidad,30,No,Si,Valor distinto
+23162,Cerete,principios_tributarios__transparencia,30,No,Si,Valor distinto
+23189,Ciénaga de Oro,acuerdo,31,Acuerdo No 30,Acuerdo N° 030 de Diciembre 21 de 2017,Valor distinto
+23189,Ciénaga de Oro,ubicacion__art,31,4,Artículo 4 (Principios del sistema tributario),Valor distinto
+23189,Ciénaga de Oro,principios_tributarios__celeridad,31,No,Si,Valor distinto
+23189,Ciénaga de Oro,principios_tributarios__contradiccion,31,No,Si,Valor distinto
+23189,Ciénaga de Oro,principios_tributarios__deber_de_contribuir,31,No,Si,Valor distinto
+23189,Ciénaga de Oro,principios_tributarios__debido_proceso,31,No,Si,Valor distinto
+23189,Ciénaga de Oro,principios_tributarios__economia,31,No,Si,Valor distinto
+23189,Ciénaga de Oro,principios_tributarios__eficiencia,31,No,Si,Valor distinto
+23189,Ciénaga de Oro,principios_tributarios__equidad,31,No,Si,Valor distinto
+23189,Ciénaga de Oro,principios_tributarios__imparcialidad,31,No,Si,Valor distinto
+23189,Ciénaga de Oro,principios_tributarios__justicia,31,No,Si,Valor distinto
+23189,Ciénaga de Oro,principios_tributarios__publicidad,31,No,Si,Valor distinto
+23189,Ciénaga de Oro,principios_tributarios__otros,31,No,Si,Valor distinto
+23189,Ciénaga de Oro,principios_tributarios__cuales,31,,Impugnación,Faltante en la original
+23350,La Apartada,acuerdo,32,Acuerdo No 008,"Acuerdo N°008 de 2020 (10 de diciembre de 2020) - Estatuto Tributario del Municipio de La Apartada, Córdoba",Valor distinto
+23350,La Apartada,ubicacion__art,32,4,"Art. 2 (Deber Ciudadano), Art. 3 (De las Rentas), Art. 4 (Principios del Sistema Tributario Municipal), Art. 5 (Autonomía) y Art. 6 (Imposición de los Tributos)",Valor distinto
+23350,La Apartada,ubicacion__pag,32,4,2-4,Valor distinto
+23350,La Apartada,principios_tributarios__autonomia,32,No,Si,Valor distinto
+23350,La Apartada,principios_tributarios__certeza_juridica,32,No,Si,Valor distinto
+23350,La Apartada,principios_tributarios__competencia_material,32,No,Si,Valor distinto
+23350,La Apartada,principios_tributarios__contradiccion,32,No,Si,Valor distinto
+23350,La Apartada,principios_tributarios__deber_de_contribuir,32,No,Si,Valor distinto
+23350,La Apartada,principios_tributarios__debido_proceso,32,No,Si,Valor distinto
+23350,La Apartada,principios_tributarios__eficacia,32,No,Si,Valor distinto
+23350,La Apartada,principios_tributarios__equidad,32,No,Si,Valor distinto
+23350,La Apartada,principios_tributarios__generalidad,32,No,Si,Valor distinto
+23350,La Apartada,principios_tributarios__gradualidad,32,No,Si,Valor distinto
+23350,La Apartada,principios_tributarios__irretroactividad,32,No,Si,Valor distinto
+23350,La Apartada,principios_tributarios__justicia,32,No,Si,Valor distinto
+23350,La Apartada,principios_tributarios__legalidad,32,No,Si,Valor distinto
+23350,La Apartada,principios_tributarios__predeterminacion_de_los_tributos,32,No,Si,Valor distinto
+23350,La Apartada,principios_tributarios__proteccion_a_las_rentas,32,No,Si,Valor distinto
+23350,La Apartada,principios_tributarios__publicidad,32,No,Si,Valor distinto
+23350,La Apartada,principios_tributarios__representacion_popular,32,No,Si,Valor distinto
+23350,La Apartada,principios_tributarios__suficiencia,32,No,Si,Valor distinto
+23350,La Apartada,principios_tributarios__otros,32,No,Si,Valor distinto
+23350,La Apartada,principios_tributarios__cuales,32,,"Cobertura, Calidad, Eficiencia Energética, Consecutividad, Estabilidad Jurídica, Principio de colaboración (Art. 275, entre entidades públicas para intercambio de información), Presunción de veracidad, Sana crítica",Faltante en la original
+23419,Los Cordobas,acuerdo,34,Acuerdo No 004,Acuerdo No. 004 de Agosto 31 de 2017,Valor distinto
+23419,Los Cordobas,ubicacion__art,34,2,Artículo 2 (Principios del sistema tributario); adicionalmente Art. 177-178 (Suficiencia y Progresividad en Alumbrado Público),Valor distinto
+23419,Los Cordobas,principios_tributarios__suficiencia,34,No,Si,Valor distinto
+23466,Montelibano,acuerdo,35,Acuerdo No 13,Acuerdo Municipal No 013 de 2022,Valor distinto
+23466,Montelibano,ubicacion__art,35,7,Artículo 7 (PRINCIPIOS DEL SISTEMA TRIBUTARIO) y Artículo 326 (PRINCIPIOS DEL RÉGIMEN SANCIONATORIO),Valor distinto
+23466,Montelibano,ubicacion__pag,35,24,22-25 y 171,Valor distinto
+23466,Montelibano,principios_tributarios__contradiccion,35,No,Si,Valor distinto
+23466,Montelibano,principios_tributarios__debido_proceso,35,No,Si,Valor distinto
+23466,Montelibano,principios_tributarios__economia,35,No,Si,Valor distinto
+23466,Montelibano,principios_tributarios__eficacia,35,No,Si,Valor distinto
+23466,Montelibano,principios_tributarios__favorabilidad,35,No,Si,Valor distinto
+23466,Montelibano,principios_tributarios__gradualidad,35,No,Si,Valor distinto
+23466,Montelibano,principios_tributarios__imparcialidad,35,No,Si,Valor distinto
+23466,Montelibano,principios_tributarios__justicia,35,No,Si,Valor distinto
+23466,Montelibano,principios_tributarios__lesividad,35,No,Si,Valor distinto
+23466,Montelibano,principios_tributarios__proporcionalidad,35,No,Si,Valor distinto
+23466,Montelibano,principios_tributarios__publicidad,35,No,Si,Valor distinto
+23466,Montelibano,principios_tributarios__transparencia,35,No,Si,Valor distinto
+23001,Monteria,acuerdo,36,Acuerdo No 078,Acuerdo No. 078 de 2017,Valor distinto
+23001,Monteria,ubicacion__art,36,4,Artículo 4 (Principios del Estatuto Tributario Municipal),Valor distinto
+23001,Monteria,principios_tributarios__autonomia,36,No,Si,Valor distinto
+23001,Monteria,principios_tributarios__irretroactividad,36,No,Si,Valor distinto
+23001,Monteria,principios_tributarios__justicia,36,No,Si,Valor distinto
+23001,Monteria,principios_tributarios__transparencia,36,No,Si,Valor distinto
+23001,Monteria,principios_tributarios__otros,36,No,Si,Valor distinto
+23001,Monteria,principios_tributarios__cuales,36,,"Finalidad social prevalente, Racionalidad económica en la operación, Vinculación de la renta a los servicios de salud (principios que rigen el monopolio de juegos de suerte y azar, Art. 308)",Faltante en la original
+23574,Puerto Escondido,acuerdo,39,Acuerdo No 09,Acuerdo No. 09 de 2022,Valor distinto
+23574,Puerto Escondido,ubicacion__art,39,5,Artículo 5 (Principios del sistema tributario) y Artículo 194 (Principios rectores del tributo de alumbrado público),Valor distinto
+23574,Puerto Escondido,ubicacion__pag,39,8,8 y 51,Valor distinto
+23574,Puerto Escondido,principios_tributarios__autonomia,39,No,Si,Valor distinto
+23574,Puerto Escondido,principios_tributarios__contradiccion,39,No,Si,Valor distinto
+23574,Puerto Escondido,principios_tributarios__deber_de_contribuir,39,No,Si,Valor distinto
+23574,Puerto Escondido,principios_tributarios__debido_proceso,39,No,Si,Valor distinto
+23574,Puerto Escondido,principios_tributarios__irretroactividad,39,No,Si,Valor distinto
+23574,Puerto Escondido,principios_tributarios__justicia,39,No,Si,Valor distinto
+23574,Puerto Escondido,principios_tributarios__publicidad,39,No,Si,Valor distinto
+23574,Puerto Escondido,principios_tributarios__suficiencia,39,No,Si,Valor distinto
+23574,Puerto Escondido,principios_tributarios__otros,39,No,Si,Valor distinto
+23574,Puerto Escondido,principios_tributarios__cuales,39,,"Capacidad contributiva (Art. 192 y 195), Destinación específica y autonomía (Art. 194), Estabilidad jurídica (Art. 194)",Faltante en la original
+23670,San Andrés Sotavento,acuerdo,42,Acuerdo No 021,Acuerdo No. 021 de 2009,Valor distinto
+23670,San Andrés Sotavento,ubicacion__art,42,5,Art. 5 y Art. 8 (principios generales del sistema tributario); complementado con Art. 228 (principios del procedimiento tributario),Valor distinto
+23670,San Andrés Sotavento,ubicacion__pag,42,2,2-4 (Art. 5 y 8); 80 (Art. 228),Valor distinto
+23670,San Andrés Sotavento,principios_tributarios__buena_fe,42,No,Si,Valor distinto
+23670,San Andrés Sotavento,principios_tributarios__celeridad,42,No,Si,Valor distinto
+23670,San Andrés Sotavento,principios_tributarios__competencia_material,42,No,Si,Valor distinto
+23670,San Andrés Sotavento,principios_tributarios__contradiccion,42,No,Si,Valor distinto
+23670,San Andrés Sotavento,principios_tributarios__control_jurisdiccional,42,No,Si,Valor distinto
+23670,San Andrés Sotavento,principios_tributarios__deber_de_contribuir,42,No,Si,Valor distinto
+23670,San Andrés Sotavento,principios_tributarios__debido_proceso,42,No,Si,Valor distinto
+23670,San Andrés Sotavento,principios_tributarios__economia,42,No,Si,Valor distinto
+23670,San Andrés Sotavento,principios_tributarios__eficacia,42,No,Si,Valor distinto
+23670,San Andrés Sotavento,principios_tributarios__igualdad,42,No,Si,Valor distinto
+23670,San Andrés Sotavento,principios_tributarios__imparcialidad,42,No,Si,Valor distinto
+23670,San Andrés Sotavento,principios_tributarios__irretroactividad,42,No,Si,Valor distinto
+23670,San Andrés Sotavento,principios_tributarios__jerarquia_de_las_normas,42,No,Si,Valor distinto
+23670,San Andrés Sotavento,principios_tributarios__justicia,42,No,Si,Valor distinto
+23670,San Andrés Sotavento,principios_tributarios__legalidad,42,No,Si,Valor distinto
+23670,San Andrés Sotavento,principios_tributarios__proteccion_a_las_rentas,42,No,Si,Valor distinto
+23670,San Andrés Sotavento,principios_tributarios__publicidad,42,No,Si,Valor distinto
+23670,San Andrés Sotavento,principios_tributarios__representacion_popular,42,No,Si,Valor distinto
+23670,San Andrés Sotavento,principios_tributarios__respecto_por_los_derechos_fundamentales,42,No,Si,Valor distinto
+23670,San Andrés Sotavento,principios_tributarios__responsabilidad_del_estado,42,No,Si,Valor distinto
+23670,San Andrés Sotavento,principios_tributarios__unidad_de_presupuesto,42,No,Si,Valor distinto
+25754,Soacha,ubicacion__art,393,,"Artículo 2 (Principios del sistema tributario), complementado por los Artículos 1 y 5",Faltante en la original
+25754,Soacha,ubicacion__pag,393,,90,Faltante en la original
+25754,Soacha,principios_tributarios__autonomia,393,No,Si,Valor distinto
+25754,Soacha,principios_tributarios__certeza_juridica,393,No,Si,Valor distinto
+25754,Soacha,principios_tributarios__deber_de_contribuir,393,No,Si,Valor distinto
+25754,Soacha,principios_tributarios__eficiencia,393,No,Si,Valor distinto
+25754,Soacha,principios_tributarios__equidad,393,No,Si,Valor distinto
+25754,Soacha,principios_tributarios__favorabilidad,393,No,Si,Valor distinto
+25754,Soacha,principios_tributarios__gradualidad,393,No,Si,Valor distinto
+25754,Soacha,principios_tributarios__igualdad,393,No,Si,Valor distinto
+25754,Soacha,principios_tributarios__irretroactividad,393,No,Si,Valor distinto
+25754,Soacha,principios_tributarios__justicia,393,No,Si,Valor distinto
+25754,Soacha,principios_tributarios__legalidad,393,No,Si,Valor distinto
+25754,Soacha,principios_tributarios__lesividad,393,No,Si,Valor distinto
+25754,Soacha,principios_tributarios__progresividad,393,No,Si,Valor distinto
+25754,Soacha,principios_tributarios__proporcionalidad,393,No,Si,Valor distinto
+25754,Soacha,principios_tributarios__proteccion_a_las_rentas,393,No,Si,Valor distinto
+25754,Soacha,principios_tributarios__representacion_popular,393,No,Si,Valor distinto
+25754,Soacha,principios_tributarios__universalidad,393,No,Si,Valor distinto
+25754,Soacha,principios_tributarios__otros,393,No,Si,Valor distinto
+25754,Soacha,principios_tributarios__cuales,393,,"Unidad de Materia (Artículo 72 de la Ley 136 de 1994, desarrollado en el Título VIII del documento)",Faltante en la original

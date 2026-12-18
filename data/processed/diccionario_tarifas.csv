@@ -1,0 +1,11 @@
+campo,tipo,requerido,descripcion,restricciones
+id_norma,texto,sí,Norma que establece la tarifa (ver tabla acuerdos).,
+codigo_actividad,texto,sí,Código de la actividad económica (CIIU o código municipal).,
+descripcion_actividad,texto,sí,Descripción de la actividad tal como aparece en la norma.,
+sector,texto,sí,Agrupación de la actividad.,"valores: industrial, comercial, servicios, financiero"
+tarifa_por_mil,decimal,sí,Tarifa expresada por mil sobre la base gravable.,mín. 0; máx. 30
+vigencia_inicio,entero,sí,Primer año gravable en que aplica la tarifa.,mín. 1983; máx. 2100
+vigencia_fin,entero,no,Último año gravable en que aplica; vacío si sigue vigente.,
+articulo,texto,no,Artículo de la norma del que se extrae la tarifa.,
+metodo_extraccion,texto,sí,Cómo se obtuvo el registro.,"valores: llm, manual"
+validado,booleano,sí,Verificado manualmente contra el documento fuente.,

@@ -1,0 +1,508 @@
+codigo_dane,tipo_norma,numero_norma,anio_norma,anio_actualizacion,varias_normas,norma_texto_original
+05001,Acuerdo,93,2023,2023,False,Acuerdo 93 de 2023 (Diciembre 11)
+05002,Decreto,10,2022,2021,True,Acuerdo No 19 de 2021 Decreto No 10 de 2022
+05004,Acuerdo,17,2019,2019,False,Acuerdo 017 de 2019
+05021,Acuerdo,5,2022,2020,True,Acuerdo No 14 de 2020 Acuerdo No 12 de 2021 Acuerdo No 05 de 2022
+05030,Acuerdo,17,2022,2022,True,Acuerdo 017 de 2022 Acuerdo 200-02-01-009 de 2024
+05031,Acuerdo,21,2020,2020,False,Acuerdo No 21 de 2020
+05034,Acuerdo,2,2023,2023,False,Acuerdo 002 de 2023
+05036,Acuerdo,18,2022,2022,False,Acuerdo 018 de 2022
+05038,Acuerdo,26,2017,2017,False,Acuerdo No 26 de 2017
+05040,Acuerdo,23,2021,2021,False,Acuerdo No 23 de 2021
+05042,Acuerdo,9,2022,2022,False,Acuerdo 009 de 2022
+05044,Acuerdo,15,2020,2020,False,Acuerdo 015 de 2020
+05045,Acuerdo,17,2020,2020,False,Acuerdo 017 de 2020
+05051,Acuerdo,21,2017,2017,False,Acuerdo 021 de 2017
+05055,Acuerdo,10,2019,2019,False,Acuerdo No 10 de 2019
+05059,Acuerdo,22,2015,2015,False,Acuerdo 022 de 2015
+05079,Acuerdo,18,2021,2021,False,Acuerdo 018 de 2021
+05086,Acuerdo,10,2018,2018,False,Acuerdo No 10 de 2018
+05088,Acuerdo,20,2020,2020,False,Acuerdo 020 de 2020
+05091,Acuerdo,100,2022,2022,False,Acuerdo 100 de 2022
+05093,Acuerdo,13,2022,2022,False,Acuerdo 013 de 2022
+05101,Acuerdo,18,2022,2022,False,Acuerdo 018 de 2022
+05107,Acuerdo,11,2019,2019,False,Acuerdo No 11 de 2019
+05113,Acuerdo,25,2021,2021,False,Acuerdo 025 de 2021
+05120,Acuerdo,18,2021,2021,False,Acuerdo No 18 de 2021
+05125,Acuerdo,7,2021,2021,False,Acuerdo 007 de 2021
+05129,Acuerdo,12,2020,2020,False,Acuerdo 012 de 2020
+05134,Acuerdo,17,2019,2019,False,Acuerdo No 17 de 2019
+05138,Acuerdo,29,2021,2021,False,Acuerdo 029 de 2021
+05142,Acuerdo,9,2019,2019,False,Acuerdo No 09 de 2019
+05145,Acuerdo,27,2020,2020,True,Acuerdo 018 de 2017 Acuerdo 027 de 2020
+05147,Acuerdo,16,2021,2021,False,Acuerdo 016 de 2021
+05148,Acuerdo,11,2021,2020,True,Acuerdo No 19 de 2020 Acuerdo No 11 de 2021
+05150,Acuerdo,16,2021,2013,True,Acuerdo No 16 de 2013 Acuerdo No 16 de 2021
+05154,Acuerdo,18,2017,2017,False,Acuerdo No 18 de 2017
+05172,Acuerdo,8,2021,2021,False,Acuerdo 008 de 2021
+05190,Acuerdo,26,2020,2020,False,Acuerdo No 26 de 2020
+05197,Decreto,141,2023,2016,True,Acuerdo No 12 de 2016 Decreto No 13 de 2017 Decreto No 28 de 2017 Acuerdo No 11 de 2021 Decreto No 141 de 2023
+05206,Acuerdo,2,2021,2021,False,Acuerdo No 02 de 2021
+05209,Acuerdo,13,2021,2021,False,Acuerdo 013 de 2021
+05212,Acuerdo,182,2024,2024,False,Acuerdo 182 de 2024
+05234,Acuerdo,10,2020,2020,False,Acuerdo 010 de 2020
+05237,Acuerdo,16,2021,2021,False,Acuerdo No 16 de 2021
+05240,Acuerdo,11,2013,2013,False,Acuerdo 011 de 2013
+05250,Acuerdo,13,2020,2020,False,Acuerdo No 13 de 2020
+05264,Acuerdo,27,2022,2019,True,Acuerdo No 06 de 2019 Acuerdo No 18 de 2021 Acuerdo No 27 de 2022
+05266,Acuerdo,38,2022,2022,True,Acuerdo 052 de 2017 Acuerdo 052 de 2021 Acuerdo 038 de 2022
+05282,Acuerdo,14,2020,2020,False,Acuerdo 014 de 2020
+05284,Acuerdo,22,2024,2024,False,Acuerdo 022 de 2024
+05306,Acuerdo,23,2020,2020,False,Acuerdo 023 de 2020
+05308,Acuerdo,18,2024,2024,False,Acuerdo 018 de 2024
+05310,Acuerdo,7,2019,2017,True,Acuerdo No 15 de 2017 Acuerdo No 07 de 2019
+05313,Acuerdo,59,2014,2014,False,Acuerdo No 59 de 2014
+05315,Acuerdo,3,2022,2020,True,Acuerdo No 11 de 2020 Acuerdo No 03 de 2022
+05318,Acuerdo,24,2020,2020,False,Acuerdo No 24 de 2020
+05321,Acuerdo,7,2021,2020,True,Acuerdo No 27 de 2020 Acuerdo No 07 de 2021
+05347,Acuerdo,23,2021,2021,False,Acuerdo 023 de 2021
+05353,Acuerdo,16,2021,2021,False,Acuerdo 016 de 2021
+05360,Acuerdo,23,2021,2021,False,Acuerdo 23 de 2021
+05361,Acuerdo,4,2021,2021,False,Acuerdo No 04 de 2021
+05364,Acuerdo,25,2021,,False,Acuerdo 025 de 2021
+05368,Acuerdo,23,2022,2022,True,Acuerdo 13 de 2017 Acuerdo 023 de 2022
+05376,Acuerdo,17,2024,2021,True,Acuerdo No 19 de 2021 Acuerdo No 17 de 2024
+05380,Acuerdo,19,2022,2022,True,Acuerdo 024 de 2020 Acuerdo 019 de 2022
+05390,Acuerdo,11,2023,2023,False,Acuerdo 011 de 2023
+05400,Acuerdo,19,2021,2021,False,Acuerdo No 19 de 2021
+05411,Acuerdo,19,2020,2020,False,Acuerdo 019 de 2020
+05425,Acuerdo,7,2022,2022,False,Acuerdo No 07 de 2022
+05440,Acuerdo,15,2021,2021,False,Acuerdo No 15 de 2021
+05467,Acuerdo,6,2019,2019,False,Acuerdo 006 de 2019
+05475,Acuerdo,4,2023,2023,True,Acuerdo 014 de 2020 Acuerdo 004 de 2023
+05480,Acuerdo,9,2022,2022,True,Acuerdo 011 de 2018 Acuerdo 009 de 2022
+05483,Acuerdo,3,2022,2014,True,Acuerdo No 18 de 2014 Acuerdo No 14 de 2020 Acuerdo No 03 de 2022
+05490,Acuerdo,16,2022,2022,False,Acuerdo 016 de 2022
+05495,Acuerdo,21,2012,2012,False,Acuerdo No 21 de 2012
+05501,Acuerdo,18,2020,2020,False,Acuerdo 018 de 2020
+05541,Acuerdo,28,2021,2020,True,Acuerdo No 17 de 2020 Acuerdo No 28 de 2021
+05543,,16,2020,2020,False,Aceurdo 016 de 2020
+05576,Acuerdo,5,2022,2022,True,Acuerdo 008 de 2014 Acuerdo 005 de 2022
+05579,Acuerdo,23,2021,2021,False,Acuerdo No 23 de 2021
+05585,Acuerdo,13,2021,2021,False,Acuerdo No 13 de 2021
+05591,Acuerdo,13,2019,2019,False,Acuerdo No 13 de 2019
+05604,Acuerdo,8,2020,2017,True,Acuerdo No 24 de 2017 Acuerdo No 08 de 2020
+05607,Acuerdo,7,2018,2017,True,Acuerdo No 16 de 2017 Acuerdo No 07 de 2018
+05615,Acuerdo,30,2020,2018,True,Acuerdo No 23 de 2018 Acuerdo No 30 de 2020
+05628,Acuerdo,9,2018,2016,True,Acuerdo No 05 de 2016 Acuerdo No 09 de 2018
+05631,Acuerdo,199,2022,2022,False,Acuerdo 199 de 2022
+05642,Acuerdo,11,2020,2020,True,Acuerdo 026 de 2017 Acuerdo 011 de 2020
+05647,Acuerdo,16,2021,2021,False,Acuerdo No 16 de 2021
+05649,Acuerdo,13,2021,2021,False,Acuerdo No 13 de 2021
+05652,Acuerdo,10,2023,2023,False,Acuerdo No 10 de 2023
+05656,Acuerdo,22,2020,2020,False,Acuerdo 022 de 2020
+05658,,0,,,False,0
+05659,Acuerdo,10,2022,2022,False,Acuerdo 010 de 2022
+05660,,0,,,False,0
+05664,Acuerdo,45,2022,2022,False,Acuerdo No 45 de 2022
+05665,Acuerdo,5,2021,2021,False,Acuerdo 005 de 2021
+05667,Acuerdo,1,2024,2020,True,Acuerdo No 24 de 2020 Acuerdo No 01 de 2024
+05670,Acuerdo,8,2023,2023,False,Acuerdo No 08 de 2023
+05674,Acuerdo,14,2019,2019,False,Acuerdo No 14 de 2019
+05679,Acuerdo,14,2020,2020,False,Acuerdo 014 de 2020
+05686,Acuerdo,8,2021,2020,True,Acuerdo No 16 de 2020 Acuerdo No 08 de 2021
+05690,Acuerdo,22,2021,2021,False,Acuerdo No 22 de 2021
+05697,Acuerdo,8,2021,2015,True,Acuerdo No 25 de 2015 Acuerdo No 15 de 2020 Acuerdo No 08 de 2021
+05736,Acuerdo,12,2018,2018,False,Acuerdo No 12 de 2018
+05756,Acuerdo,33,2020,2020,False,Acuerdo No 33 de 2020
+05761,Acuerdo,11,2020,2020,False,Acuerdo 011 de 2020
+05789,Acuerdo,4,2022,2022,True,Acuerdo 019 de 2021 Acuerdo 004 de 2022
+05790,Acuerdo,19,2020,2017,True,Acuerdo No 03 de 2017 Acuerdo No 19 de 2020
+05792,Acuerdo,19,2019,2019,False,Acuerdo 019 de 2019
+05809,Acuerdo,20,2019,2019,False,Acuerdo 020 de 2019
+05819,Acuerdo,8,2022,2022,False,Acuerdo No 08 de 2022
+05837,Acuerdo,24,2020,2020,False,Acuerdo 024 de 2020
+05842,Acuerdo,13,2018,2018,False,Acuerdo 013 de 2018
+05847,Acuerdo,26,2020,2020,False,Acuerdo 026 de 2020
+05854,Acuerdo,31,2017,2017,False,Acuerdo No 31 de 2017
+05856,Acuerdo,15,2024,2024,False,Acuerdo 015 de 2024
+05858,Acuerdo,11,2022,2022,False,Acuerdo No 11 de 2022
+05861,Acuerdo,31,2020,2020,False,Acuerdo 031 de 2020
+05873,Acuerdo,3,2022,2022,False,Acuerdo 003 de 2022
+05885,Acuerdo,9,2021,2021,False,Acuerdo No 09 de 2021
+05887,Acuerdo,15,2021,2021,False,Acuerdo No 15 de 2021
+05890,Acuerdo,4,2022,2020,True,Acuerdo No 17 de 2020 Acuerdo No 18 de 2021 Acuerdo No 04 de 2022
+05893,Acuerdo,8,2024,2018,True,Acuerdo No 15 de 2018 Acuerdo No 08 de 2021 Acuerdo No 24 de 2021 Acuerdo No 08 de 2024
+05895,Acuerdo,19,2020,2020,False,Acuerdo No 19 de 2020
+08001,Decreto,119,2019,2019,False,Decreto 0119 de 2019
+11001,Decreto,352,2002,2002,False,Decreto 352 de 2002
+13001,Decreto,810,2023,2023,False,Decreto 0810 de 2023
+13212,Acuerdo,5,2022,2022,False,Acuerdo No.05 de mayo 26 de 2022
+15001,,433,2023,2023,False,0433 de 28 Junio de 2023
+15022,,25,2020,2020,True,037 de Noviembre de 2012 025 de 30 Noviembre de 2020
+15047,,32,2017,2017,False,032 de 24 Noviembre de 2017
+15051,,22,2018,2018,False,022 de 29 Diciembre de 2018
+15087,Acuerdo,30,2022,2022,False,Acuerdo N°030 de 2022
+15090,Acuerdo,25,2020,2020,False,Acuerdo N°025 de 2020
+15092,,10,2023,2023,True,019 del 29 Noviembre de 2016 010 de 04 de Septiembre de 2023
+15097,Acuerdo,24,2021,2021,False,Acuerdo N°024 de 2021
+15104,Acuerdo,200,2020,2020,True,Acuerdo N° 200-02-26 de 2016 Acuerdo 200-02-20 de 2020
+15106,,32,2020,2020,True,025 de 28 Noviembre de 2013 032 de 26 Noviembre de 2020
+15109,,28,2013,2013,False,028 de 10 Diciembre de 2013
+15114,Acuerdo,20,2020,2020,True,Acuero 011 de 2014 Acuerdo 020 de 2020
+15131,,21,2020,2020,True,015 de 30 Noviembre de 2013 021 de 30 Noviembre 2020
+15135,Acuerdo,17,2015,2015,False,Acuerdo N° 017 de 2015
+15162,Acuerdo,26,2020,2020,False,Acuerdo 026 de 2020
+15172,Acuerdo,24,2020,2020,False,Acuerdo N°024 de 2020
+15176,,27,2020,2020,False,027 de 29 Diciembre de 2020
+15180,Acuerdo,28,2014,2014,False,Acuerdo N°028 de 2014
+15183,,34,2017,2017,False,034 de 30 Noviembre de 2017
+15185,,36,2013,2013,False,036 de 22 Diciembre de 2013
+15187,Acuerdo,14,2019,2019,False,Acuerdo N°014 de 2019
+15189,Acuerdo,44,2008,2008,False,Acuerdo 044 de 2008
+15204,Acuerdo,15,2022,2013,True,Acuerdo N°025 de 2013 Acuerdo N° 015 de 2022
+15212,,26,2020,2020,True,004 de 04 Mayo de 2015 026 de 05 Diciembre de 2020
+15215,Acuerdo,10,2020,2020,False,Acuerdo N°010 de 2020
+15218,Acuerdo,23,2020,2020,False,Acuerdo N° 023 DE 2020
+15223,,20,2022,2022,False,20 de 01 Diciembre de 2022
+15224,Acuerdo,25,2017,2017,False,Acuerdo N°025 de 2017
+15226,,20,2020,2020,True,015 de 31 agosto de 2017 020 de 29 DE Noviembre de 2020
+15232,Acuerdo,21,2020,2020,False,Acuerdo 021 de 2020
+15236,,20,2020,2020,True,025 de 28 Diciembre de 2018 020 de 04 Diciembre de 2020
+15238,Acuerdo,31,2016,2016,True,Acuerdo 041 de 2008 Acuerdo 031 de 2016
+15244,Acuerdo,8,2023,2023,False,Acuerdo N°008 de 2023
+15248,Acuerdo,15,2021,2021,False,Acuerdo 015 de 2021
+15272,,17,2020,2020,False,017 de 15 Diciembre de 2020
+15276,Acuerdo,16,2020,2020,False,Acuerdo N°016 de 2020
+15293,,18,2020,2020,True,013 de Noviembre de 2018 018 de 30 Noviembre de 2020
+15296,,9,2022,2022,True,023 de 07 Diciembre de 2012 009 de 30 Agosto de 2022
+15299,Acuerdo,47,2020,2020,False,Acuerdo N°047 de 2020
+15317,Acuerdo,18,2020,2019,True,Acuerdo N°022 de 2011 Acuerdo N°014 de 2019 Acuerdo N°018 de 2020
+15322,,10,2021,2021,True,22 de 2017 10 de 27 Mayo de 2021
+15325,,13,2021,2021,False,013 de 27 Diciembre de 2021
+15332,Acuerdo,20,2019,2019,False,Acuerdo N° 0020 de 2019
+15362,Acuerdo,8,,2023,False,Acuerdo 008
+15367,Acuerdo,21,2008,2008,False,Acuerdo 021 de 2008
+15368,,8,2023,2023,False,008 de 31 Mayo de 2023
+15377,Acuerdo,23,2020,2020,False,Acuerdo 023 de 2020
+15380,,17,2020,2020,True,027 de 2008 017 de Diciembre de 2020
+15401,,17,2022,2022,True,023 de 23 Diciembre de 2016 017 de 8 Noviembre de 2022
+15403,Acuerdo,15,2015,2015,False,Acuerdo N°015 de 2015
+15407,,1,2021,2021,False,001 de 31 Enero de 2021
+15425,Acuerdo,5,2021,2017,True,Acuerdo N°031 de 2017 Acuerdo N°005 de 2021 Acuerdo N°026 de 2021
+15442,,16,2022,2022,True,001 de 13 Enero de 2014 016 de 21 Noviembre de 2022
+15455,Acuerdo,17,2018,2018,False,Acuerdo N°017 de 2018
+15464,,23,2021,2021,False,023 003 de 22 Febrero de 2021
+15466,,4,2021,2021,True,011 de 30 Diciembre de 2017 004 de 18 Marzo de 2021
+15469,,30,2020,2020,True,011 de 2012 030 de 18 Diciembre de 2020
+15476,Acuerdo,33,2020,2020,False,Acuerdo N°033 de 2020
+15480,,32,2020,2020,False,032 de 25 Noviembre de 2020
+15491,,26,2020,2022,False,026 de 20 Diciembre de 2020
+15494,Acuerdo,16,2019,2019,False,Acuerdo 016 de 2019
+15500,Acuerdo,18,2020,2020,True,Acuerdo N°024 de 2012 Acuerdo N°018 de 2020
+15507,,17,2019,2019,False,017 de 16 Septiembre de 2019
+15511,Acuerdo,24,2017,2017,False,Acuerdo N° 024 de 2017
+15514,Acuerdo,3,2023,2023,False,Acuerdo N°003 de 2023
+15516,Acuerdo,19,2022,2022,False,Acuerdo N° 019 DE 2022
+15518,Acuerdo,17,2021,2021,False,Acuerdo N°017 de 2021
+15522,Acuerdo,17,2022,2022,False,Acuerdo N°017 de 2022
+15531,,28,2014,2014,False,028 de 17 Diciembre de 2014
+15533,Acuerdo,15,2020,2020,False,Acuerdo N° 015 de 2020
+15537,,21,2008,2008,False,021 de Diciembre de 2008
+15542,,17,2020,2020,False,017 de 15 Diciembre de 2020
+15550,Acuerdo,14,2020,2020,False,Acuerdo N°014 de 2020
+15572,,23,2016,2016,False,023 de Diciembre de 2016
+15580,,22,2022,2022,False,022 de noviembre de 2022
+15599,Acuerdo,25,2021,2021,False,Acuerdo 025 de 2021
+15600,,18,2024,2024,True,022 de 17 Noviembre de 2020 018 de 23 Diciembre de 2024
+15621,Acuerdo,29,2017,2017,False,Acuerdo N°29 de 2017
+15632,,21,2006,2006,False,021 de 10 Junio de 2006
+15646,Acuerdo,31,2016,2016,False,Acuerdo N°031 de 2016
+15660,Acuerdo,18,2020,2020,False,Acuerdo N°018 de 2020
+15664,,22,2020,2020,False,022 de 26 Diciembre de 2020
+15667,Acuerdo,31,2020,2020,False,Acuerdo N°031 de 2020
+15673,Acuerdo,16,2018,2018,False,Acuerdo N°016 de 2018
+15676,,20,2023,2023,True,003 de 28 Febrero de 2021 020 de 06 Diciembre de 2023
+15681,,29,2020,2020,False,029 de 28 Noviembre de 2020
+15686,,19,2020,2020,True,024 de 30 Noviembre de 2017 019 de Diciembre 2020
+15690,Acuerdo,28,2020,2020,False,Acuerdo N°28 de 2020
+15693,Acuerdo,,2020,2020,False,Acuerdo N° 000004 de 2020
+15696,,21,2020,2020,True,026 de 10 Diciembre 2015 021 de 19 Diciembre de 2020
+15720,Acuerdo,16,2019,2019,False,Acuerdo N°016 de 2019
+15723,Acuerdo,34,2017,2017,False,Acuerdo N° 034 de 2017
+15740,Acuerdo,200,2022,2022,False,Acuerdo N°200 de 2022
+15753,Acuerdo,22,2020,2020,True,Acuerdo 013 de 2012 Acuerdo 022 de 2020
+15755,,4,2021,2021,True,017 de 31 Agosto de 2017 004 de 17 Mayo de 2021
+15757,,17,2016,2016,False,017 de 29 Noviembre de 2016
+15759,,24,2024,2024,False,024 de 02 Diciembre de 2024
+15761,,26,2020,2020,False,026 de 20 Diciembre de 2020
+15762,Acuerdo,24,2020,2020,False,Acuerdo N°024 de 2020
+15763,Acuerdo,21,2008,2008,False,Acuerdo 021 de 2008
+15764,,25,2018,2018,False,025 de 29 Noviembre de 2018
+15774,,27,2016,2016,False,027 de 30 Junio de 2016
+15776,,28,2017,2017,False,028 de 26 Diciembre de 2017
+15778,,14,2023,2023,False,014 de 31 Agosto de 2023
+15790,,1,2017,2017,False,01 de 23 Enero de 2017
+15798,,19,2020,2020,False,019 de 30 Diciembre de 2020
+15804,,19,2017,2017,False,019 de 08 Junio de 2017
+15806,,18,2018,2018,False,018 de 21 Diciembre de 2018
+15808,,17,2020,2020,False,017 de 10 Diciembre de 2020
+15810,,49,2012,2012,False,049 de 30 Noviembre de 2012
+15814,,20,2018,2018,False,020 de 01 Diciembre de 2018
+15816,,32,2017,2017,True,019 de 23 Noviembre de 2016 032 de 28 Noviembre de 2017
+15820,,2,2021,2021,True,031 de 29 Noviembre de 2020 002 de 24 Febrero de 2021
+15832,,100,2016,2016,False,100.01.006 Agosto 31 de 2016
+15835,Acuerdo,34,2004,2004,False,Acuerdo N°034 de2004
+15837,Acuerdo,2,2021,2021,True,Acuerdo N° 29 de 2017 Acuerdo N° 002 de 2021
+15839,,10,2012,2012,False,10 de 31 Mayo de 2012
+15842,,1,2022,2022,True,020 de 22 Diciembre de 2015 001 de 22 Febrero de 2022
+15861,Acuerdo,30,2020,2020,False,Acuerdo N°030 de 2020
+15879,,21,2021,2021,False,021 de 05 Diciembre de 2021
+15897,,21,2021,2021,False,021 de 30 Diciembre de 2021
+23001,Acuerdo,78,,2017,False,Acuerdo No 078
+23068,Acuerdo,7,,2018,False,Acuerdo No 007
+23079,Acuerdo,3,,2021,False,Acuerdo No 03
+23090,Acuerdo,,,2009,False,No lo refleja el acuerdo
+23162,Acuerdo,17,,2017,False,Acuerdo No 017
+23168,Acuerdo,9,,2022,False,Acuerdo No 009
+23182,Acuerdo,17,,2022,False,Acuerdo No 017
+23189,Acuerdo,30,,2017,False,Acuerdo No 30
+23350,Acuerdo,8,,2020,False,Acuerdo No 008
+23417,Acuerdo,17,,2020,False,Acuerdo No 017
+23419,Acuerdo,4,,2017,False,Acuerdo No 004
+23464,Acuerdo,20,,2020,False,Acuerdo No 20
+23466,Acuerdo,13,,2022,False,Acuerdo No 13
+23500,Acuerdo,6,,2019,False,Acuerdo No 006
+23555,Acuerdo,11,,2019,False,Acuerdo No 11
+23570,Acuerdo,268,,2021,False,Acuerdo No 268
+23574,Acuerdo,9,,2022,False,Acuerdo No 09
+23580,Acuerdo,13,,2020,False,Acuerdo No 13
+23586,Acuerdo,7,,2020,False,Acuerdo No 07
+23660,Acuerdo,35,,2022,False,Acuerdo No 35
+23670,Acuerdo,21,,2009,False,Acuerdo No 021
+23672,Acuerdo,13,,2022,False,Acuerdo No 13
+23675,Acuerdo,8,,2020,False,Acuerdo No 008
+23678,Acuerdo,10,,2021,False,Acuerdo No 010
+23682,Acuerdo,12,,2020,False,Acuerdo No 12
+23686,Acuerdo,17,,2020,False,Acuerdo No 017
+23807,Acuerdo,6,,2023,False,Acuerdo No 006
+23815,Acuerdo,16,,2020,False,Acuerdo No 16
+23855,Acuerdo,25,,2021,False,Acuerdo No 025
+25035,Acuerdo,15,2022,2022,False,Acuerdo No. 015 de 2022
+25040,Acuerdo,12,2020,2020,False,Acuerdo No. 012 de 2020
+25053,Acuerdo,12,2020,2022,False,Acuerdo No. 12 de 2020
+25099,Acuerdo,20,2020,2020,False,Acuerdo No. 020 de 2020
+25123,Acuerdo,16,2020,2020,False,Acuerdo No. 016 de 2020
+25126,Acuerdo,12,2020,2020,False,Acuerdo No. 12 de 2020
+25154,Acuerdo,1,2023,2023,False,Acuerdo No. 001 de 2023
+25175,Acuerdo,208,2022,2022,True,"Acuerdo N° 107 de 2016 AcuerdosMunicipales182 de 2020 y Acuerdo Municipal 208 de 2022,"
+25200,Acuerdo,12,2016,2016,False,Acuerdo No.12 de 2016
+25214,Acuerdo,15,2021,2021,False,Acuerdo No.15 de 2021
+25224,Acuerdo,4,2021,,True,Acuerdo No. 014 de 2020 - Acuerdo No. 004 de 2021
+25245,Acuerdo,22,2020,2020,False,Acuerdo No. 022 de 2020
+25260,Acuerdo,20,2021,2021,False,Acuerdo No. 20 de 2021
+25269,Acuerdo,13,2016,2020,False,Acuerdo No. 13 de 2016
+25286,Acuerdo,24,2021,2021,False,Acuerdo No. 024 de 2021
+25288,Acuerdo,17,2020,2020,False,Acuerdo No. 017 de 2020
+25290,Acuerdo,100,,2016,False,Acuerdo No. 100-02.01
+25295,Acuerdo,21,2024,2024,False,Acuerdo No. 021 de 2024
+25297,Acuerdo,14,2020,2020,False,Acuerdo No.014 de 2020
+25312,Acuerdo,8,2022,2022,False,Acuerdo No. 008 de 2022
+25386,Acuerdo,7,2020,2020,False,Acuerdo No. 007 de 2020
+25407,Acuerdo,5,2019,2019,False,Acuerdo No.05 de 2019
+25430,Acuerdo,15,2020,2020,False,Acuerdo No. 15 de 2020
+25486,Acuerdo,21,2016,2020,False,Acuerdo No. 21 de 2016
+25506,Acuerdo,8,2021,2020,True,Acuerdo No.15 de 2020-Acuerdo No.08 de 2021
+25535,Acuerdo,11,2020,2020,False,Acuerdo No 11 de 2020
+25596,Acuerdo,34,2021,2021,False,Acuerdo No. 034 de 2021
+25599,Acuerdo,7,2021,2021,False,Acuerdo No. 007 de 2021
+25645,Acuerdo,16,2018,2022,False,Acuerdo No. 16 de 2018
+25649,Acuerdo,22,2016,2016,False,Acuerdo No. 22 del 2016
+25740,Acuerdo,19,2021,2021,False,Acuerdo No. 19 de 2021
+25743,Acuerdo,13,2020,2020,False,Acuerdo No. 13 de 2020
+25745,Acuerdo,25,2021,2021,False,Acuerdo No. 25 de 2021
+25754,Acuerdo,30,2020,2020,False,Acuerdo No. 30 de 2020
+25758,Acuerdo,22,2020,2020,False,Acuerdo No. 22 del 2020
+25769,Acuerdo,9,2016,2016,False,Acuerdo No. 09 de 2016
+25779,Acuerdo,17,2022,2022,False,Acuerdo No. 17 de 2022
+25781,Acuerdo,7,,,False,Acuerdo No. 007
+25785,Acuerdo,4,2021,2020,True,Acuerdo No.019 Diciembre 28 de 2020-Acuerdo No.004 mayo 31 de 2021
+25793,Acuerdo,23,2019,2022,False,Acuerdo No. 23 de 2019
+25797,Acuerdo,31,2021,2020,True,Acuerdo No.039 de 2020 Act 31 del 2021
+25799,Acuerdo,4,2024,2024,False,Acuerdo 004 de 2024
+25805,Acuerdo,14,2021,2016,True,Acuerdo No.012 de 2016-Accuerdo No.014 de 2021-Acuerdo No.014 de 2020
+25817,Acuerdo,23,2016,2021,False,Acuerdo No. 23 de 2016
+25843,Acuerdo,0,2022,2022,True,Acuerdo N°17 de 2021 Acuerdo N00°1 de 2022
+25878,Acuerdo,17,2020,2020,False,Acuerdo No.17 de 2020
+25898,Acuerdo,12,2008,2008,False,Acuerdo No.012 de 2008
+25899,Decreto,148,2023,2023,True,Acuerdo No. 018 de 2017 - Decreto No. 148 de 2023
+44001,Acuerdo,11,,2020,False,Acuerdo No 011
+44035,Acuerdo,7,,2013,False,Acuerdo No 007
+44078,Acuerdo,24,,2020,False,Acuerdo No 024
+44090,Acuerdo,22,,2020,False,Acuerdo No 022
+44098,Acuerdo,28,,2013,False,Acuerdo No 028
+44110,Acuerdo,21,,2020,False,Acuerdo No 021
+44279,Acuerdo,28,,2017,False,Acuerdo No 28
+44378,Acuerdo,2,,2020,False,Acuerdo No 002
+44420,Acuerdo,5,,2020,False,Acuerdo No 005
+44430,Acuerdo,4,,2023,False,Acuerdo No 004
+44560,Acuerdo,22,,2012,False,Acuerdo No 022
+44650,Acuerdo,24,,2020,False,Acuerdo No 024
+44847,Acuerdo,17,,2020,False,Acuerdo No 17
+44855,Acuerdo,11,,2022,False,Acuerdo No 11
+44874,Acuerdo,13,,2023,False,Acuerdo No 013
+63001,Acuerdo,229,2021,2021,False,Acuerdo No.229 de 2021
+63111,Acuerdo,22,2020,2010,True,Acuerdo No.012de 31 agosto de 2010-Acuerdo No.22 Dic 23 de 2020
+63130,Acuerdo,23,2020,2022,False,Acuerdo No.023 de 2020 diciembre 28
+63190,Acuerdo,18,2021,2021,False,Acuerdo No. 018 de 2021
+63272,Resolución,99,2023,2021,True,Acuerdo No.017 octubre 28 de 2021-Resolucion No.099 nov 21 de 2023-Remisión acuerdo municipal No.015 de 29 agosto de2022
+63302,Acuerdo,30,2020,2020,False,Acuerdo No. 030 del 21 de diciembre de 2020
+63401,Acuerdo,23,2022,2019,True,Acuerdo N° 019 (Diciembre 27 de 2019)-Acuerdo Nro. 023 (diciembre 29 de 2022)-Acuerdo Nro. 011 (diciembre 27 de 2020)
+63470,Acuerdo,13,2018,2018,False,Acuerdo No.013 Diciembre 24 de 2018
+63548,Acuerdo,4,2022,2022,False,Acuerdo No.004 de 2022
+63594,Acuerdo,7,2024,2024,False,Acuerdo No.007 de 2024
+63690,Acuerdo,21,2016,2016,False,Acuerdo No. 021 de 2016
+66001,Acuerdo,23,,2020,False,Acuerdo 23
+66045,Acuerdo,7,,2020,False,Acuerdo 007
+66075,Acuerdo,5,,2021,False,Acuerdo 005
+66088,Acuerdo,14,,2017,False,Acuerdo 14
+66170,Acuerdo,33,,2020,False,Acuerdo 33
+66318,Acuerdo,11,,2021,False,Acuerdo 011
+66383,Acuerdo,9,,2022,False,Acuerdo 009
+66400,Acuerdo,21,,2021,False,Acuerdo 021
+66440,Acuerdo,25,,2010,False,Acuerdo 025
+66456,Acuerdo,12,,2018,False,Acuerdo 012
+66572,Acuerdo,9,,2020,False,Acuerdo 009
+66594,Acuerdo,17,,2021,False,Acuerdo 017
+66682,Acuerdo,71,,2013,False,Acuerdo 071
+66687,Acuerdo,1,,2015,False,Acuerdo 001
+68001,Decreto,40,2022,2022,False,Decreto 0040 de 2022
+68013,,2,2021,2021,False,002-012-2021
+68020,,17,2019,2019,False,017 DE 2019
+68077,,23,2021,2021,True,"023 de 1998, 023 DE 2021"
+68101,,3,2021,2021,True,"020 de 2013, 03 DE 2021"
+68132,,29,2021,2021,False,29 de 2021
+68147,,34,2012,2012,False,034 DE 2012
+68152,,24,2020,2020,False,024 DE 2020
+68162,,22,2021,2021,False,022 DE 2021
+68169,,2,2022,2022,False,002 DE 2022
+68176,,20,2017,2017,False,020 de 2017
+68179,,2,2021,2021,False,002 DE 2021
+68190,,132,2018,2018,False,132 DE 2018
+68207,,36,2020,2020,True,"019 DE 2019, 036 DE 2020"
+68209,,7,2022,2022,False,007 de 2022
+68211,,18,2020,2020,True,"018 DE 2017, 018 DE 2020"
+68245,,10,2021,2021,True,"030 de 2013, 010 de 2021"
+68250,,11,2021,2021,False,011 DE 2021
+68255,,7,2020,2020,False,007 DE 2020
+68266,,26,2020,2020,False,026 DE 2020
+68271,,25,2022,2022,False,025 DE 2022
+68276,,12,2021,2021,False,012 DE 2021
+68296,,25,2021,2021,False,025 DE 2021
+68298,,25,2006,2006,False,025 DE 2006
+68307,,17,2016,2021,True,"103 DE 2010, 017 DE 2016, 007DE 2020, 013 DE 2021"
+68318,,5,2023,2023,True,"019 DE 2015, 05 DE 2023"
+68320,,17,2014,2014,False,017 DE 2014
+68322,,18,2018,2018,False,018 de 2018
+68324,,5,2018,2018,False,05 DE 2018
+68327,,23,2020,2020,True,"028 de 2009, 023 DE 2020"
+68344,,24,2018,2018,False,024 DE 2018
+68368,,2,2021,2021,False,02-021 DE 2021
+68377,,24,2020,2020,False,024 DE 2020
+68385,,6,2022,2022,True,"006 DE 2022, 05 DE 2019"
+68397,,17,2018,2018,False,017 DE 2018
+68406,,19,2020,2020,False,019 DE 2020
+68418,,8,2022,2022,True,"008 DE 2022, 032 DE 2008"
+68425,,13,2020,2020,False,013 DE 2020
+68432,,20,2012,2012,False,020 DE 2012
+68444,,5,2016,2015,True,"16 DE 2015, 05 DE 2016"
+68468,,17,2023,2023,False,017 DE 2023
+68500,,24,2020,2020,True,"049 DE 2008, 024 DE 2020"
+68522,,1,2021,2021,True,"20 DE 2020, 01 DE 2021"
+68524,,531,2020,2020,False,531 DE 2020
+68547,,19,2022,2022,False,019 DE 2022
+68572,,20,2021,2021,True,"003 DE 2018, 020 DE 2021"
+68573,,26,2021,2021,False,026 DE 2021
+68615,,17,2020,2020,True,"012 de 2008, 017 de 2020"
+68669,,13,2018,2018,False,013 DE 2018
+68673,,25,2018,2018,False,25 DE 2018
+68684,,16,2021,2020,True,"016 DE 2020, 016 de 2021"
+68686,,30,2021,2021,False,030 DE 2021
+68705,,27,2018,2018,False,027 DE 2018
+68720,,33,2016,2016,False,033 DE 2016
+68745,,29,2022,2020,True,"026 DE 2020, 029 DE 2022"
+68755,,531,2020,2020,True,"020 DE 2018, 531 DE 2020"
+68770,,30,2017,2017,False,030 DE 2017
+68773,,16,2020,2020,True,"16 de 2020, 017 DE 2017"
+68780,,8,2021,2021,False,008 DE 2021
+68820,,,2021,2021,True,"2006,013 DE 2021"
+68861,,11,2022,2022,True,"013 de 2016, 011 de 2022"
+68867,,21,2021,2021,False,021 DE 2021
+68895,,15,2023,2023,False,015 DE 2023
+70001,Acuerdo,278,,2020,False,Acuerdo No 278
+70110,Acuerdo,10,,2013,False,Acuerdo No 010
+70124,Acuerdo,15,,2012,False,Acuerdo No 015
+70204,Acuerdo,8,,2017,False,Acuerdo No 008
+70215,Acuerdo,20,,2017,False,Acuerdo No 020
+70221,Acuerdo,12,,2020,False,Acuerdo No 012
+70230,Acuerdo,5,,2024,False,Acuerdo No 005
+70233,Acuerdo,7,,2018,False,Acuerdo No 007
+70235,Acuerdo,12,,2024,False,Acuerdo No. 012
+70265,Acuerdo,9,,2016,False,Acuerdo No 009
+70400,Acuerdo,11,,2024,False,Acuerdo No 011
+70429,Acuerdo,15,,2016,False,Acuerdo No 015
+70473,Acuerdo,7,,2010,False,Acuerdo 007
+70508,Acuerdo,17,,2016,False,Acuerdo No 017
+70523,Acuerdo,19,,2020,False,Acuerdo No. 019
+70670,Acuerdo,3,,2015,False,Acuerdo No 003
+70678,Acuerdo,13,,2021,False,Acuerdo No 013
+70702,Acuerdo,5,,2016,False,Acuerdo No 005
+70708,Acuerdo,12,,2019,False,Acuerdo No 012
+70713,Acuerdo,6,,2016,False,Acuerdo No 006
+70742,Acuerdo,,2016,2016,False,Acuerdo No 2016
+70771,Acuerdo,2,,2019,False,Acuerdo No 002
+70820,Acuerdo,14,,2020,False,Acuerdo No 014
+70823,Acuerdo,11,,2016,False,Acuerdo No 011
+73001,Acuerdo,15,,2021,False,Acuerdo 0015
+73024,Acuerdo,20,,2020,False,Acuerdo 020
+73026,Acuerdo,8,,2016,False,Acuerdo 08
+73043,Acuerdo,17,,2015,False,Acuerdo 17
+73055,Acuerdo,15,,2020,False,Acuerdo 015
+73067,Acuerdo,20,,2020,False,Acuerdo 020
+73124,Acuerdo,4,,2021,False,Acuerdo 04
+73148,Acuerdo,5,,2016,False,Acuerdo 005
+73152,Acuerdo,11,,2019,False,Acuerdo 011
+73168,Acuerdo,19,,2017,False,Acuerdo 019
+73200,Acuerdo,19,,2016,False,Acuerdo 019
+73217,Acuerdo,11,,2021,False,Acuerdo 011
+73226,Acuerdo,9,,2010,False,Acuerdo 009
+73236,Acuerdo,17,,2016,False,Acuerdo 017
+73268,Acuerdo,29,,2020,False,Acuerdo 029
+73270,Acuerdo,17,,2013,False,Acuerdo 017
+73275,Acuerdo,41,,2007,False,Acuerdo 041
+73283,Acuerdo,15,,2021,False,Acuerdo 015
+73347,Acuerdo,21,,2018,False,Acuerdo 021
+73349,Acuerdo,22,,2021,False,Acuerdo 022
+73352,Acuerdo,14,,2023,False,Acuerdo 14
+73408,Acuerdo,19,,2021,False,Acuerdo 019
+73411,Acuerdo,27,,2012,False,Acuerdo 027
+73443,Acuerdo,14,,2018,False,Acuerdo 014
+73449,Acuerdo,11,,2021,False,Acuerdo 011
+73461,Acuerdo,20,,2018,False,Acuerdo 020
+73483,Acuerdo,11,,2017,False,Acuerdo 011
+73504,Acuerdo,21,,2008,False,Acuerdo 021
+73520,Acuerdo,14,,2016,False,Acuerdo 14
+73547,Acuerdo,15,,2018,False,Acuerdo 015
+73555,Acuerdo,13,,2021,False,Acuerdo 013
+73563,Acuerdo,12,,2014,False,Acuerdo 12
+73585,Acuerdo,17,,2021,False,Acuerdo 017
+73616,Acuerdo,14,,2020,False,Acuerdo 014
+73622,Acuerdo,37,,2016,False,Acuerdo 37
+73624,Acuerdo,17,,2016,False,Acuerdo 017
+73671,Acuerdo,16,,2016,False,Acuerdo 016
+73675,Acuerdo,21,,2012,False,Acuerdo 0021
+73678,Acuerdo,15,,2016,False,Acuerdo 015
+73686,Acuerdo,7,,2020,False,Acuerdo 007
+73770,Acuerdo,16,,2023,False,Acuerdo 016
+73854,Acuerdo,22,,2020,False,Acuerdo 022
+73861,Acuerdo,27,,2020,False,Acuerdo 027
+73870,,,,2020,False,Acuerdo016
+73873,Acuerdo,16,,2021,False,Acuerdo 016
+76001,Acuerdo,434,2017,2017,False,Acuerdo 0434 de 2017
+97001,Acuerdo,6,,2021,False,Acuerdo 006
+97161,Acuerdo,6,,2021,False,Acuerdo 006
+97666,Acuerdo,3,,2023,False,Acuerdo 003
+99001,Acuerdo,30,,2021,False,Acuerdo 030
+99524,Acuerdo,20,,2018,False,Acuerdo 020
+99624,Acuerdo,20,,2020,False,Acuerdo 020
+99773,Acuerdo,10,,2021,False,Acuerdo 010

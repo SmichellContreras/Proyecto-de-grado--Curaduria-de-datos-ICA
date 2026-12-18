@@ -1,0 +1,39 @@
+tabla,campo,tipo,requerido,descripcion,restricciones
+municipios,codigo_dane,texto,sí,"Código DANE del municipio (5 dígitos, DIVIPOLA).",
+municipios,municipio,texto,sí,Nombre oficial del municipio según DIVIPOLA.,
+municipios,codigo_departamento,texto,sí,Código DANE del departamento (2 dígitos).,
+municipios,departamento,texto,sí,Nombre oficial del departamento según DIVIPOLA.,
+municipios,temas_registrados,entero,sí,Número de temas de la matriz en los que aparece el municipio.,mín. 1; máx. 13
+normas,codigo_dane,texto,sí,"Código DANE del municipio (5 dígitos, DIVIPOLA).",
+normas,tipo_norma,texto,no,Tipo de acto administrativo; vacío si el texto original no lo indica.,"valores: Acuerdo, Decreto, Resolución, Ordenanza"
+normas,numero_norma,texto,no,Número de la norma sin ceros a la izquierda.,
+normas,anio_norma,entero,no,"Año de expedición de la norma; si se mencionan varias, el de la más reciente.",mín. 1980; máx. 2029
+normas,anio_actualizacion,entero,no,Año de la última actualización del estatuto según la matriz.,mín. 1983; máx. 2026
+normas,varias_normas,booleano,sí,Verdadero si el texto original menciona más de una norma.,
+normas,norma_texto_original,texto,sí,Texto de la norma tal como aparece en la matriz.,
+disposiciones,codigo_dane,texto,sí,"Código DANE del municipio (5 dígitos, DIVIPOLA).",
+disposiciones,tema,texto,sí,"Tema del tributo (una hoja de la matriz): principios, tarifas, exenciones_incentivos, etc.",
+disposiciones,elemento,texto,sí,"Elemento del tributo dentro del tema, p. ej. Sujeto activo.",
+disposiciones,presente,texto,no,Si la norma regula el elemento.,"valores: Sí, No"
+disposiciones,articulo,texto,no,Artículo de la norma donde se regula.,
+disposiciones,pagina,texto,no,Página del documento donde se regula.,
+disposiciones,definicion,texto,no,Texto transcrito de la norma.,
+variables,id_variable,texto,sí,"Identificador de la característica: prefijo del tema y número, p. ej. PRI-004.",
+variables,tema,texto,sí,"Tema del tributo (una hoja de la matriz): principios, tarifas, exenciones_incentivos, etc.",
+variables,elemento,texto,sí,"Elemento del tributo dentro del tema, p. ej. Sujeto activo.",
+variables,caracteristica,texto,sí,Nombre de la característica como aparece en la matriz.,
+variables,variable,texto,sí,Nombre técnico de la característica dentro del tema.,
+variables,tipo_valor,texto,sí,Tipo del valor.,"valores: si_no, texto"
+caracteristicas,codigo_dane,texto,sí,"Código DANE del municipio (5 dígitos, DIVIPOLA).",
+caracteristicas,id_variable,texto,sí,"Identificador de la característica: prefijo del tema y número, p. ej. PRI-004.",
+caracteristicas,valor,texto,sí,"Valor: 'Sí'/'No' o texto libre, según tipo_valor.",
+tarifas,codigo_dane,texto,sí,"Código DANE del municipio (5 dígitos, DIVIPOLA).",
+tarifas,seccion_ciiu,texto,sí,Letra de la sección CIIU Rev. 4 A.C.,"valores: A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S"
+tarifas,actividad_economica,texto,sí,Nombre oficial de la sección CIIU.,
+tarifas,tarifa_minima_por_mil,decimal,no,"Tarifa mínima de la sección, por mil.",mín. 0
+tarifas,tarifa_maxima_por_mil,decimal,no,"Tarifa máxima de la sección, por mil.",mín. 0
+tarifas,estado_tarifa,texto,sí,"con_tarifa: hay al menos un valor; no_sujeta: la matriz indica NG (no gravado); sin_dato: 0, vacío, NA, N/A, N o BG.","valores: con_tarifa, no_sujeta, sin_dato"
+tarifas,valor_original_minimo,texto,no,Valor original cuando no es una tarifa positiva (o lleva %).,
+tarifas,valor_original_maximo,texto,no,Valor original cuando no es una tarifa positiva (o lleva %).,
+tarifas,fuera_rango_legal,booleano,sí,Algún valor está fuera de 2–15 por mil (Ley 14 de 1983 y sector financiero).,
+tarifas,minimo_mayor_que_maximo,booleano,sí,La tarifa mínima supera a la máxima.,

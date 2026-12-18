@@ -1,0 +1,34 @@
+# Entornos y caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Secretos
+.env
+.streamlit/secrets.toml
+
+# Datos: los insumos originales y los intermedios no se versionan.
+# El conjunto curado (data/processed) sí se publica.
+data/raw/**
+!data/raw/**/
+!data/raw/**/.gitkeep
+!data/raw/procedencia.csv
+data/interim/**
+!data/interim/.gitkeep
+
+# Artefactos de modelos
+models/*.pkl
+models/*.joblib
+
+# Sistema operativo / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Configuración local del asistente
+.claude/

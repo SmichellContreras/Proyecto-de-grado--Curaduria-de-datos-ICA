@@ -1,0 +1,78 @@
+documento,pagina,codigo_actividad,descripcion_actividad,sector,tarifa_por_mil,tipo_tarifa,articulo,modelo,huella_prompt,metodo_extraccion
+decreto_0040_2022_regimen_tributario,24,101,Fabricación o transformación de productos alimenticios,industrial,4.0,general,76,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,24,102,Industria de la bebida,industrial,7.0,general,76,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,24,103,Industria del cuero,industrial,5.0,general,76,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,24,104,Fábrica de calzado; Industria de la confección,industrial,2.2,general,76,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,24,105,"Industria de la madera, Fabricación de muebles y accesorios de madera",industrial,7.0,general,76,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,24,106,Imprentas editoriales e industrias conexas,industrial,4.8,general,76,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,24,107,Fabricación de productos químicos,industrial,6.0,general,76,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,24,108,Fabricación de productos de caucho,industrial,5.4,general,76,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,24,109,Fabricación de productos de plástico,industrial,7.0,general,76,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,24,110,Extracción y/o transformación de productos derivados del petróleo,industrial,7.0,general,76,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,24,111,"Fabricación de productos metálicos, excepto- maquinaria y equipo industrial, Construcción de equipos aparatos y accesorios eléctricos, Construcción de maquinaria y aparatos metálicos no eléctricos",industrial,5.4,general,76,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,24,112,Materiales de la construcción.,industrial,5.0,general,76,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,24,113,Otras actividades industriales no clasificadas,industrial,7.0,general,76,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,24,201,"Maquinaria, equipos, accesorios y partes para agricultura y ganadería",comercial,4.8,general,76,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,24,202,Productos textiles excepto confecciones,comercial,4.8,general,76,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,24,203,Almacenes de departamento y seccionales,comercial,8.5,general,76,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,24,204,"Tienda, productos alimenticios, graneros y supermercados, Ferretería y artículos eléctricos, Droguerías y farmacias",comercial,5.4,general,76,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,24,205,Venta de prendas de vestir y calzado,comercial,4.2,general,76,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,24,206,Aparatos y equipos para medicina y odontología,comercial,7.2,general,76,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,24,207,Materiales de construcción y madera,comercial,4.8,general,76,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,24,208,"Vehículos, automóviles, motocicletas partes y accesorios",comercial,4.8,general,76,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,24,209,Venta de combustibles y lubricantes,comercial,6.0,general,76,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,25,210,Cigarrería rancho y licores,comercial,9.6,general,,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,25,211,Expendio de libros y textos escolares,comercial,4.2,general,,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,25,212,Distribuidor mayorista de combustible,comercial,6.0,general,,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,25,213,Venta de muebles y accesorios para hogar y oficina; Joyería y piedras preciosas,comercial,9.6,general,,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,25,214,Venta automotores nuevos,comercial,6.0,general,,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,25,215,Mercancías en general y otras actividades no clasificadas.,comercial,9.0,general,,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,25,301,"Empresas temporales de empleo, Cooperativas de trabajo asociado",servicios,3.0,general,,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,25,302,"Restaurantes, cafés, bares y otros",servicios,10.0,general,,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,25,303,Educación privada,servicios,7.2,general,,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,25,304,"Hoteles, casas de huéspedes y otros lugares de alojamiento",servicios,6.0,general,,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,25,305,"Alojamiento o habitación y lugar de servicios, en periodos de tiempo usualmente no superiores a 24 horas.",servicios,10.0,general,,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,25,306,"Servicios notariales, servicios prestados por los curadores urbanos",servicios,5.0,general,,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,25,307,Servicios relacionados con el transporte,servicios,6.0,general,,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,25,308,Urbanizadores y contratistas de la construcción,servicios,4.8,general,,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,25,309,Compraventa y administración de bienes inmuebles,servicios,7.2,general,,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,25,310,"Servicios profesionales, de consultoría y científicos en los que predomine el factor intelectual sobre el material, incluidos los servicios de profesiones liberales.",servicios,3.0,general,,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,25,311,Servicios de publicidad,servicios,7.2,general,,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,25,312,"Servicios publico domiciliario de acueducto; Servicio público domiciliario de alcantarillado; Servicio público de aseo; Servicio público domiciliario de energía eléctrica; Servicio público domiciliario de gas combustible; Servicio público domiciliario de telefonía pública, básica conmutada, larga distancia nacional e internacional y servicios de telefonía móvil, comunicaciones alámbricas, inalámbricas y satelitales.",servicios,7.2,general,,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,25,314,Clínicas o establecimientos para la salud,servicios,8.4,general,,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,25,315,Clubes sociales,servicios,8.4,general,,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,25,316,"Salas de cine alquiler de películas audio y video, Taller de radio y televisión",servicios,6.6,general,,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,25,317,Taller de reparación automotriz mecánica y eléctrica,servicios,7.2,general,,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,25,318,Lavandería y servicios afines,servicios,7.2,general,,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,25,319,Salón de belleza y peluquería,servicios,7.2,general,,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,25,320,Servicios funerarios,servicios,9.0,general,,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,25,321,Otros servicios no clasificados,servicios,9.0,general,,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,25,400,Actividad financiera ejercida por Entidades vigiladas por la Superintendencia financiera de Colombia,financiero,14.0,general,,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,25,401,Actividad financiera ejercida por Entidades vigiladas por la Superintendencia de la Economía Solidaria de Colombia,financiero,5.0,general,,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,28,5911,Salas de cine alquiler de películas . audio y video,servicios,6.6,especial,81,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,28,6010,Taller de radio y televisión,servicios,6.6,especial,81,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,28,9601,Lavandería y servicios afines,servicios,7.2,especial,81,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,28,7830,Cooperativas de trabajo asociado,servicios,3.0,especial,81,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,28,9008,Clubes sociales,servicios,8.4,especial,81,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,28,9602,Salón de belleza y peluquería,servicios,7.2,especial,81,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,28,7820,Empresas temporales de empleo,servicios,3.0,especial,81,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,28,7310,Servicios de publicidad,servicios,7.2,especial,81,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,28,5510,"Hoteles, casas de huéspedes y otros lugares de alojamiento",servicios,6.0,especial,81,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,28,5611,"Restaurantes, cafés, bares y otros",servicios,10.0,especial,81,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,28,5820,Edición de programas de informática (software),servicios,9.0,especial,81,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,28,6201,"Actividades de desarrollo de sistemas informáticos (planificación, análisis, diseño, programación, pruebas)",servicios,9.0,especial,81,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,28,6202,Actividades de consultoría informática y actividades de administración de instalaciones informáticas,servicios,3.0,especial,81,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,28,6209,Otras actividades de tecnologías de i formación y actividades de servicios informáticos,servicios,9.0,especial,81,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,28,6311,"'rocesamiento de datos, alojamiento (hosting) y actividades relacionadas",servicios,9.0,especial,81,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,28,6312,Portales web,servicios,9.0,especial,81,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,28,6399,Otras actividades de servicio de información n.c.p.,servicios,9.0,especial,81,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,28,7210,Investigaciones y desarrollo experimental en el campo de las ciencias naturales y la ingeniería,servicios,9.0,especial,81,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,28,7220,Investigaciones y desarrollo experimental en el campo de las ciencias sociales y las humanidades,servicios,9.0,especial,81,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,36,1,"Tiendas pequeñas, mini-mercados, micro- mercados y peluquería: Actividades comerciales al por mayor y detal; servicios técnicos y mecánicos en los que predomina el factor material sobre el intelectual, los electricistas, los albañiles",comercial,12.5,especial,908,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,36,1,"Tiendas pequeñas, mini-mercados, micro- mercados y peluquería: Actividades comerciales al por mayor y detal; servicios técnicos y mecánicos en los que predomina el factor material sobre el intelectual, los electricistas, los albañiles",servicios,12.5,especial,908,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,36,2,"servicios de construcción y electrodomésticos; actividades industriales, incluidas las de agro-industria, mini-industria y micro-industria; actividades de telecomunicaciones y las demás actividades no incluidas en los siguientes numerales",industrial,8.75,especial,908,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,36,3,"Servicios profesionales, de consultoría y científicos en los que predomine el factor intelectual sobre el material, incluidos los servicios profesionales liberales",servicios,12.5,especial,908,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,36,3,"Servicios profesionales, de consultoría y científicos en los que predomine el factor intelectual sobre el material, incluidos los servicios profesionales liberales",industrial,8.75,especial,908,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,36,4,"Actividades de expendio de comidas y bebidas, y actividades de transporte",servicios,12.5,especial,908,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,113,,general,,5.0,especial,431,openai/gpt-oss-120b,d40193efc6b9,llm
+decreto_0040_2022_regimen_tributario,113,,profesionales liberales,,3.0,especial,431,openai/gpt-oss-120b,d40193efc6b9,llm

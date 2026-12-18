@@ -1,0 +1,66 @@
+hoja,dimension,reglas,celdas_afectadas
+Actividades No Sujetas,Actualidad,1,315
+Actividades No Sujetas,Completitud,4,543
+Actividades No Sujetas,Consistencia,4,115
+Actividades No Sujetas,Exactitud,3,73
+Actividades No Sujetas,Representación,4,2392
+Avisos y Tableros,Actualidad,1,315
+Avisos y Tableros,Completitud,4,631
+Avisos y Tableros,Consistencia,4,115
+Avisos y Tableros,Exactitud,3,73
+Avisos y Tableros,Representación,4,3100
+Deducciones y Exclusiones,Actualidad,1,315
+Deducciones y Exclusiones,Completitud,4,1582
+Deducciones y Exclusiones,Consistencia,4,115
+Deducciones y Exclusiones,Exactitud,3,73
+Deducciones y Exclusiones,Representación,4,1824
+Econonmía Digital,Actualidad,1,315
+Econonmía Digital,Completitud,4,488
+Econonmía Digital,Consistencia,4,115
+Econonmía Digital,Exactitud,3,73
+Econonmía Digital,Representación,4,809
+Elementos del tributo,Actualidad,1,315
+Elementos del tributo,Completitud,4,849
+Elementos del tributo,Consistencia,4,115
+Elementos del tributo,Exactitud,3,70
+Elementos del tributo,Representación,4,7466
+Exenciones e Incentivos,Actualidad,1,315
+Exenciones e Incentivos,Completitud,4,4120
+Exenciones e Incentivos,Consistencia,4,115
+Exenciones e Incentivos,Exactitud,3,73
+Exenciones e Incentivos,Representación,4,5287
+Principios,Actualidad,1,312
+Principios,Completitud,5,474
+Principios,Consistencia,4,115
+Principios,Exactitud,2,72
+Principios,Representación,4,1622
+RST,Actualidad,1,315
+RST,Completitud,4,5101
+RST,Consistencia,4,115
+RST,Exactitud,4,80
+RST,Representación,4,6762
+Regimen Preferencial,Actualidad,1,315
+Regimen Preferencial,Completitud,4,4685
+Regimen Preferencial,Consistencia,4,115
+Regimen Preferencial,Exactitud,3,73
+Regimen Preferencial,Representación,4,2647
+S_Financiero,Actualidad,1,315
+S_Financiero,Completitud,4,2304
+S_Financiero,Consistencia,4,115
+S_Financiero,Exactitud,3,73
+S_Financiero,Representación,4,8037
+Sobretasa Bomberil,Actualidad,1,315
+Sobretasa Bomberil,Completitud,4,574
+Sobretasa Bomberil,Consistencia,4,115
+Sobretasa Bomberil,Exactitud,3,73
+Sobretasa Bomberil,Representación,4,1915
+Tarifas,Actualidad,1,315
+Tarifas,Completitud,4,300
+Tarifas,Consistencia,5,126
+Tarifas,Exactitud,6,3582
+Tarifas,Representación,6,4887
+Territorialidad,Actualidad,1,315
+Territorialidad,Completitud,4,2275
+Territorialidad,Consistencia,4,115
+Territorialidad,Exactitud,3,73
+Territorialidad,Representación,4,1915

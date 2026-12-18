@@ -1,0 +1,655 @@
+id_variable,tema,elemento,caracteristica,variable,tipo_valor
+ANS-001,actividades_no_sujetas,Actividades No Sujetas,"Producción Primaria Agrícola, Ganadera y Avícola; sin Proceso Industrial",actividades_no_sujetas__produccion_primaria_agricola_ganadera_y_avicola_sin_proceso_industrial,si_no
+ANS-002,actividades_no_sujetas,Actividades No Sujetas,Establecimientos Educativos Públicos,actividades_no_sujetas__establecimientos_educativos_publicos,si_no
+ANS-003,actividades_no_sujetas,Actividades No Sujetas,Actividades de Beneficencia,actividades_no_sujetas__actividades_de_beneficencia,si_no
+ANS-004,actividades_no_sujetas,Actividades No Sujetas,Entidades Culturales,actividades_no_sujetas__entidades_culturales,si_no
+ANS-005,actividades_no_sujetas,Actividades No Sujetas,Entidades Deportivas,actividades_no_sujetas__entidades_deportivas,si_no
+ANS-006,actividades_no_sujetas,Actividades No Sujetas,Sindicatos,actividades_no_sujetas__sindicatos,si_no
+ANS-007,actividades_no_sujetas,Actividades No Sujetas,Asociaciones Profesionales sin Lucro,actividades_no_sujetas__asociaciones_profesionales_sin_lucro,si_no
+ANS-008,actividades_no_sujetas,Actividades No Sujetas,Asociaciones Gremiales sin Lucro,actividades_no_sujetas__asociaciones_gremiales_sin_lucro,si_no
+ANS-009,actividades_no_sujetas,Actividades No Sujetas,Partidos  Políticos,actividades_no_sujetas__partidos_politicos,si_no
+ANS-010,actividades_no_sujetas,Actividades No Sujetas,Hospitales Vinculados al Sistema de Salud,actividades_no_sujetas__hospitales_vinculados_al_sistema_de_salud,si_no
+ANS-011,actividades_no_sujetas,Actividades No Sujetas,"Primera Etapa de Transformación de 
+Predios Rurales Cuando Se Trate de 
+Actividades Agropecuarias",actividades_no_sujetas__primera_etapa_de_transformacion_de_predios_rurales_cuando_se_trate_de_actividades_agropecuarias,si_no
+ANS-012,actividades_no_sujetas,Actividades No Sujetas,"La explotación de Canteras y Minas diferentes a las de Sal, Esmeraldas y Metales preciosos",actividades_no_sujetas__la_explotacion_de_canteras_y_minas_diferentes_a_las_de_sal_esmeraldas_y_metales_preciosos,si_no
+ANS-013,actividades_no_sujetas,Actividades No Sujetas,Exportaciones,actividades_no_sujetas__exportaciones,si_no
+ANS-014,actividades_no_sujetas,Actividades No Sujetas,Mercancía en Transito Ley 26 de 1904,actividades_no_sujetas__mercancia_en_transito_ley_26_de_1904,si_no
+ANS-015,actividades_no_sujetas,Actividades No Sujetas,"Propiedad Horizontal Ley 675 de 2001 
+y Decreto 1060 de 2019",actividades_no_sujetas__propiedad_horizontal_ley_675_de_2001_y_decreto_1060_de_2019,si_no
+ANS-016,actividades_no_sujetas,Actividades No Sujetas,IPS y EPS por los Ingresos del POS,actividades_no_sujetas__ips_y_eps_por_los_ingresos_del_pos,si_no
+ANS-017,actividades_no_sujetas,Actividades No Sujetas,Juegos de Suerte y Azar Ley 643 de 2001 Art. 49,actividades_no_sujetas__juegos_de_suerte_y_azar_ley_643_de_2001_art_49,si_no
+ANS-018,actividades_no_sujetas,Actividades No Sujetas,¿Otra?,actividades_no_sujetas__otra,si_no
+ANS-019,actividades_no_sujetas,Actividades No Sujetas,¿Cuál?,actividades_no_sujetas__cual,texto
+ANS-020,actividades_no_sujetas,Contribuyentes que Realicen Actividades No Sujetas Están Obligados a:,Registrarse en ICA,contribuyentes_que_realicen_actividades_no_sujetas_estan_obligados_a__registrarse_en_ica,si_no
+ANS-021,actividades_no_sujetas,Contribuyentes que Realicen Actividades No Sujetas Están Obligados a:,Declarar ICA,contribuyentes_que_realicen_actividades_no_sujetas_estan_obligados_a__declarar_ica,si_no
+AYT-001,avisos_tableros,Sujeto Pasivo,Contri buyentes del ICA,sujeto_pasivo__contri_buyentes_del_ica,si_no
+AYT-002,avisos_tableros,Sujeto Pasivo,Otros,sujeto_pasivo__otros,si_no
+AYT-003,avisos_tableros,Sujeto Pasivo,¿Cuáles?,sujeto_pasivo__cuales,texto
+AYT-004,avisos_tableros,Hecho Generador,Vallas,hecho_generador__vallas,si_no
+AYT-005,avisos_tableros,Hecho Generador,Avisos,hecho_generador__avisos,si_no
+AYT-006,avisos_tableros,Hecho Generador,Tableros,hecho_generador__tableros,si_no
+AYT-007,avisos_tableros,Hecho Generador,"Emplemas y Enseñas 
+Comerciales",hecho_generador__emplemas_y_ensenas_comerciales,si_no
+AYT-008,avisos_tableros,Hecho Generador,En Vía Pública,hecho_generador__en_via_publica,si_no
+AYT-009,avisos_tableros,Hecho Generador,Lugares Públicos,hecho_generador__lugares_publicos,si_no
+AYT-010,avisos_tableros,Hecho Generador,Lugares Privados,hecho_generador__lugares_privados,si_no
+AYT-011,avisos_tableros,Hecho Generador,Pasajes Comerciales,hecho_generador__pasajes_comerciales,si_no
+AYT-012,avisos_tableros,Hecho Generador,Centro Comerciales,hecho_generador__centro_comerciales,si_no
+AYT-013,avisos_tableros,Hecho Generador,Cualquier Vehículo,hecho_generador__cualquier_vehiculo,si_no
+AYT-014,avisos_tableros,Hecho Generador,Otros,hecho_generador__otros,si_no
+AYT-015,avisos_tableros,Hecho Generador,¿Cuáles?,hecho_generador__cuales,texto
+AYT-016,avisos_tableros,Hecho Generador,Condiciones del Aviso,hecho_generador__condiciones_del_aviso,si_no
+AYT-017,avisos_tableros,Hecho Generador,Nombre del Sujeto Pasivo,hecho_generador__nombre_del_sujeto_pasivo,si_no
+AYT-018,avisos_tableros,Hecho Generador,Marca,hecho_generador__marca,si_no
+AYT-019,avisos_tableros,Hecho Generador,Emblema,hecho_generador__emblema,si_no
+AYT-020,avisos_tableros,Hecho Generador,Eslogan,hecho_generador__eslogan,si_no
+AYT-021,avisos_tableros,Hecho Generador,Cualquier Elemento que Determine la Realización de la Actividad del Sujeto Paviso,hecho_generador__cualquier_elemento_que_determine_la_realizacion_de_la_actividad_del_sujeto_paviso,si_no
+AYT-022,avisos_tableros,Hecho Generador,Otros,hecho_generador__otros_2,si_no
+AYT-023,avisos_tableros,Hecho Generador,¿Cuáles?,hecho_generador__cuales_2,texto
+AYT-024,avisos_tableros,Base Gravable,Constituye el Valor del ICA,base_gravable__constituye_el_valor_del_ica,si_no
+AYT-025,avisos_tableros,Base Gravable,Otros,base_gravable__otros,si_no
+AYT-026,avisos_tableros,Base Gravable,¿Cuáles?,base_gravable__cuales,texto
+AYT-027,avisos_tableros,Tarifa,Tarifa Única en Pesos,tarifa__tarifa_unica_en_pesos,si_no
+AYT-028,avisos_tableros,Tarifa,Valor,tarifa__valor,texto
+AYT-029,avisos_tableros,Tarifa,Valor expresado en Miles,tarifa__valor_expresado_en_miles,si_no
+AYT-030,avisos_tableros,Tarifa,Tarifa,tarifa__tarifa,texto
+AYT-031,avisos_tableros,Tarifa,Valor expresado en Porciento,tarifa__valor_expresado_en_porciento,si_no
+AYT-032,avisos_tableros,Tarifa,Tarifa,tarifa__tarifa_2,texto
+AYT-033,avisos_tableros,Tarifa,Otra,tarifa__otra,si_no
+AYT-034,avisos_tableros,Tarifa,¿Cuál?,tarifa__cual,texto
+DED-001,deducciones_exclusiones,De la Base Gravable,Impuesto al Consumo,de_la_base_gravable__impuesto_al_consumo,si_no
+DED-002,deducciones_exclusiones,De la Base Gravable,"Devoluciones, Rebajas y Dsctos",de_la_base_gravable__devoluciones_rebajas_y_dsctos,si_no
+DED-003,deducciones_exclusiones,De la Base Gravable,Venta de Activos Fijos,de_la_base_gravable__venta_de_activos_fijos,si_no
+DED-004,deducciones_exclusiones,De la Base Gravable,Ingresos por Exportaciones,de_la_base_gravable__ingresos_por_exportaciones,si_no
+DED-005,deducciones_exclusiones,De la Base Gravable,Diferencia en Cambio,de_la_base_gravable__diferencia_en_cambio,si_no
+DED-006,deducciones_exclusiones,De la Base Gravable,Aportes Patronales Recibidos,de_la_base_gravable__aportes_patronales_recibidos,si_no
+DED-007,deducciones_exclusiones,De la Base Gravable,Subsidios Recibidos (CERT),de_la_base_gravable__subsidios_recibidos_cert,si_no
+DED-008,deducciones_exclusiones,De la Base Gravable,Recuperación de Deducciones,de_la_base_gravable__recuperacion_de_deducciones,si_no
+DED-009,deducciones_exclusiones,De la Base Gravable,Ingresos por Recuperación de Costos y Gastos,de_la_base_gravable__ingresos_por_recuperacion_de_costos_y_gastos,si_no
+DED-010,deducciones_exclusiones,De la Base Gravable,Indemnización de Seguros por Daño Emergente,de_la_base_gravable__indemnizacion_de_seguros_por_dano_emergente,si_no
+DED-011,deducciones_exclusiones,De la Base Gravable,Fondos Mutuos de Inversión,de_la_base_gravable__fondos_mutuos_de_inversion,si_no
+DED-012,deducciones_exclusiones,De la Base Gravable,Expedición de Actos Notariales,de_la_base_gravable__expedicion_de_actos_notariales,si_no
+DED-013,deducciones_exclusiones,De la Base Gravable,¿Otras Deducciones y Exclusiones?,de_la_base_gravable__otras_deducciones_y_exclusiones,si_no
+DED-014,deducciones_exclusiones,De la Base Gravable,¿Cuál?,de_la_base_gravable__cual,texto
+DED-015,deducciones_exclusiones,Requisitos para la Exclusión de la Base Gravable,Exportaciones,requisitos_para_la_exclusion_de_la_base_gravable__exportaciones,si_no
+DED-016,deducciones_exclusiones,Requisitos para la Exclusión de la Base Gravable,¿Cuáles?,requisitos_para_la_exclusion_de_la_base_gravable__cuales,texto
+DED-017,deducciones_exclusiones,Requisitos para la Exclusión de la Base Gravable,Ingresos de Otros Municipios,requisitos_para_la_exclusion_de_la_base_gravable__ingresos_de_otros_municipios,si_no
+DED-018,deducciones_exclusiones,Requisitos para la Exclusión de la Base Gravable,¿Cuáles?,requisitos_para_la_exclusion_de_la_base_gravable__cuales_2,texto
+DED-019,deducciones_exclusiones,Requisitos para la Exclusión de la Base Gravable,¿Otros Requisitos?,requisitos_para_la_exclusion_de_la_base_gravable__otros_requisitos,si_no
+DED-020,deducciones_exclusiones,Requisitos para la Exclusión de la Base Gravable,¿Cuáles?,requisitos_para_la_exclusion_de_la_base_gravable__cuales_3,texto
+ECD-001,economia_digital,Hechos Generadores de la Economía Digital,Servicio de Procesamiento,hechos_generadores_de_la_economia_digital__servicio_de_procesamiento,si_no
+ECD-002,economia_digital,Hechos Generadores de la Economía Digital,Almacenamiento Masivo de Datos,hechos_generadores_de_la_economia_digital__almacenamiento_masivo_de_datos,si_no
+ECD-003,economia_digital,Hechos Generadores de la Economía Digital,Comercio de Datos,hechos_generadores_de_la_economia_digital__comercio_de_datos,si_no
+ECD-004,economia_digital,Hechos Generadores de la Economía Digital,Plataformas Digitales de Economía Colaborativa,hechos_generadores_de_la_economia_digital__plataformas_digitales_de_economia_colaborativa,si_no
+ECD-005,economia_digital,Hechos Generadores de la Economía Digital,Descarga o Consumo de Contenidos Digitales,hechos_generadores_de_la_economia_digital__descarga_o_consumo_de_contenidos_digitales,si_no
+ECD-006,economia_digital,Hechos Generadores de la Economía Digital,Servicios de Mensajería  de Uso de Plataformas,hechos_generadores_de_la_economia_digital__servicios_de_mensajeria_de_uso_de_plataformas,si_no
+ECD-007,economia_digital,Hechos Generadores de la Economía Digital,Venta de Bienes y Servicios  a Través de Plataformas de e-Commerce,hechos_generadores_de_la_economia_digital__venta_de_bienes_y_servicios_a_traves_de_plataformas_de_e_commerce,si_no
+ECD-008,economia_digital,Hechos Generadores de la Economía Digital,Publicidad online.,hechos_generadores_de_la_economia_digital__publicidad_online,si_no
+ECD-009,economia_digital,Hechos Generadores de la Economía Digital,Servicios de Transmisión Libre,hechos_generadores_de_la_economia_digital__servicios_de_transmision_libre,si_no
+ECD-010,economia_digital,Hechos Generadores de la Economía Digital,Las Suscripciones Digitales a Medios Audiovisuales,hechos_generadores_de_la_economia_digital__las_suscripciones_digitales_a_medios_audiovisuales,si_no
+ECD-011,economia_digital,Hechos Generadores de la Economía Digital,No precisa los Hechos Sujetos a ICA,hechos_generadores_de_la_economia_digital__no_precisa_los_hechos_sujetos_a_ica,si_no
+ECD-012,economia_digital,Hechos Generadores de la Economía Digital,¿Otros?,hechos_generadores_de_la_economia_digital__otros,si_no
+ECD-013,economia_digital,Hechos Generadores de la Economía Digital,¿Cuáles?,hechos_generadores_de_la_economia_digital__cuales,texto
+ELE-001,elementos_tributo,Sujeto Pasivos,Persona Natural,sujeto_pasivos__persona_natural,si_no
+ELE-002,elementos_tributo,Sujeto Pasivos,Persona Jurídica,sujeto_pasivos__persona_juridica,si_no
+ELE-003,elementos_tributo,Sujeto Pasivos,Sociedad de Hecho,sujeto_pasivos__sociedad_de_hecho,si_no
+ELE-004,elementos_tributo,Sujeto Pasivos,Comunidades Organizadas,sujeto_pasivos__comunidades_organizadas,si_no
+ELE-005,elementos_tributo,Sujeto Pasivos,Sucesiones Ilíquidas,sujeto_pasivos__sucesiones_iliquidas,si_no
+ELE-006,elementos_tributo,Sujeto Pasivos,Consorcios,sujeto_pasivos__consorcios,si_no
+ELE-007,elementos_tributo,Sujeto Pasivos,Empresas Unipersonales,sujeto_pasivos__empresas_unipersonales,si_no
+ELE-008,elementos_tributo,Sujeto Pasivos,Uniones Temporales,sujeto_pasivos__uniones_temporales,si_no
+ELE-009,elementos_tributo,Sujeto Pasivos,Patrimonios Autónomos,sujeto_pasivos__patrimonios_autonomos,si_no
+ELE-010,elementos_tributo,Sujeto Pasivos,Fiducias,sujeto_pasivos__fiducias,si_no
+ELE-011,elementos_tributo,Sujeto Pasivos,Cuentas de Participación,sujeto_pasivos__cuentas_de_participacion,si_no
+ELE-012,elementos_tributo,Sujeto Pasivos,Entidades Sin Ánimo de Lucro,sujeto_pasivos__entidades_sin_animo_de_lucro,si_no
+ELE-013,elementos_tributo,Sujeto Pasivos,Propiedad Horizontal,sujeto_pasivos__propiedad_horizontal,si_no
+ELE-014,elementos_tributo,Sujeto Pasivos,Establecimientos Públicos,sujeto_pasivos__establecimientos_publicos,si_no
+ELE-015,elementos_tributo,Sujeto Pasivos,"Empresas Industriales y
+ Comerciales del Estado",sujeto_pasivos__empresas_industriales_y_comerciales_del_estado,si_no
+ELE-016,elementos_tributo,Sujeto Pasivos,Sociedades de Economía Mixta,sujeto_pasivos__sociedades_de_economia_mixta,si_no
+ELE-017,elementos_tributo,Sujeto Pasivos,"Unidades Administrativas 
+con Régimen Especial",sujeto_pasivos__unidades_administrativas_con_regimen_especial,si_no
+ELE-018,elementos_tributo,Sujeto Pasivos,Departamento,departamento_2,si_no
+ELE-019,elementos_tributo,Sujeto Pasivos,Nación,sujeto_pasivos__nacion,si_no
+ELE-020,elementos_tributo,Sujeto Pasivos,Otros,sujeto_pasivos__otros,si_no
+ELE-021,elementos_tributo,Sujeto Pasivos,¿Cuáles?,sujeto_pasivos__cuales,texto
+ELE-022,elementos_tributo,Hecho Generador,Realización Directa,hecho_generador__realizacion_directa,si_no
+ELE-023,elementos_tributo,Hecho Generador,Realización Indirecta,hecho_generador__realizacion_indirecta,si_no
+ELE-024,elementos_tributo,Hecho Generador,De Forma Permanente,hecho_generador__de_forma_permanente,si_no
+ELE-025,elementos_tributo,Hecho Generador,De Forma Ocasional,hecho_generador__de_forma_ocasional,si_no
+ELE-026,elementos_tributo,Hecho Generador,Con Establecimiento,hecho_generador__con_establecimiento,si_no
+ELE-027,elementos_tributo,Hecho Generador,Sin Establecimiento,hecho_generador__sin_establecimiento,si_no
+ELE-028,elementos_tributo,Hecho Generador,A través del uso de las TIC,hecho_generador__a_traves_del_uso_de_las_tic,si_no
+ELE-029,elementos_tributo,Hecho Generador,Otros,hecho_generador__otros,si_no
+ELE-030,elementos_tributo,Hecho Generador,¿Cuáles?,hecho_generador__cuales,texto
+ELE-031,elementos_tributo,Periodo Gravable,Anual,periodo_gravable__anual,si_no
+ELE-032,elementos_tributo,Periodo Gravable,Semestral,periodo_gravable__semestral,si_no
+ELE-033,elementos_tributo,Periodo Gravable,Cuatrimestral,periodo_gravable__cuatrimestral,si_no
+ELE-034,elementos_tributo,Periodo Gravable,Trimestral,periodo_gravable__trimestral,si_no
+ELE-035,elementos_tributo,Periodo Gravable,Bimestral,periodo_gravable__bimestral,si_no
+ELE-036,elementos_tributo,Periodo Gravable,Mensual,periodo_gravable__mensual,si_no
+ELE-037,elementos_tributo,Periodo Gravable,Condiciones de Periodicidad; Sí son mas de Un Periodo,periodo_gravable__condiciones_de_periodicidad_si_son_mas_de_un_periodo,texto
+ELE-038,elementos_tributo,Causación del Ingreso para el ICA,"Fecha de Generación del 
+Primer Ingreso Gravable",causacion_del_ingreso_para_el_ica__fecha_de_generacion_del_primer_ingreso_gravable,si_no
+ELE-039,elementos_tributo,Causación del Ingreso para el ICA,Facción del Año: Inicio - Fin,causacion_del_ingreso_para_el_ica__faccion_del_ano_inicio_fin,si_no
+ELE-040,elementos_tributo,Causación del Ingreso para el ICA,Realización del Ingreso Art. 28 ET,causacion_del_ingreso_para_el_ica__realizacion_del_ingreso_art_28_et,si_no
+ELE-041,elementos_tributo,Causación del Ingreso para el ICA,Otros,causacion_del_ingreso_para_el_ica__otros,si_no
+ELE-042,elementos_tributo,Causación del Ingreso para el ICA,¿Cuáles?,causacion_del_ingreso_para_el_ica__cuales,texto
+ELE-043,elementos_tributo,Causación de los Servicios Públicos Domiciliarios para el ICA,Generación de Energía Ley 56 de 1981,causacion_de_los_servicios_publicos_domiciliarios_para_el_ica__generacion_de_energia_ley_56_de_1981,si_no
+ELE-044,elementos_tributo,Causación de los Servicios Públicos Domiciliarios para el ICA,Transmisión y Conexión de Energía,causacion_de_los_servicios_publicos_domiciliarios_para_el_ica__transmision_y_conexion_de_energia,si_no
+ELE-045,elementos_tributo,Causación de los Servicios Públicos Domiciliarios para el ICA,Transporte de Gas Combustible,causacion_de_los_servicios_publicos_domiciliarios_para_el_ica__transporte_de_gas_combustible,si_no
+ELE-046,elementos_tributo,Causación de los Servicios Públicos Domiciliarios para el ICA,"Energía Eléctrica de Empresas 
+No Generadoras",causacion_de_los_servicios_publicos_domiciliarios_para_el_ica__energia_electrica_de_empresas_no_generadoras,si_no
+ELE-047,elementos_tributo,Causación de los Servicios Públicos Domiciliarios para el ICA,¿Otros?,causacion_de_los_servicios_publicos_domiciliarios_para_el_ica__otros,si_no
+ELE-048,elementos_tributo,Causación de los Servicios Públicos Domiciliarios para el ICA,¿Cuáles?,causacion_de_los_servicios_publicos_domiciliarios_para_el_ica__cuales,texto
+ELE-049,elementos_tributo,Base Gravable,Ley 14 de 1983,base_gravable__ley_14_de_1983,si_no
+ELE-050,elementos_tributo,Base Gravable,Ley 1819 de 2016,base_gravable__ley_1819_de_2016,si_no
+ELE-051,elementos_tributo,Base Gravable,¿Otros?,base_gravable__otros,si_no
+ELE-052,elementos_tributo,Base Gravable,¿Cuáles?,base_gravable__cuales,texto
+ELE-053,elementos_tributo,Base Gravable Especial,"Intermediación: Agencias de Publicidad, Administradoras y Corredoras de Bienes Inmuebles y Corredores de Seguros",base_gravable_especial__intermediacion_agencias_de_publicidad_administradoras_y_corredoras_de_bienes_inmuebles_y_corredores_de_seguros,si_no
+ELE-054,elementos_tributo,Base Gravable Especial,Mercancías en Consignación,base_gravable_especial__mercancias_en_consignacion,si_no
+ELE-055,elementos_tributo,Base Gravable Especial,Distribuido de Gas Propano,base_gravable_especial__distribuido_de_gas_propano,si_no
+ELE-056,elementos_tributo,Base Gravable Especial,Cooperativas de Trabajo Asociado,base_gravable_especial__cooperativas_de_trabajo_asociado,si_no
+ELE-057,elementos_tributo,Base Gravable Especial,Temporales y Aseo y Vigilancia,base_gravable_especial__temporales_y_aseo_y_vigilancia,si_no
+ELE-058,elementos_tributo,Base Gravable Especial,"IPS, EPS, ARL y ARS",base_gravable_especial__ips_eps_arl_y_ars,si_no
+ELE-059,elementos_tributo,Base Gravable Especial,Industriales,base_gravable_especial__industriales,si_no
+ELE-060,elementos_tributo,Base Gravable Especial,"Margen Bruto de Comercialización 
+de los combustibles. Distribuidor 
+Mayorista",base_gravable_especial__margen_bruto_de_comercializacion_de_los_combustibles_distribuidor_mayorista,si_no
+ELE-061,elementos_tributo,Base Gravable Especial,"Margen Bruto de Comercialización 
+de los combustibles. Distribuidor 
+Minorista",base_gravable_especial__margen_bruto_de_comercializacion_de_los_combustibles_distribuidor_minorista,si_no
+ELE-062,elementos_tributo,Base Gravable Especial,"Distribución de Ingresos Transporte
+ Terrestre entre Empresa y Propietario",base_gravable_especial__distribucion_de_ingresos_transporte_terrestre_entre_empresa_y_propietario,si_no
+ELE-063,elementos_tributo,Base Gravable Especial,Impuesto al Consumo,base_gravable_especial__impuesto_al_consumo,si_no
+ELE-064,elementos_tributo,Base Gravable Especial,Venta de Medios de Pago,base_gravable_especial__venta_de_medios_de_pago,si_no
+ELE-065,elementos_tributo,Base Gravable Especial,Patrimonios Autónomos,base_gravable_especial__patrimonios_autonomos,si_no
+ELE-066,elementos_tributo,Base Gravable Especial,¿Cuál?,base_gravable_especial__cual,texto
+ELE-067,elementos_tributo,Base Gravable Especial,Arrendamientos,base_gravable_especial__arrendamientos,si_no
+ELE-068,elementos_tributo,Base Gravable Especial,¿Cuál?,base_gravable_especial__cual_2,texto
+ELE-069,elementos_tributo,Base Gravable Especial,¿Otra?,base_gravable_especial__otra,si_no
+ELE-070,elementos_tributo,Base Gravable Especial,¿Cuál?,base_gravable_especial__cual_3,texto
+ELE-071,elementos_tributo,Base Presunta Mínima,Valor expresado UVT,base_presunta_minima__valor_expresado_uvt,si_no
+ELE-072,elementos_tributo,Base Presunta Mínima,¿Cuántas UVT?,base_presunta_minima__cuantas_uvt,texto
+ELE-073,elementos_tributo,Base Presunta Mínima,Equivalente en Pesos,base_presunta_minima__equivalente_en_pesos,texto
+ELE-074,elementos_tributo,Base Presunta Mínima,Valor expresado SMMLV,base_presunta_minima__valor_expresado_smmlv,si_no
+ELE-075,elementos_tributo,Base Presunta Mínima,¿Cuántas SMMLV?,base_presunta_minima__cuantas_smmlv,texto
+ELE-076,elementos_tributo,Base Presunta Mínima,Equivalente en Pesos,base_presunta_minima__equivalente_en_pesos_2,texto
+ELE-077,elementos_tributo,Base Presunta Mínima,¿Otra?,base_presunta_minima__otra,si_no
+ELE-078,elementos_tributo,Base Presunta Mínima,¿Cuál?,base_presunta_minima__cual,texto
+ELE-079,elementos_tributo,Anticipo,Tarifa Porcentual,anticipo__tarifa_porcentual,texto
+ELE-080,elementos_tributo,Anticipo,Sobre que base,anticipo__sobre_que_base,texto
+ELE-081,elementos_tributo,Anticipo,¿Otra?,anticipo__otra,si_no
+ELE-082,elementos_tributo,Anticipo,¿Cuál?,anticipo__cual,texto
+EXE-001,exenciones_incentivos,Para Fomentar:,Inversión en Infraestructura,para_fomentar__inversion_en_infraestructura,si_no
+EXE-002,exenciones_incentivos,Para Fomentar:,Generación de Empleo,para_fomentar__generacion_de_empleo,si_no
+EXE-003,exenciones_incentivos,Para Fomentar:,Fortalecimiento Institucional,para_fomentar__fortalecimiento_institucional,si_no
+EXE-004,exenciones_incentivos,Para Fomentar:,Gestión Integral del  Riesgo,para_fomentar__gestion_integral_del_riesgo,si_no
+EXE-005,exenciones_incentivos,Para Fomentar:,¿Otra?,para_fomentar__otra,si_no
+EXE-006,exenciones_incentivos,Para Fomentar:,¿Cuál?,para_fomentar__cual,texto
+EXE-007,exenciones_incentivos,Tipo de Exención y Exclusión,Exoneración del Pago,tipo_de_exencion_y_exclusion__exoneracion_del_pago,si_no
+EXE-008,exenciones_incentivos,Tipo de Exención y Exclusión,Tarifa Preferencial,tipo_de_exencion_y_exclusion__tarifa_preferencial,si_no
+EXE-009,exenciones_incentivos,Tipo de Exención y Exclusión,Reducción de Tarifa,tipo_de_exencion_y_exclusion__reduccion_de_tarifa,si_no
+EXE-010,exenciones_incentivos,Tipo de Exención y Exclusión,¿Otros Tipos de Exención y Exclusión?,tipo_de_exencion_y_exclusion__otros_tipos_de_exencion_y_exclusion,si_no
+EXE-011,exenciones_incentivos,Tipo de Exención y Exclusión,¿Cuál?,tipo_de_exencion_y_exclusion__cual,texto
+EXE-012,exenciones_incentivos,Exoneración de pago,Por Tipo de Contribuyente,exoneracion_de_pago__por_tipo_de_contribuyente,si_no
+EXE-013,exenciones_incentivos,Exoneración de pago,¿Cuáles Contribuyentes?,exoneracion_de_pago__cuales_contribuyentes,texto
+EXE-014,exenciones_incentivos,Exoneración de pago,Por Actividad Económica,exoneracion_de_pago__por_actividad_economica,si_no
+EXE-015,exenciones_incentivos,Exoneración de pago,CIIU,exoneracion_de_pago__ciiu,texto
+EXE-016,exenciones_incentivos,Exoneración de pago,Mencione la Actividad Económica,exoneracion_de_pago__mencione_la_actividad_economica,texto
+EXE-017,exenciones_incentivos,Exoneración de pago,Plazo de Exención,exoneracion_de_pago__plazo_de_exencion,si_no
+EXE-018,exenciones_incentivos,Exoneración de pago,¿Cuánto Tiempo?,exoneracion_de_pago__cuanto_tiempo,texto
+EXE-019,exenciones_incentivos,Exoneración de pago,Anual,exoneracion_de_pago__anual,si_no
+EXE-020,exenciones_incentivos,Exoneración de pago,Semestral,exoneracion_de_pago__semestral,si_no
+EXE-021,exenciones_incentivos,Exoneración de pago,Cuatrimestral,exoneracion_de_pago__cuatrimestral,si_no
+EXE-022,exenciones_incentivos,Exoneración de pago,Trimestral,exoneracion_de_pago__trimestral,si_no
+EXE-023,exenciones_incentivos,Exoneración de pago,Bimestral,exoneracion_de_pago__bimestral,si_no
+EXE-024,exenciones_incentivos,Exoneración de pago,Mensual,exoneracion_de_pago__mensual,si_no
+EXE-025,exenciones_incentivos,Exoneración de pago,¿Otra Condición para la Exoneración de pago?,exoneracion_de_pago__otra_condicion_para_la_exoneracion_de_pago,si_no
+EXE-026,exenciones_incentivos,Exoneración de pago,¿Cuál?,exoneracion_de_pago__cual,texto
+EXE-027,exenciones_incentivos,Tarifa Preferencial,Por Tipo de Contribuyente,tarifa_preferencial__por_tipo_de_contribuyente,si_no
+EXE-028,exenciones_incentivos,Tarifa Preferencial,¿Cuáles Contribuyentes?,tarifa_preferencial__cuales_contribuyentes,texto
+EXE-029,exenciones_incentivos,Tarifa Preferencial,Por Actividad Económica,tarifa_preferencial__por_actividad_economica,si_no
+EXE-030,exenciones_incentivos,Tarifa Preferencial,CIIU,tarifa_preferencial__ciiu,texto
+EXE-031,exenciones_incentivos,Tarifa Preferencial,Mencione la Actividad Económica,tarifa_preferencial__mencione_la_actividad_economica,texto
+EXE-032,exenciones_incentivos,Tarifa Preferencial,Tarifa Preferencial,tarifa_preferencial__tarifa_preferencial,si_no
+EXE-033,exenciones_incentivos,Tarifa Preferencial,¿Qué Tarifa?,tarifa_preferencial__que_tarifa,texto
+EXE-034,exenciones_incentivos,Tarifa Preferencial,Plazo de Exención,tarifa_preferencial__plazo_de_exencion,si_no
+EXE-035,exenciones_incentivos,Tarifa Preferencial,¿Cuánto Tiempo?,tarifa_preferencial__cuanto_tiempo,texto
+EXE-036,exenciones_incentivos,Tarifa Preferencial,Anual,tarifa_preferencial__anual,si_no
+EXE-037,exenciones_incentivos,Tarifa Preferencial,Semestral,tarifa_preferencial__semestral,si_no
+EXE-038,exenciones_incentivos,Tarifa Preferencial,Cuatrimestral,tarifa_preferencial__cuatrimestral,si_no
+EXE-039,exenciones_incentivos,Tarifa Preferencial,Trimestral,tarifa_preferencial__trimestral,si_no
+EXE-040,exenciones_incentivos,Tarifa Preferencial,Bimestral,tarifa_preferencial__bimestral,si_no
+EXE-041,exenciones_incentivos,Tarifa Preferencial,Mensual,tarifa_preferencial__mensual,si_no
+EXE-042,exenciones_incentivos,Tarifa Preferencial,¿Otra Condición para la Tarifa Preferencial?,tarifa_preferencial__otra_condicion_para_la_tarifa_preferencial,si_no
+EXE-043,exenciones_incentivos,Tarifa Preferencial,¿Cuál?,tarifa_preferencial__cual,texto
+EXE-044,exenciones_incentivos,Reducción de Tarifa,Por Tipo de Contribuyente,reduccion_de_tarifa__por_tipo_de_contribuyente,si_no
+EXE-045,exenciones_incentivos,Reducción de Tarifa,¿Cuáles Contribuyentes?,reduccion_de_tarifa__cuales_contribuyentes,texto
+EXE-046,exenciones_incentivos,Reducción de Tarifa,Por Actividad Económica,reduccion_de_tarifa__por_actividad_economica,si_no
+EXE-047,exenciones_incentivos,Reducción de Tarifa,CIIU,reduccion_de_tarifa__ciiu,texto
+EXE-048,exenciones_incentivos,Reducción de Tarifa,Mencione la Actividad Económica,reduccion_de_tarifa__mencione_la_actividad_economica,texto
+EXE-049,exenciones_incentivos,Reducción de Tarifa,Plazo de Exención,reduccion_de_tarifa__plazo_de_exencion,si_no
+EXE-050,exenciones_incentivos,Reducción de Tarifa,¿Cuánto Tiempo?,reduccion_de_tarifa__cuanto_tiempo,texto
+EXE-051,exenciones_incentivos,Reducción de Tarifa,Anual,reduccion_de_tarifa__anual,si_no
+EXE-052,exenciones_incentivos,Reducción de Tarifa,Semestral,reduccion_de_tarifa__semestral,si_no
+EXE-053,exenciones_incentivos,Reducción de Tarifa,Cuatrimestral,reduccion_de_tarifa__cuatrimestral,si_no
+EXE-054,exenciones_incentivos,Reducción de Tarifa,Trimestral,reduccion_de_tarifa__trimestral,si_no
+EXE-055,exenciones_incentivos,Reducción de Tarifa,Bimestral,reduccion_de_tarifa__bimestral,si_no
+EXE-056,exenciones_incentivos,Reducción de Tarifa,Mensual,reduccion_de_tarifa__mensual,si_no
+EXE-057,exenciones_incentivos,Reducción de Tarifa,¿Otra Condiciones para la Reducción?,reduccion_de_tarifa__otra_condiciones_para_la_reduccion,si_no
+EXE-058,exenciones_incentivos,Reducción de Tarifa,¿Cuál?,reduccion_de_tarifa__cual,texto
+EXE-059,exenciones_incentivos,Otras Exenciones y Exclusiones,Por Tipo de Contribuyente,otras_exenciones_y_exclusiones__por_tipo_de_contribuyente,si_no
+EXE-060,exenciones_incentivos,Otras Exenciones y Exclusiones,¿Cuáles Contribuyentes?,otras_exenciones_y_exclusiones__cuales_contribuyentes,texto
+EXE-061,exenciones_incentivos,Otras Exenciones y Exclusiones,Por Actividad Económica,otras_exenciones_y_exclusiones__por_actividad_economica,si_no
+EXE-062,exenciones_incentivos,Otras Exenciones y Exclusiones,CIIU,otras_exenciones_y_exclusiones__ciiu,texto
+EXE-063,exenciones_incentivos,Otras Exenciones y Exclusiones,Mencione la Actividad Económica,otras_exenciones_y_exclusiones__mencione_la_actividad_economica,texto
+EXE-064,exenciones_incentivos,Otras Exenciones y Exclusiones,Plazo de Exención,otras_exenciones_y_exclusiones__plazo_de_exencion,si_no
+EXE-065,exenciones_incentivos,Otras Exenciones y Exclusiones,¿Cuánto Tiempo?,otras_exenciones_y_exclusiones__cuanto_tiempo,texto
+EXE-066,exenciones_incentivos,Otras Exenciones y Exclusiones,Anual,otras_exenciones_y_exclusiones__anual,si_no
+EXE-067,exenciones_incentivos,Otras Exenciones y Exclusiones,Semestral,otras_exenciones_y_exclusiones__semestral,si_no
+EXE-068,exenciones_incentivos,Otras Exenciones y Exclusiones,Cuatrimestral,otras_exenciones_y_exclusiones__cuatrimestral,si_no
+EXE-069,exenciones_incentivos,Otras Exenciones y Exclusiones,Trimestral,otras_exenciones_y_exclusiones__trimestral,si_no
+EXE-070,exenciones_incentivos,Otras Exenciones y Exclusiones,Bimestral,otras_exenciones_y_exclusiones__bimestral,si_no
+EXE-071,exenciones_incentivos,Otras Exenciones y Exclusiones,Mensual,otras_exenciones_y_exclusiones__mensual,si_no
+EXE-072,exenciones_incentivos,Otras Exenciones y Exclusiones,¿Otra Condición para la Exención o Exclusión?,otras_exenciones_y_exclusiones__otra_condicion_para_la_exencion_o_exclusion,si_no
+EXE-073,exenciones_incentivos,Otras Exenciones y Exclusiones,¿Cuál?,otras_exenciones_y_exclusiones__cual,texto
+EXE-074,exenciones_incentivos,Requisitos,Solicitud de Exención,requisitos__solicitud_de_exencion,si_no
+EXE-075,exenciones_incentivos,Requisitos,"Copia del Documento 
+de Constitución",requisitos__copia_del_documento_de_constitucion,si_no
+EXE-076,exenciones_incentivos,Requisitos,Certificado de la Cámara de Cio,requisitos__certificado_de_la_camara_de_cio,si_no
+EXE-077,exenciones_incentivos,Requisitos,Normas Ambientales,requisitos__normas_ambientales,si_no
+EXE-078,exenciones_incentivos,Requisitos,Uso de Suelo,requisitos__uso_de_suelo,si_no
+EXE-079,exenciones_incentivos,Requisitos,Paz y Salvo del Municipio,requisitos__paz_y_salvo_del_municipio,si_no
+EXE-080,exenciones_incentivos,Requisitos,¿Otros?,requisitos__otros,si_no
+EXE-081,exenciones_incentivos,Requisitos,¿Cuáles?,requisitos__cuales,texto
+EXE-082,exenciones_incentivos,Sanciones,Incumplimiento,sanciones__incumplimiento,si_no
+EXE-083,exenciones_incentivos,Sanciones,Inducir a Error,sanciones__inducir_a_error,si_no
+EXE-084,exenciones_incentivos,Sanciones,¿Otro Sanción?,sanciones__otro_sancion,si_no
+EXE-085,exenciones_incentivos,Sanciones,¿Cuál?,sanciones__cual,texto
+EXE-086,exenciones_incentivos,Sanciones,Sanción Monetaria,sanciones__sancion_monetaria,si_no
+EXE-087,exenciones_incentivos,Sanciones,Valor expresado UVT,sanciones__valor_expresado_uvt,si_no
+EXE-088,exenciones_incentivos,Sanciones,¿Cuantas UVT?,sanciones__cuantas_uvt,texto
+EXE-089,exenciones_incentivos,Sanciones,Equivalente en Pesos,sanciones__equivalente_en_pesos,texto
+EXE-090,exenciones_incentivos,Sanciones,Valor expresado SMMLV,sanciones__valor_expresado_smmlv,si_no
+EXE-091,exenciones_incentivos,Sanciones,¿Cuántos SMMLV?,sanciones__cuantos_smmlv,texto
+EXE-092,exenciones_incentivos,Sanciones,Equivalente en Pesos,sanciones__equivalente_en_pesos_2,texto
+EXE-093,exenciones_incentivos,Sanciones,Base de la Sanción,sanciones__base_de_la_sancion,texto
+EXE-094,exenciones_incentivos,Límites y Condiciones,Escriba el Presupuesto,limites_y_condiciones__escriba_el_presupuesto,texto
+EXE-095,exenciones_incentivos,Límites y Condiciones,Permanencia,limites_y_condiciones__permanencia,si_no
+EXE-096,exenciones_incentivos,Límites y Condiciones,"Exonera de Presentar 
+la Declaración",limites_y_condiciones__exonera_de_presentar_la_declaracion,si_no
+EXE-097,exenciones_incentivos,Límites y Condiciones,Exonera los Avisos y Tableros,limites_y_condiciones__exonera_los_avisos_y_tableros,si_no
+EXE-098,exenciones_incentivos,Límites y Condiciones,Exonera la Sobre Tasa Bomberil,limites_y_condiciones__exonera_la_sobre_tasa_bomberil,si_no
+EXE-099,exenciones_incentivos,Límites y Condiciones,¿Otra Limitación o Condición?,limites_y_condiciones__otra_limitacion_o_condicion,si_no
+EXE-100,exenciones_incentivos,Límites y Condiciones,¿Cuál?,limites_y_condiciones__cual,texto
+PRI-001,principios,PRINCIPIOS TRIBUTARIOS,Autonomía,principios_tributarios__autonomia,si_no
+PRI-002,principios,PRINCIPIOS TRIBUTARIOS,Buena fe,principios_tributarios__buena_fe,si_no
+PRI-003,principios,PRINCIPIOS TRIBUTARIOS,Celeridad,principios_tributarios__celeridad,si_no
+PRI-004,principios,PRINCIPIOS TRIBUTARIOS,Certeza Jurídica,principios_tributarios__certeza_juridica,si_no
+PRI-005,principios,PRINCIPIOS TRIBUTARIOS,Comodidad,principios_tributarios__comodidad,si_no
+PRI-006,principios,PRINCIPIOS TRIBUTARIOS,Competencia Material,principios_tributarios__competencia_material,si_no
+PRI-007,principios,PRINCIPIOS TRIBUTARIOS,Contradicción,principios_tributarios__contradiccion,si_no
+PRI-008,principios,PRINCIPIOS TRIBUTARIOS,Control Jurisdiccional,principios_tributarios__control_jurisdiccional,si_no
+PRI-009,principios,PRINCIPIOS TRIBUTARIOS,Deber de contribuir,principios_tributarios__deber_de_contribuir,si_no
+PRI-010,principios,PRINCIPIOS TRIBUTARIOS,Debido Proceso,principios_tributarios__debido_proceso,si_no
+PRI-011,principios,PRINCIPIOS TRIBUTARIOS,Economía,principios_tributarios__economia,si_no
+PRI-012,principios,PRINCIPIOS TRIBUTARIOS,Eficacia,principios_tributarios__eficacia,si_no
+PRI-013,principios,PRINCIPIOS TRIBUTARIOS,Eficiencia,principios_tributarios__eficiencia,si_no
+PRI-014,principios,PRINCIPIOS TRIBUTARIOS,Equidad,principios_tributarios__equidad,si_no
+PRI-015,principios,PRINCIPIOS TRIBUTARIOS,Exclusividad,principios_tributarios__exclusividad,si_no
+PRI-016,principios,PRINCIPIOS TRIBUTARIOS,Favorabilidad,principios_tributarios__favorabilidad,si_no
+PRI-017,principios,PRINCIPIOS TRIBUTARIOS,Generalidad,principios_tributarios__generalidad,si_no
+PRI-018,principios,PRINCIPIOS TRIBUTARIOS,Gradualidad,principios_tributarios__gradualidad,si_no
+PRI-019,principios,PRINCIPIOS TRIBUTARIOS,Igualdad,principios_tributarios__igualdad,si_no
+PRI-020,principios,PRINCIPIOS TRIBUTARIOS,Imparcialidad,principios_tributarios__imparcialidad,si_no
+PRI-021,principios,PRINCIPIOS TRIBUTARIOS,Irretroactividad,principios_tributarios__irretroactividad,si_no
+PRI-022,principios,PRINCIPIOS TRIBUTARIOS,Jerarquía de las Normas,principios_tributarios__jerarquia_de_las_normas,si_no
+PRI-023,principios,PRINCIPIOS TRIBUTARIOS,Justicia,principios_tributarios__justicia,si_no
+PRI-024,principios,PRINCIPIOS TRIBUTARIOS,Legalidad,principios_tributarios__legalidad,si_no
+PRI-025,principios,PRINCIPIOS TRIBUTARIOS,Lesividad,principios_tributarios__lesividad,si_no
+PRI-026,principios,PRINCIPIOS TRIBUTARIOS,Neutralidad,principios_tributarios__neutralidad,si_no
+PRI-027,principios,PRINCIPIOS TRIBUTARIOS,No confiscatoriedad,principios_tributarios__no_confiscatoriedad,si_no
+PRI-028,principios,PRINCIPIOS TRIBUTARIOS,Practicabilidad,principios_tributarios__practicabilidad,si_no
+PRI-029,principios,PRINCIPIOS TRIBUTARIOS,"Predeterminación
+de los tributos",principios_tributarios__predeterminacion_de_los_tributos,si_no
+PRI-030,principios,PRINCIPIOS TRIBUTARIOS,Progresividad,principios_tributarios__progresividad,si_no
+PRI-031,principios,PRINCIPIOS TRIBUTARIOS,Proporcionalidad,principios_tributarios__proporcionalidad,si_no
+PRI-032,principios,PRINCIPIOS TRIBUTARIOS,Protección a las Rentas,principios_tributarios__proteccion_a_las_rentas,si_no
+PRI-033,principios,PRINCIPIOS TRIBUTARIOS,Publicidad,principios_tributarios__publicidad,si_no
+PRI-034,principios,PRINCIPIOS TRIBUTARIOS,Razonabilidad,principios_tributarios__razonabilidad,si_no
+PRI-035,principios,PRINCIPIOS TRIBUTARIOS,"Representación
+Popular",principios_tributarios__representacion_popular,si_no
+PRI-036,principios,PRINCIPIOS TRIBUTARIOS,"Respecto por los 
+Derechos Fundamentales",principios_tributarios__respecto_por_los_derechos_fundamentales,si_no
+PRI-037,principios,PRINCIPIOS TRIBUTARIOS,"Responsabilidad 
+del estado",principios_tributarios__responsabilidad_del_estado,si_no
+PRI-038,principios,PRINCIPIOS TRIBUTARIOS,Suficiencia,principios_tributarios__suficiencia,si_no
+PRI-039,principios,PRINCIPIOS TRIBUTARIOS,Transparencia,principios_tributarios__transparencia,si_no
+PRI-040,principios,PRINCIPIOS TRIBUTARIOS,Unidad de Presupuesto,principios_tributarios__unidad_de_presupuesto,si_no
+PRI-041,principios,PRINCIPIOS TRIBUTARIOS,Universalidad,principios_tributarios__universalidad,si_no
+PRI-042,principios,PRINCIPIOS TRIBUTARIOS,"No aplica, no están expresados",principios_tributarios__no_aplica_no_estan_expresados,si_no
+PRI-043,principios,PRINCIPIOS TRIBUTARIOS,Otros,principios_tributarios__otros,si_no
+PRI-044,principios,PRINCIPIOS TRIBUTARIOS,¿Cuáles?,principios_tributarios__cuales,texto
+RPR-001,regimen_preferencial,Condiciones para Pertenecer al Régimen Preferencial,Aplica a Personas Naturales,condiciones_para_pertenecer_al_regimen_preferencial__aplica_a_personas_naturales,si_no
+RPR-002,regimen_preferencial,Condiciones para Pertenecer al Régimen Preferencial,Aplica a Personas Jurídicas,condiciones_para_pertenecer_al_regimen_preferencial__aplica_a_personas_juridicas,si_no
+RPR-003,regimen_preferencial,Condiciones para Pertenecer al Régimen Preferencial,¿Puede Ser Distribuidor?,condiciones_para_pertenecer_al_regimen_preferencial__puede_ser_distribuidor,si_no
+RPR-004,regimen_preferencial,Condiciones para Pertenecer al Régimen Preferencial,¿Puede Ser Usuario Aduanero?,condiciones_para_pertenecer_al_regimen_preferencial__puede_ser_usuario_aduanero,si_no
+RPR-005,regimen_preferencial,Condiciones para Pertenecer al Régimen Preferencial,Cooperativas,condiciones_para_pertenecer_al_regimen_preferencial__cooperativas,si_no
+RPR-006,regimen_preferencial,Condiciones para Pertenecer al Régimen Preferencial,Contratos de Colaboración Empresarial,condiciones_para_pertenecer_al_regimen_preferencial__contratos_de_colaboracion_empresarial,si_no
+RPR-007,regimen_preferencial,Condiciones para Pertenecer al Régimen Preferencial,Otros,condiciones_para_pertenecer_al_regimen_preferencial__otros,si_no
+RPR-008,regimen_preferencial,Condiciones para Pertenecer al Régimen Preferencial,¿Cuál?,condiciones_para_pertenecer_al_regimen_preferencial__cual,texto
+RPR-009,regimen_preferencial,Condiciones para Pertenecer al Régimen Preferencial,¿Tiene Condiciones?,condiciones_para_pertenecer_al_regimen_preferencial__tiene_condiciones,si_no
+RPR-010,regimen_preferencial,Condiciones para Pertenecer al Régimen Preferencial,¿Ingresos?,condiciones_para_pertenecer_al_regimen_preferencial__ingresos,si_no
+RPR-011,regimen_preferencial,Condiciones para Pertenecer al Régimen Preferencial,Valor expresado UVT,condiciones_para_pertenecer_al_regimen_preferencial__valor_expresado_uvt,si_no
+RPR-012,regimen_preferencial,Condiciones para Pertenecer al Régimen Preferencial,¿Cuantas UVT?,condiciones_para_pertenecer_al_regimen_preferencial__cuantas_uvt,texto
+RPR-013,regimen_preferencial,Condiciones para Pertenecer al Régimen Preferencial,Equivalente en Pesos,condiciones_para_pertenecer_al_regimen_preferencial__equivalente_en_pesos,texto
+RPR-014,regimen_preferencial,Condiciones para Pertenecer al Régimen Preferencial,Otra Unidad deMedida de los Ingresos,condiciones_para_pertenecer_al_regimen_preferencial__otra_unidad_demedida_de_los_ingresos,si_no
+RPR-015,regimen_preferencial,Condiciones para Pertenecer al Régimen Preferencial,¿Cuál?,condiciones_para_pertenecer_al_regimen_preferencial__cual_2,texto
+RPR-016,regimen_preferencial,Condiciones para Pertenecer al Régimen Preferencial,¿Establecimientos de Comercio?,condiciones_para_pertenecer_al_regimen_preferencial__establecimientos_de_comercio,si_no
+RPR-017,regimen_preferencial,Condiciones para Pertenecer al Régimen Preferencial,¿Cuantos Establecimientos?,condiciones_para_pertenecer_al_regimen_preferencial__cuantos_establecimientos,texto
+RPR-018,regimen_preferencial,Condiciones para Pertenecer al Régimen Preferencial,¿No Celebración de Contratos Superiores a?,condiciones_para_pertenecer_al_regimen_preferencial__no_celebracion_de_contratos_superiores_a,si_no
+RPR-019,regimen_preferencial,Condiciones para Pertenecer al Régimen Preferencial,Valor expresado UVT,condiciones_para_pertenecer_al_regimen_preferencial__valor_expresado_uvt_2,si_no
+RPR-020,regimen_preferencial,Condiciones para Pertenecer al Régimen Preferencial,¿Cuantas UVT?,condiciones_para_pertenecer_al_regimen_preferencial__cuantas_uvt_2,texto
+RPR-021,regimen_preferencial,Condiciones para Pertenecer al Régimen Preferencial,Equivalente en Pesos,condiciones_para_pertenecer_al_regimen_preferencial__equivalente_en_pesos_2,texto
+RPR-022,regimen_preferencial,Condiciones para Pertenecer al Régimen Preferencial,Otra Unidad deMedida de los Contratos,condiciones_para_pertenecer_al_regimen_preferencial__otra_unidad_demedida_de_los_contratos,si_no
+RPR-023,regimen_preferencial,Condiciones para Pertenecer al Régimen Preferencial,¿Cuál?,condiciones_para_pertenecer_al_regimen_preferencial__cual_3,texto
+RPR-024,regimen_preferencial,Condiciones para Pertenecer al Régimen Preferencial,"¿Monto en Consignaciones
+Bancarias?",condiciones_para_pertenecer_al_regimen_preferencial__monto_en_consignaciones_bancarias,si_no
+RPR-025,regimen_preferencial,Condiciones para Pertenecer al Régimen Preferencial,Valor expresado UVT,condiciones_para_pertenecer_al_regimen_preferencial__valor_expresado_uvt_3,si_no
+RPR-026,regimen_preferencial,Condiciones para Pertenecer al Régimen Preferencial,¿Cuantas UVT?,condiciones_para_pertenecer_al_regimen_preferencial__cuantas_uvt_3,texto
+RPR-027,regimen_preferencial,Condiciones para Pertenecer al Régimen Preferencial,Equivalente en Pesos,condiciones_para_pertenecer_al_regimen_preferencial__equivalente_en_pesos_3,texto
+RPR-028,regimen_preferencial,Condiciones para Pertenecer al Régimen Preferencial,No estar en el Régimen Simple RST,condiciones_para_pertenecer_al_regimen_preferencial__no_estar_en_el_regimen_simple_rst,si_no
+RPR-029,regimen_preferencial,Condiciones para Pertenecer al Régimen Preferencial,No ejercer una Profesión Liberal,condiciones_para_pertenecer_al_regimen_preferencial__no_ejercer_una_profesion_liberal,si_no
+RPR-030,regimen_preferencial,Condiciones para Pertenecer al Régimen Preferencial,Otra,condiciones_para_pertenecer_al_regimen_preferencial__otra,si_no
+RPR-031,regimen_preferencial,Condiciones para Pertenecer al Régimen Preferencial,¿Cuál?,condiciones_para_pertenecer_al_regimen_preferencial__cual_4,texto
+RPR-032,regimen_preferencial,Tarifa,Tarifa Única en Pesos,tarifa__tarifa_unica_en_pesos,si_no
+RPR-033,regimen_preferencial,Tarifa,Valor,tarifa__valor,texto
+RPR-034,regimen_preferencial,Tarifa,Valor expresado en Miles,tarifa__valor_expresado_en_miles,si_no
+RPR-035,regimen_preferencial,Tarifa,Tarifa,tarifa__tarifa,texto
+RPR-036,regimen_preferencial,Tarifa,Valor expresado en Porciento,tarifa__valor_expresado_en_porciento,si_no
+RPR-037,regimen_preferencial,Tarifa,Tarifa,tarifa__tarifa_2,texto
+RPR-038,regimen_preferencial,Tarifa,Otra,tarifa__otra,si_no
+RPR-039,regimen_preferencial,Tarifa,¿Cuál?,tarifa__cual,texto
+RPR-040,regimen_preferencial,Tarifa,Tarifa Progresiva,tarifa__tarifa_progresiva,si_no
+RPR-041,regimen_preferencial,Tarifa,Si la Tarifa es Prógresiva: Escribir los rangos de ingresos  y tarifas.,tarifa__si_la_tarifa_es_progresiva_escribir_los_rangos_de_ingresos_y_tarifas,texto
+RPR-042,regimen_preferencial,Tarifa,Exoneración a la Tarifa,tarifa__exoneracion_a_la_tarifa,si_no
+RPR-043,regimen_preferencial,Tarifa,Escribir los Rangos de tiempo y % de exoneración.,tarifa__escribir_los_rangos_de_tiempo_y_de_exoneracion,texto
+RPR-044,regimen_preferencial,Tarifa,Observaciones,tarifa__observaciones,texto
+RPR-045,regimen_preferencial,Actividades Económicas,Actrividad Industrial,actividades_economicas__actrividad_industrial,si_no
+RPR-046,regimen_preferencial,Actividades Económicas,Actividad Comercial,actividades_economicas__actividad_comercial,si_no
+RPR-047,regimen_preferencial,Actividades Económicas,Actividad de Servicios,actividades_economicas__actividad_de_servicios,si_no
+RPR-048,regimen_preferencial,Actividades Económicas,Otra,actividades_economicas__otra,si_no
+RPR-049,regimen_preferencial,Actividades Económicas,¿Cuál?,actividades_economicas__cual,texto
+RPR-050,regimen_preferencial,Actividades Económicas,"Codigos CIIU
+Actividad Industrial",actividades_economicas__codigos_ciiu_actividad_industrial,si_no
+RPR-051,regimen_preferencial,Actividades Económicas,Descripción,actividades_economicas__descripcion,si_no
+RPR-052,regimen_preferencial,Actividades Económicas,"Codigos CIIU
+Actividad Comercial",actividades_economicas__codigos_ciiu_actividad_comercial,si_no
+RPR-053,regimen_preferencial,Actividades Económicas,Descripción,actividades_economicas__descripcion_2,si_no
+RPR-054,regimen_preferencial,Actividades Económicas,"Codigos CIIU
+Actividad de Servicios",actividades_economicas__codigos_ciiu_actividad_de_servicios,si_no
+RST-001,regimen_simple,Vigencia,Año de Entrada en Vigencia,vigencia__ano_de_entrada_en_vigencia,texto
+RST-002,regimen_simple,Tarifas y Hechos Generadores,Incluye Avisos y Tableros,tarifas_y_hechos_generadores__incluye_avisos_y_tableros,si_no
+RST-003,regimen_simple,Tarifas y Hechos Generadores,Incluye Sobretasa Bomberil,tarifas_y_hechos_generadores__incluye_sobretasa_bomberil,si_no
+RST-004,regimen_simple,Tarifas y Hechos Generadores,"Tiendas pequeñas, mini-mercados, micro-mercados y peluquería",tarifas_y_hechos_generadores__tiendas_pequenas_mini_mercados_micro_mercados_y_peluqueria,si_no
+RST-005,regimen_simple,Tarifas y Hechos Generadores,Tarifa Comercial,tarifas_y_hechos_generadores__tarifa_comercial,si_no
+RST-006,regimen_simple,Tarifas y Hechos Generadores,Valor expresado en Miles,tarifas_y_hechos_generadores__valor_expresado_en_miles,si_no
+RST-007,regimen_simple,Tarifas y Hechos Generadores,Valor expresado en Porciento,tarifas_y_hechos_generadores__valor_expresado_en_porciento,si_no
+RST-008,regimen_simple,Tarifas y Hechos Generadores,Tarifa Progresiva,tarifas_y_hechos_generadores__tarifa_progresiva,si_no
+RST-009,regimen_simple,Tarifas y Hechos Generadores,Otra,tarifas_y_hechos_generadores__otra,si_no
+RST-010,regimen_simple,Tarifas y Hechos Generadores,¿Valor de la Tarifa?,tarifas_y_hechos_generadores__valor_de_la_tarifa,texto
+RST-011,regimen_simple,Tarifas y Hechos Generadores,Tarifa de Servicios,tarifas_y_hechos_generadores__tarifa_de_servicios,si_no
+RST-012,regimen_simple,Tarifas y Hechos Generadores,Valor expresado en Miles,tarifas_y_hechos_generadores__valor_expresado_en_miles_2,si_no
+RST-013,regimen_simple,Tarifas y Hechos Generadores,Valor expresado en Porciento,tarifas_y_hechos_generadores__valor_expresado_en_porciento_2,si_no
+RST-014,regimen_simple,Tarifas y Hechos Generadores,Tarifa Progresiva,tarifas_y_hechos_generadores__tarifa_progresiva_2,si_no
+RST-015,regimen_simple,Tarifas y Hechos Generadores,Otra,tarifas_y_hechos_generadores__otra_2,si_no
+RST-016,regimen_simple,Tarifas y Hechos Generadores,¿Valor de la Tarifa?,tarifas_y_hechos_generadores__valor_de_la_tarifa_2,texto
+RST-017,regimen_simple,Tarifas y Hechos Generadores,"Actividades comerciales al por mayor y detal; servicios técnicos y mecánicos en los que predomina el factor material sobre el intelectual, los electricistas, los albañiles, los servicios de construcción y electrodomésticos; actividades industriales, incluidas las de agro-industria, mini-industria y micro-industria; actividades de telecomunicaciones y las demás actividades no incluidas en los siguientes numerales",tarifas_y_hechos_generadores__actividades_comerciales_al_por_mayor_y_detal_servicios_tecnicos_y_mecanicos_en_los_que_predomina_el_factor_material_sobre_el_intelectual_los_electricistas_los_albaniles_los_servicios_de_construccion_y_electrodomesticos_actividades_industriales_incluidas_las_de_agro_industria_mini_industria_y_micro_industria_actividades_de_telecomunicaciones_y_las_demas_actividades_no_incluidas_en_los_siguientes_numerales,si_no
+RST-018,regimen_simple,Tarifas y Hechos Generadores,Tarifa Comercial,tarifas_y_hechos_generadores__tarifa_comercial_2,si_no
+RST-019,regimen_simple,Tarifas y Hechos Generadores,Valor expresado en Miles,tarifas_y_hechos_generadores__valor_expresado_en_miles_3,si_no
+RST-020,regimen_simple,Tarifas y Hechos Generadores,Valor expresado en Porciento,tarifas_y_hechos_generadores__valor_expresado_en_porciento_3,si_no
+RST-021,regimen_simple,Tarifas y Hechos Generadores,Tarifa Progresiva,tarifas_y_hechos_generadores__tarifa_progresiva_3,si_no
+RST-022,regimen_simple,Tarifas y Hechos Generadores,Otra,tarifas_y_hechos_generadores__otra_3,si_no
+RST-023,regimen_simple,Tarifas y Hechos Generadores,¿Valor de la Tarifa?,tarifas_y_hechos_generadores__valor_de_la_tarifa_3,texto
+RST-024,regimen_simple,Tarifas y Hechos Generadores,Tarifa de Servicios,tarifas_y_hechos_generadores__tarifa_de_servicios_2,si_no
+RST-025,regimen_simple,Tarifas y Hechos Generadores,Valor expresado en Miles,tarifas_y_hechos_generadores__valor_expresado_en_miles_4,si_no
+RST-026,regimen_simple,Tarifas y Hechos Generadores,Valor expresado en Porciento,tarifas_y_hechos_generadores__valor_expresado_en_porciento_4,si_no
+RST-027,regimen_simple,Tarifas y Hechos Generadores,Tarifa Progresiva,tarifas_y_hechos_generadores__tarifa_progresiva_4,si_no
+RST-028,regimen_simple,Tarifas y Hechos Generadores,Otra,tarifas_y_hechos_generadores__otra_4,si_no
+RST-029,regimen_simple,Tarifas y Hechos Generadores,¿Valor de la Tarifa?,tarifas_y_hechos_generadores__valor_de_la_tarifa_4,texto
+RST-030,regimen_simple,Tarifas y Hechos Generadores,Tarifa Industrial,tarifas_y_hechos_generadores__tarifa_industrial,si_no
+RST-031,regimen_simple,Tarifas y Hechos Generadores,Valor expresado en Miles,tarifas_y_hechos_generadores__valor_expresado_en_miles_5,si_no
+RST-032,regimen_simple,Tarifas y Hechos Generadores,Valor expresado en Porciento,tarifas_y_hechos_generadores__valor_expresado_en_porciento_5,si_no
+RST-033,regimen_simple,Tarifas y Hechos Generadores,Tarifa Progresiva,tarifas_y_hechos_generadores__tarifa_progresiva_5,si_no
+RST-034,regimen_simple,Tarifas y Hechos Generadores,Otra,tarifas_y_hechos_generadores__otra_5,si_no
+RST-035,regimen_simple,Tarifas y Hechos Generadores,¿Valor de la Tarifa?,tarifas_y_hechos_generadores__valor_de_la_tarifa_5,texto
+RST-036,regimen_simple,Tarifas y Hechos Generadores,"Servicios profesionales, de consultoría y científicos en los que predomine el factor intelectual sobre el material, incluidos los servicios profesionales liberales",tarifas_y_hechos_generadores__servicios_profesionales_de_consultoria_y_cientificos_en_los_que_predomine_el_factor_intelectual_sobre_el_material_incluidos_los_servicios_profesionales_liberales,si_no
+RST-037,regimen_simple,Tarifas y Hechos Generadores,Tarifa de Servicios,tarifas_y_hechos_generadores__tarifa_de_servicios_3,si_no
+RST-038,regimen_simple,Tarifas y Hechos Generadores,Valor expresado en Miles,tarifas_y_hechos_generadores__valor_expresado_en_miles_6,si_no
+RST-039,regimen_simple,Tarifas y Hechos Generadores,Valor expresado en Porciento,tarifas_y_hechos_generadores__valor_expresado_en_porciento_6,si_no
+RST-040,regimen_simple,Tarifas y Hechos Generadores,Tarifa Progresiva,tarifas_y_hechos_generadores__tarifa_progresiva_6,si_no
+RST-041,regimen_simple,Tarifas y Hechos Generadores,Otra,tarifas_y_hechos_generadores__otra_6,si_no
+RST-042,regimen_simple,Tarifas y Hechos Generadores,¿Valor de la Tarifa?,tarifas_y_hechos_generadores__valor_de_la_tarifa_6,texto
+RST-043,regimen_simple,Tarifas y Hechos Generadores,Tarifa Industrial,tarifas_y_hechos_generadores__tarifa_industrial_2,si_no
+RST-044,regimen_simple,Tarifas y Hechos Generadores,Valor expresado en Miles,tarifas_y_hechos_generadores__valor_expresado_en_miles_7,si_no
+RST-045,regimen_simple,Tarifas y Hechos Generadores,Valor expresado en Porciento,tarifas_y_hechos_generadores__valor_expresado_en_porciento_7,si_no
+RST-046,regimen_simple,Tarifas y Hechos Generadores,Tarifa Progresiva,tarifas_y_hechos_generadores__tarifa_progresiva_7,si_no
+RST-047,regimen_simple,Tarifas y Hechos Generadores,Otra,tarifas_y_hechos_generadores__otra_7,si_no
+RST-048,regimen_simple,Tarifas y Hechos Generadores,¿Valor de la Tarifa?,tarifas_y_hechos_generadores__valor_de_la_tarifa_7,texto
+RST-049,regimen_simple,Tarifas y Hechos Generadores,"Actividades de expendio de comidas y  bebidas, y actividades de transporte",tarifas_y_hechos_generadores__actividades_de_expendio_de_comidas_y_bebidas_y_actividades_de_transporte,si_no
+RST-050,regimen_simple,Tarifas y Hechos Generadores,Tarifa de Servicios,tarifas_y_hechos_generadores__tarifa_de_servicios_4,si_no
+RST-051,regimen_simple,Tarifas y Hechos Generadores,Valor expresado en Miles,tarifas_y_hechos_generadores__valor_expresado_en_miles_8,si_no
+RST-052,regimen_simple,Tarifas y Hechos Generadores,Valor expresado en Porciento,tarifas_y_hechos_generadores__valor_expresado_en_porciento_8,si_no
+RST-053,regimen_simple,Tarifas y Hechos Generadores,Tarifa Progresiva,tarifas_y_hechos_generadores__tarifa_progresiva_8,si_no
+RST-054,regimen_simple,Tarifas y Hechos Generadores,Otra,tarifas_y_hechos_generadores__otra_8,si_no
+RST-055,regimen_simple,Tarifas y Hechos Generadores,¿Valor de la Tarifa?,tarifas_y_hechos_generadores__valor_de_la_tarifa_8,texto
+RST-056,regimen_simple,Tarifas y Hechos Generadores,Otras Actividades Económicas,tarifas_y_hechos_generadores__otras_actividades_economicas,si_no
+RST-057,regimen_simple,Tarifas y Hechos Generadores,CIIU,tarifas_y_hechos_generadores__ciiu,texto
+RST-058,regimen_simple,Tarifas y Hechos Generadores,Mencione la Actividad Económica,tarifas_y_hechos_generadores__mencione_la_actividad_economica,texto
+RST-059,regimen_simple,Tarifas y Hechos Generadores,Tarifa,tarifas_y_hechos_generadores__tarifa,si_no
+RST-060,regimen_simple,Tarifas y Hechos Generadores,Valor expresado en Miles,tarifas_y_hechos_generadores__valor_expresado_en_miles_9,si_no
+RST-061,regimen_simple,Tarifas y Hechos Generadores,Valor expresado en Porciento,tarifas_y_hechos_generadores__valor_expresado_en_porciento_9,si_no
+RST-062,regimen_simple,Tarifas y Hechos Generadores,Tarifa Progresiva,tarifas_y_hechos_generadores__tarifa_progresiva_9,si_no
+RST-063,regimen_simple,Tarifas y Hechos Generadores,Otra,tarifas_y_hechos_generadores__otra_9,si_no
+RST-064,regimen_simple,Tarifas y Hechos Generadores,¿Valor de la Tarifa?,tarifas_y_hechos_generadores__valor_de_la_tarifa_9,texto
+RST-065,regimen_simple,Territorialidad en el RST,Comercial,territorialidad_en_el_rst__comercial,si_no
+RST-066,regimen_simple,Territorialidad en el RST,Ofinina Principal,territorialidad_en_el_rst__ofinina_principal,si_no
+RST-067,regimen_simple,Territorialidad en el RST,Sucursal,territorialidad_en_el_rst__sucursal,si_no
+RST-068,regimen_simple,Territorialidad en el RST,Agencia u Oficina,territorialidad_en_el_rst__agencia_u_oficina,si_no
+RST-069,regimen_simple,Territorialidad en el RST,¿Otra?,territorialidad_en_el_rst__otra,si_no
+RST-070,regimen_simple,Territorialidad en el RST,¿Cuál?,territorialidad_en_el_rst__cual,texto
+RST-071,regimen_simple,Requisitos para Pertenecer al RST en el ICA,Persona Natural,requisitos_para_pertenecer_al_rst_en_el_ica__persona_natural,si_no
+RST-072,regimen_simple,Requisitos para Pertenecer al RST en el ICA,Persona Jurídica,requisitos_para_pertenecer_al_rst_en_el_ica__persona_juridica,si_no
+RST-073,regimen_simple,Requisitos para Pertenecer al RST en el ICA,Un Establecimiento de Comercio,requisitos_para_pertenecer_al_rst_en_el_ica__un_establecimiento_de_comercio,si_no
+RST-074,regimen_simple,Requisitos para Pertenecer al RST en el ICA,Ingresos Inferiorees a 2500 UVT,requisitos_para_pertenecer_al_rst_en_el_ica__ingresos_inferiorees_a_2500_uvt,si_no
+RST-075,regimen_simple,Requisitos para Pertenecer al RST en el ICA,Hubiese Presentado el ICA,requisitos_para_pertenecer_al_rst_en_el_ica__hubiese_presentado_el_ica,si_no
+RST-076,regimen_simple,Requisitos para Pertenecer al RST en el ICA,¿Otra?,requisitos_para_pertenecer_al_rst_en_el_ica__otra,si_no
+RST-077,regimen_simple,Requisitos para Pertenecer al RST en el ICA,¿Cuál?,requisitos_para_pertenecer_al_rst_en_el_ica__cual,texto
+RST-078,regimen_simple,Inclusión al RST,El Contribueynte Envia la Solicitud,inclusion_al_rst__el_contribueynte_envia_la_solicitud,si_no
+RST-079,regimen_simple,Inclusión al RST,Por Oficio,inclusion_al_rst__por_oficio,si_no
+RST-080,regimen_simple,Inclusión al RST,¿Otra?,inclusion_al_rst__otra,si_no
+RST-081,regimen_simple,Inclusión al RST,¿Cuál?,inclusion_al_rst__cual,texto
+RST-082,regimen_simple,Exclusión al RST,Incumplimiento de los Requisitos,exclusion_al_rst__incumplimiento_de_los_requisitos,si_no
+RST-083,regimen_simple,Exclusión al RST,Por Solicitud del Contribuyente,exclusion_al_rst__por_solicitud_del_contribuyente,si_no
+RST-084,regimen_simple,Exclusión al RST,Por Ingresos Ordinarios y Extraordinarios Superiores a 2.500 UVT,exclusion_al_rst__por_ingresos_ordinarios_y_extraordinarios_superiores_a_2_500_uvt,si_no
+RST-085,regimen_simple,Exclusión al RST,¿Otra?,exclusion_al_rst__otra,si_no
+RST-086,regimen_simple,Exclusión al RST,¿Cuál?,exclusion_al_rst__cual,texto
+SBO-001,sobretasa_bomberil,Sujeto Pasivo,Contribuyentes del ICA,sujeto_pasivo__contribuyentes_del_ica,si_no
+SBO-002,sobretasa_bomberil,Sujeto Pasivo,Contribuyentes del Predial,sujeto_pasivo__contribuyentes_del_predial,si_no
+SBO-003,sobretasa_bomberil,Sujeto Pasivo,Otros,sujeto_pasivo__otros,si_no
+SBO-004,sobretasa_bomberil,Sujeto Pasivo,¿Cuáles?,sujeto_pasivo__cuales,texto
+SBO-005,sobretasa_bomberil,Hecho Generador,"Realización de Actividades
+Sujetas al ICA",hecho_generador__realizacion_de_actividades_sujetas_al_ica,si_no
+SBO-006,sobretasa_bomberil,Hecho Generador,Posesión de  Bienes Inmuebles,hecho_generador__posesion_de_bienes_inmuebles,si_no
+SBO-007,sobretasa_bomberil,Hecho Generador,Otros,hecho_generador__otros,si_no
+SBO-008,sobretasa_bomberil,Hecho Generador,¿Cuáles?,hecho_generador__cuales,texto
+SBO-009,sobretasa_bomberil,Base Gravable,Impuesto de ICA,base_gravable__impuesto_de_ica,si_no
+SBO-010,sobretasa_bomberil,Base Gravable,"Impuesto de ICA + Avisos
+Tableros",base_gravable__impuesto_de_ica_avisos_tableros,si_no
+SBO-011,sobretasa_bomberil,Base Gravable,Impuesto Predial,base_gravable__impuesto_predial,si_no
+SBO-012,sobretasa_bomberil,Base Gravable,Avalúos,base_gravable__avaluos,si_no
+SBO-013,sobretasa_bomberil,Base Gravable,Otros,base_gravable__otros,si_no
+SBO-014,sobretasa_bomberil,Base Gravable,¿Cuáles?,base_gravable__cuales,texto
+SBO-015,sobretasa_bomberil,Tarifa,Tarifa Porcentual,tarifa__tarifa_porcentual,si_no
+SBO-016,sobretasa_bomberil,Tarifa,Valor Porcentual,tarifa__valor_porcentual,texto
+SBO-017,sobretasa_bomberil,Tarifa,Otras,tarifa__otras,si_no
+SBO-018,sobretasa_bomberil,Tarifa,¿Cuáles?,tarifa__cuales,texto
+SFI-001,sector_financiero,Entidades del Sector Financiero,Bancos,entidades_del_sector_financiero__bancos,si_no
+SFI-002,sector_financiero,Entidades del Sector Financiero,Corporaciones Financieras,entidades_del_sector_financiero__corporaciones_financieras,si_no
+SFI-003,sector_financiero,Entidades del Sector Financiero,Almacenes Generales de Depósito,entidades_del_sector_financiero__almacenes_generales_de_deposito,si_no
+SFI-004,sector_financiero,Entidades del Sector Financiero,Compañías de Seguros,entidades_del_sector_financiero__companias_de_seguros,si_no
+SFI-005,sector_financiero,Entidades del Sector Financiero,Compañías de Seguros de Vida,entidades_del_sector_financiero__companias_de_seguros_de_vida,si_no
+SFI-006,sector_financiero,Entidades del Sector Financiero,Compañías Reaseguradoras,entidades_del_sector_financiero__companias_reaseguradoras,si_no
+SFI-007,sector_financiero,Entidades del Sector Financiero,Compañías de Financiamiento Comercial,entidades_del_sector_financiero__companias_de_financiamiento_comercial,si_no
+SFI-008,sector_financiero,Entidades del Sector Financiero,Sociedades de Capitalización,entidades_del_sector_financiero__sociedades_de_capitalizacion,si_no
+SFI-009,sector_financiero,Entidades del Sector Financiero,Comisionistas de Bolsa,entidades_del_sector_financiero__comisionistas_de_bolsa,si_no
+SFI-010,sector_financiero,Entidades del Sector Financiero,Demás Establecimientos de Crédito,entidades_del_sector_financiero__demas_establecimientos_de_credito,si_no
+SFI-011,sector_financiero,Entidades del Sector Financiero,Otros,entidades_del_sector_financiero__otros,si_no
+SFI-012,sector_financiero,Entidades del Sector Financiero,¿Cuáles?,entidades_del_sector_financiero__cuales,texto
+SFI-013,sector_financiero,Bancos,Cambios: Posición y Certificado de Cambios,bancos__cambios_posicion_y_certificado_de_cambios,si_no
+SFI-014,sector_financiero,Bancos,Comisiones de Operaciones en Moneda Nacional y Extranjera,bancos__comisiones_de_operaciones_en_moneda_nacional_y_extranjera,si_no
+SFI-015,sector_financiero,Bancos,Intereses de Operaciones con Entidades Públicas y en Moneda Nacional y Extranjera,bancos__intereses_de_operaciones_con_entidades_publicas_y_en_moneda_nacional_y_extranjera,si_no
+SFI-016,sector_financiero,Bancos,Rendimiento de Inversiones de la Sección de Ahorros,bancos__rendimiento_de_inversiones_de_la_seccion_de_ahorros,si_no
+SFI-017,sector_financiero,Bancos,Operaciones con Tarjeta de Crédito,bancos__operaciones_con_tarjeta_de_credito,si_no
+SFI-018,sector_financiero,Bancos,Ingresos Varios,bancos__ingresos_varios,si_no
+SFI-019,sector_financiero,Bancos,¿Otra?,bancos__otra,si_no
+SFI-020,sector_financiero,Bancos,¿Cuál?,bancos__cual,texto
+SFI-021,sector_financiero,Corporaciones Financieras,Cambios: Posición y Certificado de Cambios,corporaciones_financieras__cambios_posicion_y_certificado_de_cambios,si_no
+SFI-022,sector_financiero,Corporaciones Financieras,Comisiones de Operaciones en Moneda Nacional y Extranjera,corporaciones_financieras__comisiones_de_operaciones_en_moneda_nacional_y_extranjera,si_no
+SFI-023,sector_financiero,Corporaciones Financieras,Intereses de Operaciones con Entidades Públicas y en Moneda Nacional y Extranjera,corporaciones_financieras__intereses_de_operaciones_con_entidades_publicas_y_en_moneda_nacional_y_extranjera,si_no
+SFI-024,sector_financiero,Corporaciones Financieras,Rendimiento de Inversiones de la Sección de Ahorros,corporaciones_financieras__rendimiento_de_inversiones_de_la_seccion_de_ahorros,si_no
+SFI-025,sector_financiero,Corporaciones Financieras,Ingresos Varios,corporaciones_financieras__ingresos_varios,si_no
+SFI-026,sector_financiero,Corporaciones Financieras,¿Otra?,corporaciones_financieras__otra,si_no
+SFI-027,sector_financiero,Corporaciones Financieras,¿Cuál?,corporaciones_financieras__cual,texto
+SFI-028,sector_financiero,Corporaciones de Ahorro y Vivienda,Intereses,corporaciones_de_ahorro_y_vivienda__intereses,si_no
+SFI-029,sector_financiero,Corporaciones de Ahorro y Vivienda,Comisiones,corporaciones_de_ahorro_y_vivienda__comisiones,si_no
+SFI-030,sector_financiero,Corporaciones de Ahorro y Vivienda,Ingresos Varios,corporaciones_de_ahorro_y_vivienda__ingresos_varios,si_no
+SFI-031,sector_financiero,Corporaciones de Ahorro y Vivienda,Corrección Monetaria,corporaciones_de_ahorro_y_vivienda__correccion_monetaria,si_no
+SFI-032,sector_financiero,Corporaciones de Ahorro y Vivienda,¿Otra?,corporaciones_de_ahorro_y_vivienda__otra,si_no
+SFI-033,sector_financiero,Corporaciones de Ahorro y Vivienda,¿Cuál?,corporaciones_de_ahorro_y_vivienda__cual,texto
+SFI-034,sector_financiero,Seguros y Reaseguros,Primas Retenidas,seguros_y_reaseguros__primas_retenidas,si_no
+SFI-035,sector_financiero,Seguros y Reaseguros,¿Otra?,seguros_y_reaseguros__otra,si_no
+SFI-036,sector_financiero,Seguros y Reaseguros,¿Cuál?,seguros_y_reaseguros__cual,texto
+SFI-037,sector_financiero,Compañías de Financiamiento Comercial,Intereses,companias_de_financiamiento_comercial__intereses,si_no
+SFI-038,sector_financiero,Compañías de Financiamiento Comercial,Comisiones,companias_de_financiamiento_comercial__comisiones,si_no
+SFI-039,sector_financiero,Compañías de Financiamiento Comercial,Ingresos Varios,companias_de_financiamiento_comercial__ingresos_varios,si_no
+SFI-040,sector_financiero,Compañías de Financiamiento Comercial,¿Otra?,companias_de_financiamiento_comercial__otra,si_no
+SFI-041,sector_financiero,Compañías de Financiamiento Comercial,¿Cuál?,companias_de_financiamiento_comercial__cual,texto
+SFI-042,sector_financiero,Almacenes Generales de Depósito,Servicios de Almacenaje en Bodega y Silos,almacenes_generales_de_deposito__servicios_de_almacenaje_en_bodega_y_silos,si_no
+SFI-043,sector_financiero,Almacenes Generales de Depósito,Servicios de Aduana,almacenes_generales_de_deposito__servicios_de_aduana,si_no
+SFI-044,sector_financiero,Almacenes Generales de Depósito,Servicios Varios,almacenes_generales_de_deposito__servicios_varios,si_no
+SFI-045,sector_financiero,Almacenes Generales de Depósito,Intereses Percibidos,almacenes_generales_de_deposito__intereses_percibidos,si_no
+SFI-046,sector_financiero,Almacenes Generales de Depósito,Comisiones Recibidas,almacenes_generales_de_deposito__comisiones_recibidas,si_no
+SFI-047,sector_financiero,Almacenes Generales de Depósito,Ingresos Varios,almacenes_generales_de_deposito__ingresos_varios,si_no
+SFI-048,sector_financiero,Almacenes Generales de Depósito,¿Otra?,almacenes_generales_de_deposito__otra,si_no
+SFI-049,sector_financiero,Almacenes Generales de Depósito,¿Cuál?,almacenes_generales_de_deposito__cual,texto
+SFI-050,sector_financiero,Sociedades de Capitalización,Intereses,sociedades_de_capitalizacion__intereses,si_no
+SFI-051,sector_financiero,Sociedades de Capitalización,Comisiones,sociedades_de_capitalizacion__comisiones,si_no
+SFI-052,sector_financiero,Sociedades de Capitalización,Dividendos,sociedades_de_capitalizacion__dividendos,si_no
+SFI-053,sector_financiero,Sociedades de Capitalización,Ingresos Varios,sociedades_de_capitalizacion__ingresos_varios,si_no
+SFI-054,sector_financiero,Sociedades de Capitalización,¿Otra?,sociedades_de_capitalizacion__otra,si_no
+SFI-055,sector_financiero,Sociedades de Capitalización,¿Cuál?,sociedades_de_capitalizacion__cual,texto
+SFI-056,sector_financiero,Comisionistas de Bolsa,Comisiones de Operaciones en Moneda Nacional y Extranjera,comisionistas_de_bolsa__comisiones_de_operaciones_en_moneda_nacional_y_extranjera,si_no
+SFI-057,sector_financiero,Comisionistas de Bolsa,Intereses de Operaciones con Entidades Públicas y en Moneda Nacional y Extranjera,comisionistas_de_bolsa__intereses_de_operaciones_con_entidades_publicas_y_en_moneda_nacional_y_extranjera,si_no
+SFI-058,sector_financiero,Comisionistas de Bolsa,Rendimiento de Inversiones de la Sección de Ahorros,comisionistas_de_bolsa__rendimiento_de_inversiones_de_la_seccion_de_ahorros,si_no
+SFI-059,sector_financiero,Comisionistas de Bolsa,Otros Rendimientos Financieros,comisionistas_de_bolsa__otros_rendimientos_financieros,si_no
+SFI-060,sector_financiero,Comisionistas de Bolsa,Ingresos Varios,comisionistas_de_bolsa__ingresos_varios,si_no
+SFI-061,sector_financiero,Comisionistas de Bolsa,¿Otra?,comisionistas_de_bolsa__otra,si_no
+SFI-062,sector_financiero,Comisionistas de Bolsa,¿Cuál?,comisionistas_de_bolsa__cual,texto
+SFI-063,sector_financiero,Demás Establecimientos de Crédito,Cambios: Posición y Certificado de Cambios,demas_establecimientos_de_credito__cambios_posicion_y_certificado_de_cambios,si_no
+SFI-064,sector_financiero,Demás Establecimientos de Crédito,Comisiones de Operaciones en Moneda Nacional y Extranjera,demas_establecimientos_de_credito__comisiones_de_operaciones_en_moneda_nacional_y_extranjera,si_no
+SFI-065,sector_financiero,Demás Establecimientos de Crédito,Intereses de Operaciones con Entidades Públicas y en Moneda Nacional y Extranjera,demas_establecimientos_de_credito__intereses_de_operaciones_con_entidades_publicas_y_en_moneda_nacional_y_extranjera,si_no
+SFI-066,sector_financiero,Demás Establecimientos de Crédito,Rendimiento de Inversiones de la Sección de Ahorros,demas_establecimientos_de_credito__rendimiento_de_inversiones_de_la_seccion_de_ahorros,si_no
+SFI-067,sector_financiero,Demás Establecimientos de Crédito,Operaciones con Tarjeta de Crédito,demas_establecimientos_de_credito__operaciones_con_tarjeta_de_credito,si_no
+SFI-068,sector_financiero,Demás Establecimientos de Crédito,Ingresos Varios,demas_establecimientos_de_credito__ingresos_varios,si_no
+SFI-069,sector_financiero,Demás Establecimientos de Crédito,¿Otra?,demas_establecimientos_de_credito__otra,si_no
+SFI-070,sector_financiero,Demás Establecimientos de Crédito,¿Cuál?,demas_establecimientos_de_credito__cual,texto
+SFI-071,sector_financiero,Banco de la República,Cambios: Posición y Certificado de Cambios,banco_de_la_republica__cambios_posicion_y_certificado_de_cambios,si_no
+SFI-072,sector_financiero,Banco de la República,Comisiones de Operaciones en Moneda Nacional y Extranjera,banco_de_la_republica__comisiones_de_operaciones_en_moneda_nacional_y_extranjera,si_no
+SFI-073,sector_financiero,Banco de la República,Intereses de Operaciones con Entidades Públicas y en Moneda Nacional y Extranjera,banco_de_la_republica__intereses_de_operaciones_con_entidades_publicas_y_en_moneda_nacional_y_extranjera,si_no
+SFI-074,sector_financiero,Banco de la República,"Rendimiento de Inversiones 
+de la Sección de Ahorros",banco_de_la_republica__rendimiento_de_inversiones_de_la_seccion_de_ahorros,si_no
+SFI-075,sector_financiero,Banco de la República,Operaciones con Tarjeta de Crédito,banco_de_la_republica__operaciones_con_tarjeta_de_credito,si_no
+SFI-076,sector_financiero,Banco de la República,Ingresos Varios,banco_de_la_republica__ingresos_varios,si_no
+SFI-077,sector_financiero,Banco de la República,¿Otra?,banco_de_la_republica__otra,si_no
+SFI-078,sector_financiero,Banco de la República,¿Cuál?,banco_de_la_republica__cual,texto
+SFI-079,sector_financiero,Banco de la República,Exclusiones,banco_de_la_republica__exclusiones,si_no
+SFI-080,sector_financiero,Banco de la República,Intereses por Cupos Ordinarios y Extraordinarios Concedidos a Entidades Financieras,banco_de_la_republica__intereses_por_cupos_ordinarios_y_extraordinarios_concedidos_a_entidades_financieras,si_no
+SFI-081,sector_financiero,Banco de la República,Otros Cupos de Crédito  Autorizados por la Junta Directiva,banco_de_la_republica__otros_cupos_de_credito_autorizados_por_la_junta_directiva,si_no
+SFI-082,sector_financiero,Banco de la República,Líneas de Crédito de Fomento,banco_de_la_republica__lineas_de_credito_de_fomento,si_no
+SFI-083,sector_financiero,Banco de la República,Préstamos al Gobierno Nacional,banco_de_la_republica__prestamos_al_gobierno_nacional,si_no
+SFI-084,sector_financiero,Banco de la República,¿Otra?,banco_de_la_republica__otra_2,si_no
+SFI-085,sector_financiero,Banco de la República,¿Cuál?,banco_de_la_republica__cual_2,texto
+SFI-086,sector_financiero,Pago Complementario,Valor expresado UVT,pago_complementario__valor_expresado_uvt,si_no
+SFI-087,sector_financiero,Pago Complementario,¿Cuántas UVT?,pago_complementario__cuantas_uvt,texto
+SFI-088,sector_financiero,Pago Complementario,Equivalente en Pesos,pago_complementario__equivalente_en_pesos,texto
+SFI-089,sector_financiero,Pago Complementario,Valor expresado SMMLV,pago_complementario__valor_expresado_smmlv,si_no
+SFI-090,sector_financiero,Pago Complementario,¿Cuántas SMMLV?,pago_complementario__cuantas_smmlv,texto
+SFI-091,sector_financiero,Pago Complementario,Equivalente en Pesos,pago_complementario__equivalente_en_pesos_2,texto
+SFI-092,sector_financiero,Pago Complementario,¿Otra?,pago_complementario__otra,si_no
+SFI-093,sector_financiero,Pago Complementario,¿Cuál y valor?,pago_complementario__cual_y_valor,texto
+SFI-094,sector_financiero,Causación y Territorialidad en el Sector Financiero,Oficina Principal,causacion_y_territorialidad_en_el_sector_financiero__oficina_principal,si_no
+SFI-095,sector_financiero,Causación y Territorialidad en el Sector Financiero,Sucursal,causacion_y_territorialidad_en_el_sector_financiero__sucursal,si_no
+SFI-096,sector_financiero,Causación y Territorialidad en el Sector Financiero,Agencia u Oficina,causacion_y_territorialidad_en_el_sector_financiero__agencia_u_oficina,si_no
+SFI-097,sector_financiero,Causación y Territorialidad en el Sector Financiero,¿Otra?,causacion_y_territorialidad_en_el_sector_financiero__otra,si_no
+SFI-098,sector_financiero,Causación y Territorialidad en el Sector Financiero,¿Cuál?,causacion_y_territorialidad_en_el_sector_financiero__cual,texto
+TAR-001,tarifas,Tarifas de ICA e-Commerce,Servicio de Procesamiento,tarifas_de_ica_e_commerce__servicio_de_procesamiento,texto
+TAR-002,tarifas,Tarifas de ICA e-Commerce,Almacenamiento Masivo de Datos,tarifas_de_ica_e_commerce__almacenamiento_masivo_de_datos,texto
+TAR-003,tarifas,Tarifas de ICA e-Commerce,Comercio de Datos,tarifas_de_ica_e_commerce__comercio_de_datos,texto
+TAR-004,tarifas,Tarifas de ICA e-Commerce,Plataformas Digitales de Economía Colaborativa,tarifas_de_ica_e_commerce__plataformas_digitales_de_economia_colaborativa,texto
+TAR-005,tarifas,Tarifas de ICA e-Commerce,Descarga o Consumo de Contenidos Digitales,tarifas_de_ica_e_commerce__descarga_o_consumo_de_contenidos_digitales,texto
+TAR-006,tarifas,Tarifas de ICA e-Commerce,Servicios de Mensajería  de Uso de Plataformas,tarifas_de_ica_e_commerce__servicios_de_mensajeria_de_uso_de_plataformas,texto
+TAR-007,tarifas,Tarifas de ICA e-Commerce,Venta de Bienes y Servicios  a Través de Plataformas de e-Commerce,tarifas_de_ica_e_commerce__venta_de_bienes_y_servicios_a_traves_de_plataformas_de_e_commerce,texto
+TAR-008,tarifas,Tarifas de ICA e-Commerce,Publicidad online.,tarifas_de_ica_e_commerce__publicidad_online,texto
+TAR-009,tarifas,Tarifas de ICA e-Commerce,Servicios de Transmisión Libre,tarifas_de_ica_e_commerce__servicios_de_transmision_libre,texto
+TAR-010,tarifas,Tarifas de ICA e-Commerce,Las Suscripciones Digitales a Medios Audiovisuales,tarifas_de_ica_e_commerce__las_suscripciones_digitales_a_medios_audiovisuales,texto
+TAR-011,tarifas,Tarifas de ICA e-Commerce,No precisa los Hechos Sujetos a ICA,tarifas_de_ica_e_commerce__no_precisa_los_hechos_sujetos_a_ica,texto
+TER-001,territorialidad,IDENTIFICACIÓN DEL ACUERDO,Ley 14 de 1983,identificacion_del_acuerdo__ley_14_de_1983,si_no
+TER-002,territorialidad,IDENTIFICACIÓN DEL ACUERDO,Ley 1819 de 2016,identificacion_del_acuerdo__ley_1819_de_2016,si_no
+TER-003,territorialidad,IDENTIFICACIÓN DEL ACUERDO,¿Otra?,identificacion_del_acuerdo__otra,si_no
+TER-004,territorialidad,IDENTIFICACIÓN DEL ACUERDO,¿Cuál?,identificacion_del_acuerdo__cual,texto
+TER-005,territorialidad,IDENTIFICACIÓN DEL ACUERDO,Industrial,identificacion_del_acuerdo__industrial,si_no
+TER-006,territorialidad,IDENTIFICACIÓN DEL ACUERDO,Comercial:,identificacion_del_acuerdo__comercial,si_no
+TER-007,territorialidad,IDENTIFICACIÓN DEL ACUERDO,Establecimiento de Comercio,identificacion_del_acuerdo__establecimiento_de_comercio,si_no
+TER-008,territorialidad,IDENTIFICACIÓN DEL ACUERDO,"Pactan los Elementos
+Esenciales de la Venta",identificacion_del_acuerdo__pactan_los_elementos_esenciales_de_la_venta,si_no
+TER-009,territorialidad,IDENTIFICACIÓN DEL ACUERDO,Ventas a través del e-Commerce,identificacion_del_acuerdo__ventas_a_traves_del_e_commerce,si_no
+TER-010,territorialidad,IDENTIFICACIÓN DEL ACUERDO,Inversionistas,identificacion_del_acuerdo__inversionistas,si_no
+TER-011,territorialidad,IDENTIFICACIÓN DEL ACUERDO,Entidades Públicas,identificacion_del_acuerdo__entidades_publicas,si_no
+TER-012,territorialidad,IDENTIFICACIÓN DEL ACUERDO,¿Otra?,identificacion_del_acuerdo__otra_2,si_no
+TER-013,territorialidad,IDENTIFICACIÓN DEL ACUERDO,¿Cuál?,identificacion_del_acuerdo__cual_2,texto
+TER-014,territorialidad,IDENTIFICACIÓN DEL ACUERDO,Servicios:,identificacion_del_acuerdo__servicios,si_no
+TER-015,territorialidad,IDENTIFICACIÓN DEL ACUERDO,General,identificacion_del_acuerdo__general,si_no
+TER-016,territorialidad,IDENTIFICACIÓN DEL ACUERDO,Transporte de Carga o Personas,identificacion_del_acuerdo__transporte_de_carga_o_personas,si_no
+TER-017,territorialidad,IDENTIFICACIÓN DEL ACUERDO,TV e @ por Suscripción,identificacion_del_acuerdo__tv_e_por_suscripcion,si_no
+TER-018,territorialidad,IDENTIFICACIÓN DEL ACUERDO,Telefonía e @,identificacion_del_acuerdo__telefonia_e,si_no
+TER-019,territorialidad,IDENTIFICACIÓN DEL ACUERDO,¿Otra?,identificacion_del_acuerdo__otra_3,si_no
+TER-020,territorialidad,IDENTIFICACIÓN DEL ACUERDO,¿Cuál?,identificacion_del_acuerdo__cual_3,texto
+TER-021,territorialidad,IDENTIFICACIÓN DEL ACUERDO,e-Commerce,identificacion_del_acuerdo__e_commerce,si_no
+TER-022,territorialidad,IDENTIFICACIÓN DEL ACUERDO,Escriba las Condiciones de la Territorialidad,identificacion_del_acuerdo__escriba_las_condiciones_de_la_territorialidad,texto
+TER-023,territorialidad,IDENTIFICACIÓN DEL ACUERDO,Plataformas Digitales de Economía Colaborativa o Intermedicción,identificacion_del_acuerdo__plataformas_digitales_de_economia_colaborativa_o_intermediccion,si_no
+TER-024,territorialidad,IDENTIFICACIÓN DEL ACUERDO,"Transporte Digital (Rappi, Uber, Indriver",identificacion_del_acuerdo__transporte_digital_rappi_uber_indriver,si_no
+TER-025,territorialidad,IDENTIFICACIÓN DEL ACUERDO,"Alojamiento (Airbn, Booking; Trivago)",identificacion_del_acuerdo__alojamiento_airbn_booking_trivago,si_no
+TER-026,territorialidad,IDENTIFICACIÓN DEL ACUERDO,Venta de Mercancías,identificacion_del_acuerdo__venta_de_mercancias,si_no
+TER-027,territorialidad,IDENTIFICACIÓN DEL ACUERDO,Demás Actividades de Intermediación,identificacion_del_acuerdo__demas_actividades_de_intermediacion,si_no
+TER-028,territorialidad,IDENTIFICACIÓN DEL ACUERDO,¿Otra?,identificacion_del_acuerdo__otra_4,si_no
+TER-029,territorialidad,IDENTIFICACIÓN DEL ACUERDO,¿Cuál?,identificacion_del_acuerdo__cual_4,texto
+TER-030,territorialidad,IDENTIFICACIÓN DEL ACUERDO,"Descarga o Consumo online de 
+Contenidos Digitales",identificacion_del_acuerdo__descarga_o_consumo_online_de_contenidos_digitales,si_no
+TER-031,territorialidad,IDENTIFICACIÓN DEL ACUERDO,"Procesamiento y Almacenamiento 
+Masivo de Datos",identificacion_del_acuerdo__procesamiento_y_almacenamiento_masivo_de_datos,si_no
+TER-032,territorialidad,IDENTIFICACIÓN DEL ACUERDO,"Servicios de Correo Electrónico, 
+Mensajería Electrónica, Software
+ y demás Aplicaciones Digitales",identificacion_del_acuerdo__servicios_de_correo_electronico_mensajeria_electronica_software_y_demas_aplicaciones_digitales,si_no
+TER-033,territorialidad,IDENTIFICACIÓN DEL ACUERDO,Comercio de Datos,identificacion_del_acuerdo__comercio_de_datos,si_no
+TER-034,territorialidad,IDENTIFICACIÓN DEL ACUERDO,Descarga o Consumo de Contenidos Digitales,identificacion_del_acuerdo__descarga_o_consumo_de_contenidos_digitales,si_no
+TER-035,territorialidad,IDENTIFICACIÓN DEL ACUERDO,Servicios de Mensajería  de Uso de Plataformas,identificacion_del_acuerdo__servicios_de_mensajeria_de_uso_de_plataformas,si_no
+TER-036,territorialidad,IDENTIFICACIÓN DEL ACUERDO,Venta de Bienes y Servicios  a Través de Plataformas de e-Commerce,identificacion_del_acuerdo__venta_de_bienes_y_servicios_a_traves_de_plataformas_de_e_commerce,si_no
+TER-037,territorialidad,IDENTIFICACIÓN DEL ACUERDO,Publicidad online.,identificacion_del_acuerdo__publicidad_online,si_no
+TER-038,territorialidad,IDENTIFICACIÓN DEL ACUERDO,Servicios de Transmisión Libre,identificacion_del_acuerdo__servicios_de_transmision_libre,si_no
+TER-039,territorialidad,IDENTIFICACIÓN DEL ACUERDO,Las Suscripciones Digitales a Medios Audiovisuales,identificacion_del_acuerdo__las_suscripciones_digitales_a_medios_audiovisuales,si_no
+TER-040,territorialidad,IDENTIFICACIÓN DEL ACUERDO,No precisa los Hechos Sujetos a ICA,identificacion_del_acuerdo__no_precisa_los_hechos_sujetos_a_ica,si_no
+TER-041,territorialidad,IDENTIFICACIÓN DEL ACUERDO,¿Otra?,identificacion_del_acuerdo__otra_5,si_no
+TER-042,territorialidad,IDENTIFICACIÓN DEL ACUERDO,¿Cuál?,identificacion_del_acuerdo__cual_5,texto

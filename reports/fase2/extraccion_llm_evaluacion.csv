@@ -1,0 +1,52 @@
+codigo,sector,descripcion_actividad,tarifa_por_mil,tarifa_extraida,pagina_extraida,resultado
+101,industrial,Fabricación o transformación de productos alimenticios,4.0,4.0,24.0,correcta
+102,industrial,Industria de la bebida,7.0,7.0,24.0,correcta
+103,industrial,Industria del cuero,5.0,5.0,24.0,correcta
+104,industrial,Fábrica de calzado; Industria de la confección,2.2,2.2,24.0,correcta
+105,industrial,"Industria de la madera, Fabricación de muebles y accesorios de madera",7.0,7.0,24.0,correcta
+106,industrial,Imprentas editoriales e industrias conexas,4.8,4.8,24.0,correcta
+107,industrial,Fabricación de productos químicos,6.0,6.0,24.0,correcta
+108,industrial,Fabricación de productos de caucho,5.4,5.4,24.0,correcta
+109,industrial,Fabricación de productos de plástico,7.0,7.0,24.0,correcta
+110,industrial,Extracción y/o transformación de productos derivados del petróleo,7.0,7.0,24.0,correcta
+111,industrial,"Fabricación de productos metálicos, excepto maquinaria y equipo industrial; construcción de equipos, aparatos y accesorios eléctricos; construcción de maquinaria y aparatos metálicos no eléctricos",5.4,5.4,24.0,correcta
+112,industrial,Materiales de la construcción,5.0,5.0,24.0,correcta
+113,industrial,Otras actividades industriales no clasificadas,7.0,7.0,24.0,correcta
+201,comercial,"Maquinaria, equipos, accesorios y partes para agricultura y ganadería",4.8,4.8,24.0,correcta
+202,comercial,Productos textiles excepto confecciones,4.8,4.8,24.0,correcta
+203,comercial,Almacenes de departamento y seccionales,8.5,8.5,24.0,correcta
+204,comercial,"Tienda, productos alimenticios, graneros y supermercados, ferretería y artículos eléctricos, droguerías y farmacias",5.4,5.4,24.0,correcta
+205,comercial,Venta de prendas de vestir y calzado,4.2,4.2,24.0,correcta
+206,comercial,Aparatos y equipos para medicina y odontología,7.2,7.2,24.0,correcta
+207,comercial,Materiales de construcción y madera,4.8,4.8,24.0,correcta
+208,comercial,"Vehículos, automóviles, motocicletas, partes y accesorios",4.8,4.8,24.0,correcta
+209,comercial,Venta de combustibles y lubricantes,6.0,6.0,24.0,correcta
+210,comercial,Cigarrería rancho y licores,9.6,9.6,25.0,correcta
+211,comercial,Expendio de libros y textos escolares,4.2,4.2,25.0,correcta
+212,comercial,Distribuidor mayorista de combustible,6.0,6.0,25.0,correcta
+213,comercial,Venta de muebles y accesorios para hogar y oficina; joyería y piedras preciosas,9.6,9.6,25.0,correcta
+214,comercial,Venta automotores nuevos,6.0,6.0,25.0,correcta
+215,comercial,Mercancías en general y otras actividades no clasificadas,9.0,9.0,25.0,correcta
+301,servicios,"Empresas temporales de empleo, cooperativas de trabajo asociado",3.0,3.0,25.0,correcta
+302,servicios,"Restaurantes, cafés, bares y otros",10.0,10.0,25.0,correcta
+303,servicios,Educación privada,7.2,7.2,25.0,correcta
+304,servicios,"Hoteles, casas de huéspedes y otros lugares de alojamiento",6.0,6.0,25.0,correcta
+305,servicios,"Alojamiento o habitación y lugar de servicios, en periodos de tiempo usualmente no superiores a 24 horas",10.0,10.0,25.0,correcta
+306,servicios,"Servicios notariales, servicios prestados por los curadores urbanos",5.0,5.0,25.0,correcta
+307,servicios,Servicios relacionados con el transporte,6.0,6.0,25.0,correcta
+308,servicios,Urbanizadores y contratistas de la construcción,4.8,4.8,25.0,correcta
+309,servicios,Compraventa y administración de bienes inmuebles,7.2,7.2,25.0,correcta
+310,servicios,"Servicios profesionales, de consultoría y científicos en los que predomine el factor intelectual sobre el material, incluidos los servicios de profesiones liberales",3.0,3.0,25.0,correcta
+311,servicios,Servicios de publicidad,7.2,7.2,25.0,correcta
+312,servicios,"Servicios públicos domiciliarios (acueducto, alcantarillado, aseo, energía eléctrica, gas combustible, telefonía) y comunicaciones alámbricas, inalámbricas y satelitales",7.2,7.2,25.0,correcta
+313,servicios,Aparcaderos,9.6,,,no_extraida
+314,servicios,Clínicas o establecimientos para la salud,8.4,8.4,25.0,correcta
+315,servicios,Clubes sociales,8.4,8.4,25.0,correcta
+316,servicios,"Salas de cine, alquiler de películas, audio y video; taller de radio y televisión",6.6,6.6,25.0,correcta
+317,servicios,Taller de reparación automotriz mecánica y eléctrica,7.2,7.2,25.0,correcta
+318,servicios,Lavandería y servicios afines,7.2,7.2,25.0,correcta
+319,servicios,Salón de belleza y peluquería,7.2,7.2,25.0,correcta
+320,servicios,Servicios funerarios,9.0,9.0,25.0,correcta
+321,servicios,Otros servicios no clasificados,9.0,9.0,25.0,correcta
+400,financiero,Actividad financiera ejercida por entidades vigiladas por la Superintendencia Financiera de Colombia,14.0,14.0,25.0,correcta
+401,financiero,Actividad financiera ejercida por entidades vigiladas por la Superintendencia de la Economía Solidaria,5.0,5.0,25.0,correcta

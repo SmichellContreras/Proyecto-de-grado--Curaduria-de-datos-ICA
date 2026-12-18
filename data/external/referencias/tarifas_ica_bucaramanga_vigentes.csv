@@ -1,0 +1,52 @@
+codigo_actividad,sector,descripcion_actividad,tarifa_por_mil,norma,articulo,pagina_norma
+101,industrial,Fabricación o transformación de productos alimenticios,4,Acuerdo 033 de 2020,16,10
+102,industrial,Industria de la bebida,7,Acuerdo 033 de 2020,16,10
+103,industrial,Industria del cuero,5,Acuerdo 033 de 2020,16,10
+104,industrial,Fábrica de calzado; Industria de la confección,2.2,Acuerdo 033 de 2020,16,10
+105,industrial,"Industria de la madera, Fabricación de muebles y accesorios de madera",7,Acuerdo 033 de 2020,16,10
+106,industrial,Imprentas editoriales e industrias conexas,4.8,Acuerdo 033 de 2020,16,10
+107,industrial,Fabricación de productos químicos,6,Acuerdo 033 de 2020,16,10
+108,industrial,Fabricación de productos de caucho,5.4,Acuerdo 033 de 2020,16,10
+109,industrial,Fabricación de productos de plástico,7,Acuerdo 033 de 2020,16,10
+110,industrial,Extracción y/o transformación de productos derivados del petróleo,7,Acuerdo 033 de 2020,16,10
+111,industrial,"Fabricación de productos metálicos, excepto maquinaria y equipo industrial; construcción de equipos, aparatos y accesorios eléctricos; construcción de maquinaria y aparatos metálicos no eléctricos",5.4,Acuerdo 033 de 2020,16,10
+112,industrial,Materiales de la construcción,5,Acuerdo 033 de 2020,16,11
+113,industrial,Otras actividades industriales no clasificadas,7,Acuerdo 033 de 2020,16,11
+201,comercial,"Maquinaria, equipos, accesorios y partes para agricultura y ganadería",4.8,Acuerdo 033 de 2020,16,11
+202,comercial,Productos textiles excepto confecciones,4.8,Acuerdo 033 de 2020,16,11
+203,comercial,Almacenes de departamento y seccionales,8.5,Acuerdo 033 de 2020,16,11
+204,comercial,"Tienda, productos alimenticios, graneros y supermercados, ferretería y artículos eléctricos, droguerías y farmacias",5.4,Acuerdo 033 de 2020,16,11
+205,comercial,Venta de prendas de vestir y calzado,4.2,Acuerdo 033 de 2020,16,11
+206,comercial,Aparatos y equipos para medicina y odontología,7.2,Acuerdo 033 de 2020,16,11
+207,comercial,Materiales de construcción y madera,4.8,Acuerdo 033 de 2020,16,11
+208,comercial,"Vehículos, automóviles, motocicletas, partes y accesorios",4.8,Acuerdo 033 de 2020,16,11
+209,comercial,Venta de combustibles y lubricantes,6,Acuerdo 033 de 2020,16,11
+210,comercial,Cigarrería rancho y licores,9.6,Acuerdo 033 de 2020,16,11
+211,comercial,Expendio de libros y textos escolares,4.2,Acuerdo 033 de 2020,16,11
+212,comercial,Distribuidor mayorista de combustible,6,Acuerdo 033 de 2020,16,11
+213,comercial,Venta de muebles y accesorios para hogar y oficina; joyería y piedras preciosas,9.6,Acuerdo 033 de 2020,16,11
+214,comercial,Venta automotores nuevos,6,Acuerdo 033 de 2020,16,11
+215,comercial,Mercancías en general y otras actividades no clasificadas,9,Acuerdo 033 de 2020,16,11
+301,servicios,"Empresas temporales de empleo, cooperativas de trabajo asociado",3,Acuerdo 033 de 2020,16,11
+302,servicios,"Restaurantes, cafés, bares y otros",10,Acuerdo 033 de 2020,16,11
+303,servicios,Educación privada,7.2,Acuerdo 033 de 2020,16,11
+304,servicios,"Hoteles, casas de huéspedes y otros lugares de alojamiento",6,Acuerdo 033 de 2020,16,11
+305,servicios,"Alojamiento o habitación y lugar de servicios, en periodos de tiempo usualmente no superiores a 24 horas",10,Acuerdo 033 de 2020,16,11
+306,servicios,"Servicios notariales, servicios prestados por los curadores urbanos",5,Acuerdo 033 de 2020,16,11
+307,servicios,Servicios relacionados con el transporte,6,Acuerdo 033 de 2020,16,11
+308,servicios,Urbanizadores y contratistas de la construcción,4.8,Acuerdo 033 de 2020,16,11
+309,servicios,Compraventa y administración de bienes inmuebles,7.2,Acuerdo 033 de 2020,16,12
+310,servicios,"Servicios profesionales, de consultoría y científicos en los que predomine el factor intelectual sobre el material, incluidos los servicios de profesiones liberales",3,Acuerdo 033 de 2020,16,12
+311,servicios,Servicios de publicidad,7.2,Acuerdo 033 de 2020,16,12
+312,servicios,"Servicios públicos domiciliarios (acueducto, alcantarillado, aseo, energía eléctrica, gas combustible, telefonía) y comunicaciones alámbricas, inalámbricas y satelitales",7.2,Acuerdo 033 de 2020,16,12
+313,servicios,Aparcaderos,9.6,Acuerdo 033 de 2020,16,12
+314,servicios,Clínicas o establecimientos para la salud,8.4,Acuerdo 033 de 2020,16,12
+315,servicios,Clubes sociales,8.4,Acuerdo 033 de 2020,16,12
+316,servicios,"Salas de cine, alquiler de películas, audio y video; taller de radio y televisión",6.6,Acuerdo 033 de 2020,16,12
+317,servicios,Taller de reparación automotriz mecánica y eléctrica,7.2,Acuerdo 033 de 2020,16,12
+318,servicios,Lavandería y servicios afines,7.2,Acuerdo 033 de 2020,16,12
+319,servicios,Salón de belleza y peluquería,7.2,Acuerdo 033 de 2020,16,12
+320,servicios,Servicios funerarios,9,Acuerdo 033 de 2020,16,12
+321,servicios,Otros servicios no clasificados,9,Acuerdo 033 de 2020,16,12
+400,financiero,Actividad financiera ejercida por entidades vigiladas por la Superintendencia Financiera de Colombia,14,Acuerdo 031 de 2021,6,8
+401,financiero,Actividad financiera ejercida por entidades vigiladas por la Superintendencia de la Economía Solidaria,5,Acuerdo 031 de 2021,6,8

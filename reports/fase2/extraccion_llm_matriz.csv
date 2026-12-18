@@ -1,0 +1,39 @@
+seccion_ciiu,actividad_economica,extremo,valor_matriz,aparece_en_la_norma
+A,"Agricultura, ganadería, caza, silvicultura y pesca",minima,4.0,True
+A,"Agricultura, ganadería, caza, silvicultura y pesca",maxima,7.0,True
+B,Explotación de minas y canteras,minima,7.0,True
+B,Explotación de minas y canteras,maxima,7.0,True
+C,Industrias manufactureras,minima,2.2,True
+C,Industrias manufactureras,maxima,7.0,True
+D,"Suministro de electricidad, gas, vapor y aire acondicionado",minima,7.2,True
+D,"Suministro de electricidad, gas, vapor y aire acondicionado",maxima,9.0,True
+E,"Distribución de agua; evacuación y tratamiento de aguas residuales, gestión de desechos y actividades de saneamiento ambiental",minima,7.2,True
+E,"Distribución de agua; evacuación y tratamiento de aguas residuales, gestión de desechos y actividades de saneamiento ambiental",maxima,9.0,True
+F,Construcción,minima,4.8,True
+F,Construcción,maxima,9.0,True
+G,Comercio al por mayor y al por menor; reparación de vehículos automotores y motocicletas,minima,4.2,True
+G,Comercio al por mayor y al por menor; reparación de vehículos automotores y motocicletas,maxima,9.6,True
+H,Transporte y almacenamiento,minima,6.0,True
+H,Transporte y almacenamiento,maxima,9.0,True
+I,Alojamiento y servicios de comida,minima,6.0,True
+I,Alojamiento y servicios de comida,maxima,10.0,True
+J,Información y comunicaciones,minima,7.2,True
+J,Información y comunicaciones,maxima,9.0,True
+K,Actividades financieras y de seguros,minima,5.0,True
+K,Actividades financieras y de seguros,maxima,14.0,True
+L,Actividades inmobiliarias,minima,7.2,True
+L,Actividades inmobiliarias,maxima,7.2,True
+M,"Actividades profesionales, científicas y técnicas",minima,3.0,True
+M,"Actividades profesionales, científicas y técnicas",maxima,3.0,True
+N,Actividades de servicios administrativos y de apoyo,minima,3.0,True
+N,Actividades de servicios administrativos y de apoyo,maxima,3.0,True
+O,Administración pública y defensa; planes de seguridad social de afiliación obligatoria,minima,9.0,True
+O,Administración pública y defensa; planes de seguridad social de afiliación obligatoria,maxima,9.0,True
+P,Educación,minima,7.2,True
+P,Educación,maxima,9.0,True
+Q,Actividades de atención de la salud humana y de asistencia social,minima,8.4,True
+Q,Actividades de atención de la salud humana y de asistencia social,maxima,9.0,True
+R,"Actividades artísticas, de entretenimiento y recreación",minima,6.6,True
+R,"Actividades artísticas, de entretenimiento y recreación",maxima,9.0,True
+S,Otras actividades de servicios,minima,9.0,True
+S,Otras actividades de servicios,maxima,9.0,True

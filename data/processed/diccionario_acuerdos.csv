@@ -1,0 +1,8 @@
+campo,tipo,requerido,descripcion,restricciones
+id_norma,texto,sí,"Identificador único de la norma, p. ej. ACU-2018-044.",
+tipo_norma,texto,sí,Tipo de acto administrativo.,"valores: acuerdo, decreto"
+numero,texto,sí,Número oficial de la norma.,
+anio,entero,sí,Año de expedición.,mín. 1983; máx. 2100
+fecha_expedicion,fecha,no,Fecha de expedición (AAAA-MM-DD).,
+titulo,texto,sí,Título o epígrafe de la norma.,
+url_fuente,texto,no,Enlace al documento oficial.,

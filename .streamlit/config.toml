@@ -1,0 +1,42 @@
+# Identidad visual: boletín fiscal. Serif editorial para títulos y cifras (Newsreader),
+# sans técnica para texto y controles (IBM Plex Sans) y monoespaciada para códigos y fuentes
+# (IBM Plex Mono). La paleta de gráficos está validada para daltonismo (ver graficos.py).
+[theme]
+base = "light"
+primaryColor = "#2E66A8"
+backgroundColor = "#FBF9F4"
+secondaryBackgroundColor = "#F3EFE6"
+textColor = "#1F1D1A"
+linkColor = "#2E66A8"
+borderColor = "#E2DCCF"
+dataframeBorderColor = "#E2DCCF"
+dataframeHeaderBackgroundColor = "#F3EFE6"
+dataframeHeaderTextColor = "#1F1D1A"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "0.2rem"
+buttonRadius = "0.2rem"
+baseFontSize = 15
+font = "IBM Plex Sans:https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap, sans-serif"
+headingFont = "Newsreader:https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap, serif"
+codeFont = "IBM Plex Mono:https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap, monospace"
+chartCategoricalColors = ["#2E66A8", "#D0612F", "#2B9A80"]
+
+[theme.sidebar]
+backgroundColor = "#F3EFE6"
+secondaryBackgroundColor = "#FBF9F4"
+borderColor = "#E2DCCF"
+
+[server]
+headless = true
+enableXsrfProtection = true
+# Tamaño máximo de un documento cargado en «Consultar un documento» (MB).
+maxUploadSize = 50
+
+[client]
+# En la versión pública no se muestran trazas de error (rutas y código internos).
+showErrorDetails = "none"
+toolbarMode = "viewer"
+
+[browser]
+gatherUsageStats = false

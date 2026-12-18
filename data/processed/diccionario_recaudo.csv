@@ -1,0 +1,8 @@
+campo,tipo,requerido,descripcion,restricciones
+fecha,fecha,sí,Inicio del periodo reportado (AAAA-MM-01).,
+anio,entero,sí,Año del periodo.,mín. 1990; máx. 2100
+periodicidad,texto,sí,Granularidad del registro.,"valores: mensual, trimestral, anual"
+concepto,texto,sí,"Rubro de ingreso, p. ej. ICA vigencia actual, avisos y tableros.",
+fuente,texto,sí,Origen de la cifra.,"valores: hacienda, chip"
+valor_corriente_cop,decimal,sí,Recaudo en pesos corrientes.,mín. 0
+valor_constante_cop,decimal,no,Recaudo deflactado con IPC (base indicada en metadatos).,mín. 0

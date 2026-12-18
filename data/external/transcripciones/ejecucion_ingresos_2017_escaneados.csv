@@ -1,0 +1,7 @@
+archivo,anio,mes,codigo,concepto,presupuesto_inicial,presupuesto_definitivo,recaudo_mes,recaudo_acumulado,saldo_por_recaudar,control
+2022_10_Ejecucion-Ingresos-Enero-31-2017.pdf,2017,1,1112003,Industria y comercio vigencia actual,104350841000.00,104350841000.00,4342961983.00,4342961983.00,100007879017.00,definitivo - acumulado = saldo
+2022_10_Ejecucion-Ingresos-Enero-31-2017.pdf,2017,1,11120031,Industria y comercio vigencia anterior,15000000000.00,15000000000.00,652525801.00,652525801.00,14347474199.00,definitivo - acumulado = saldo
+2022_10_Ejecucion-Ingresos-Febrero-28-2017.pdf,2017,2,1112003,Industria y comercio vigencia actual,104350841000.00,104350841000.00,13199926961.00,17542888944.00,86807952056.00,definitivo - acumulado = saldo; acumulado anterior + mes = acumulado
+2022_10_Ejecucion-Ingresos-Febrero-28-2017.pdf,2017,2,11120031,Industria y comercio vigencia anterior,15000000000.00,15000000000.00,501098170.00,1153623971.00,13846376029.00,definitivo - acumulado = saldo; acumulado anterior + mes = acumulado
+2022_10_ejecucion-de-ingresos-marzo-31-de-2017.pdf,2017,3,1112003,Industria y comercio vigencia actual,104350841000.00,104350841000.00,46325313281.00,63868202225.00,40482638775.00,definitivo - acumulado = saldo; acumulado anterior + mes = acumulado
+2022_10_ejecucion-de-ingresos-marzo-31-de-2017.pdf,2017,3,11120031,Industria y comercio vigencia anterior,15000000000.00,15000000000.00,688594805.00,1842218776.00,13157781224.00,definitivo - acumulado = saldo; acumulado anterior + mes = acumulado

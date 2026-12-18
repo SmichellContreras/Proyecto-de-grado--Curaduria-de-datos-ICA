@@ -1,0 +1,29 @@
+[project]
+name = "ica-bucaramanga"
+version = "0.1.0"
+description = "Curaduría, publicación y predicción del recaudo del Impuesto de Industria y Comercio (ICA) de Bucaramanga."
+requires-python = ">=3.11"
+authors = [
+    { name = "Juan Esteban Hernández Esparza" },
+    { name = "Smichell Steve Contreras Ortiz" },
+]
+license = { text = "MIT" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+# El formateador controla el largo de línea; los textos largos de la interfaz se aceptan.
+ignore = ["E501"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["ica", "components"]

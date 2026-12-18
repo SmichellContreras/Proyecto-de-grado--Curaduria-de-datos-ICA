@@ -1,0 +1,2 @@
+codigos_referencia,codigos_extraidos,codigos_encontrados,valores_correctos,exhaustividad,precision_codigos,exactitud_valor,modelo,documento
+51,50,50,50,0.9803921568627451,1.0,1.0,openai/gpt-oss-120b,decreto_0040_2022_regimen_tributario.pdf

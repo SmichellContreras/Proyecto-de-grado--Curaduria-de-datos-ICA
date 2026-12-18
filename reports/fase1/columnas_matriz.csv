@@ -1,0 +1,1025 @@
+columna,grupo,campo,columna_excel,hoja
+consecutivo,,,1,Principios
+codigo_dane,IDENTIFICACIÓN DEL ACUERDO,Código Dane,2,Principios
+departamento,IDENTIFICACIÓN DEL ACUERDO,Departamento,3,Principios
+municipio,IDENTIFICACIÓN DEL ACUERDO,Municipio,4,Principios
+acuerdo,IDENTIFICACIÓN DEL ACUERDO,Acuerdo,5,Principios
+anio_actualizacion,IDENTIFICACIÓN DEL ACUERDO,Año de actualización,6,Principios
+ubicacion__art,Ubicación,Art.,7,Principios
+ubicacion__pag,Ubicación,Pág.,8,Principios
+principios_tributarios__autonomia,PRINCIPIOS TRIBUTARIOS,Autonomía,9,Principios
+principios_tributarios__buena_fe,PRINCIPIOS TRIBUTARIOS,Buena fe,10,Principios
+principios_tributarios__celeridad,PRINCIPIOS TRIBUTARIOS,Celeridad,11,Principios
+principios_tributarios__certeza_juridica,PRINCIPIOS TRIBUTARIOS,Certeza Jurídica,12,Principios
+principios_tributarios__comodidad,PRINCIPIOS TRIBUTARIOS,Comodidad,13,Principios
+principios_tributarios__competencia_material,PRINCIPIOS TRIBUTARIOS,Competencia Material,14,Principios
+principios_tributarios__contradiccion,PRINCIPIOS TRIBUTARIOS,Contradicción,15,Principios
+principios_tributarios__control_jurisdiccional,PRINCIPIOS TRIBUTARIOS,Control Jurisdiccional,16,Principios
+principios_tributarios__deber_de_contribuir,PRINCIPIOS TRIBUTARIOS,Deber de contribuir,17,Principios
+principios_tributarios__debido_proceso,PRINCIPIOS TRIBUTARIOS,Debido Proceso,18,Principios
+principios_tributarios__economia,PRINCIPIOS TRIBUTARIOS,Economía,19,Principios
+principios_tributarios__eficacia,PRINCIPIOS TRIBUTARIOS,Eficacia,20,Principios
+principios_tributarios__eficiencia,PRINCIPIOS TRIBUTARIOS,Eficiencia,21,Principios
+principios_tributarios__equidad,PRINCIPIOS TRIBUTARIOS,Equidad,22,Principios
+principios_tributarios__exclusividad,PRINCIPIOS TRIBUTARIOS,Exclusividad,23,Principios
+principios_tributarios__favorabilidad,PRINCIPIOS TRIBUTARIOS,Favorabilidad,24,Principios
+principios_tributarios__generalidad,PRINCIPIOS TRIBUTARIOS,Generalidad,25,Principios
+principios_tributarios__gradualidad,PRINCIPIOS TRIBUTARIOS,Gradualidad,26,Principios
+principios_tributarios__igualdad,PRINCIPIOS TRIBUTARIOS,Igualdad,27,Principios
+principios_tributarios__imparcialidad,PRINCIPIOS TRIBUTARIOS,Imparcialidad,28,Principios
+principios_tributarios__irretroactividad,PRINCIPIOS TRIBUTARIOS,Irretroactividad,29,Principios
+principios_tributarios__jerarquia_de_las_normas,PRINCIPIOS TRIBUTARIOS,Jerarquía de las Normas,30,Principios
+principios_tributarios__justicia,PRINCIPIOS TRIBUTARIOS,Justicia,31,Principios
+principios_tributarios__legalidad,PRINCIPIOS TRIBUTARIOS,Legalidad,32,Principios
+principios_tributarios__lesividad,PRINCIPIOS TRIBUTARIOS,Lesividad,33,Principios
+principios_tributarios__neutralidad,PRINCIPIOS TRIBUTARIOS,Neutralidad,34,Principios
+principios_tributarios__no_confiscatoriedad,PRINCIPIOS TRIBUTARIOS,No confiscatoriedad,35,Principios
+principios_tributarios__practicabilidad,PRINCIPIOS TRIBUTARIOS,Practicabilidad,36,Principios
+principios_tributarios__predeterminacion_de_los_tributos,PRINCIPIOS TRIBUTARIOS,"Predeterminación
+de los tributos",37,Principios
+principios_tributarios__progresividad,PRINCIPIOS TRIBUTARIOS,Progresividad,38,Principios
+principios_tributarios__proporcionalidad,PRINCIPIOS TRIBUTARIOS,Proporcionalidad,39,Principios
+principios_tributarios__proteccion_a_las_rentas,PRINCIPIOS TRIBUTARIOS,Protección a las Rentas,40,Principios
+principios_tributarios__publicidad,PRINCIPIOS TRIBUTARIOS,Publicidad,41,Principios
+principios_tributarios__razonabilidad,PRINCIPIOS TRIBUTARIOS,Razonabilidad,42,Principios
+principios_tributarios__representacion_popular,PRINCIPIOS TRIBUTARIOS,"Representación
+Popular",43,Principios
+principios_tributarios__respecto_por_los_derechos_fundamentales,PRINCIPIOS TRIBUTARIOS,"Respecto por los 
+Derechos Fundamentales",44,Principios
+principios_tributarios__responsabilidad_del_estado,PRINCIPIOS TRIBUTARIOS,"Responsabilidad 
+del estado",45,Principios
+principios_tributarios__suficiencia,PRINCIPIOS TRIBUTARIOS,Suficiencia,46,Principios
+principios_tributarios__transparencia,PRINCIPIOS TRIBUTARIOS,Transparencia,47,Principios
+principios_tributarios__unidad_de_presupuesto,PRINCIPIOS TRIBUTARIOS,Unidad de Presupuesto,48,Principios
+principios_tributarios__universalidad,PRINCIPIOS TRIBUTARIOS,Universalidad,49,Principios
+principios_tributarios__no_aplica_no_estan_expresados,PRINCIPIOS TRIBUTARIOS,"No aplica, no están expresados",50,Principios
+principios_tributarios__otros,PRINCIPIOS TRIBUTARIOS,Otros,51,Principios
+principios_tributarios__cuales,PRINCIPIOS TRIBUTARIOS,¿Cuáles?,52,Principios
+consecutivo,,,1,Elementos del tributo
+codigo_dane,IDENTIFICACIÓN DEL ACUERDO,Código Dane,2,Elementos del tributo
+departamento,IDENTIFICACIÓN DEL ACUERDO,Departamento,3,Elementos del tributo
+municipio,IDENTIFICACIÓN DEL ACUERDO,Municipio,4,Elementos del tributo
+acuerdo,IDENTIFICACIÓN DEL ACUERDO,Acuerdo,5,Elementos del tributo
+anio_actualizacion,IDENTIFICACIÓN DEL ACUERDO,Año de actualización,6,Elementos del tributo
+sujeto_activo__art,Sujeto activo,Art.,7,Elementos del tributo
+sujeto_activo__pag,Sujeto activo,Pág.,8,Elementos del tributo
+sujeto_activo__definicion,Sujeto activo,Definición,9,Elementos del tributo
+sujeto_activo__presencia_ausencia,Sujeto activo,Presencia / Ausencia,10,Elementos del tributo
+sujeto_activo,Sujeto activo,,11,Elementos del tributo
+sujeto_pasivos__art,Sujeto Pasivos,Art.,12,Elementos del tributo
+sujeto_pasivos__pag,Sujeto Pasivos,Pág.,13,Elementos del tributo
+sujeto_pasivos__definicion,Sujeto Pasivos,Definición,14,Elementos del tributo
+sujeto_pasivos__presencia_ausencia,Sujeto Pasivos,Presencia / Ausencia,15,Elementos del tributo
+sujeto_pasivos__persona_natural,Sujeto Pasivos,Persona Natural,16,Elementos del tributo
+sujeto_pasivos__persona_juridica,Sujeto Pasivos,Persona Jurídica,17,Elementos del tributo
+sujeto_pasivos__sociedad_de_hecho,Sujeto Pasivos,Sociedad de Hecho,18,Elementos del tributo
+sujeto_pasivos__comunidades_organizadas,Sujeto Pasivos,Comunidades Organizadas,19,Elementos del tributo
+sujeto_pasivos__sucesiones_iliquidas,Sujeto Pasivos,Sucesiones Ilíquidas,20,Elementos del tributo
+sujeto_pasivos__consorcios,Sujeto Pasivos,Consorcios,21,Elementos del tributo
+sujeto_pasivos__empresas_unipersonales,Sujeto Pasivos,Empresas Unipersonales,22,Elementos del tributo
+sujeto_pasivos__uniones_temporales,Sujeto Pasivos,Uniones Temporales,23,Elementos del tributo
+sujeto_pasivos__patrimonios_autonomos,Sujeto Pasivos,Patrimonios Autónomos,24,Elementos del tributo
+sujeto_pasivos__fiducias,Sujeto Pasivos,Fiducias,25,Elementos del tributo
+sujeto_pasivos__cuentas_de_participacion,Sujeto Pasivos,Cuentas de Participación,26,Elementos del tributo
+sujeto_pasivos__entidades_sin_animo_de_lucro,Sujeto Pasivos,Entidades Sin Ánimo de Lucro,27,Elementos del tributo
+sujeto_pasivos__propiedad_horizontal,Sujeto Pasivos,Propiedad Horizontal,28,Elementos del tributo
+sujeto_pasivos__establecimientos_publicos,Sujeto Pasivos,Establecimientos Públicos,29,Elementos del tributo
+sujeto_pasivos__empresas_industriales_y_comerciales_del_estado,Sujeto Pasivos,"Empresas Industriales y
+ Comerciales del Estado",30,Elementos del tributo
+sujeto_pasivos__sociedades_de_economia_mixta,Sujeto Pasivos,Sociedades de Economía Mixta,31,Elementos del tributo
+sujeto_pasivos__unidades_administrativas_con_regimen_especial,Sujeto Pasivos,"Unidades Administrativas 
+con Régimen Especial",32,Elementos del tributo
+departamento_2,Sujeto Pasivos,Departamento,33,Elementos del tributo
+sujeto_pasivos__nacion,Sujeto Pasivos,Nación,34,Elementos del tributo
+sujeto_pasivos__otros,Sujeto Pasivos,Otros,35,Elementos del tributo
+sujeto_pasivos__cuales,Sujeto Pasivos,¿Cuáles?,36,Elementos del tributo
+sujeto_pasivos,Sujeto Pasivos,,37,Elementos del tributo
+hecho_generador__art,Hecho Generador,Art.,38,Elementos del tributo
+hecho_generador__pag,Hecho Generador,Pág.,39,Elementos del tributo
+hecho_generador__definicion,Hecho Generador,Definición,40,Elementos del tributo
+hecho_generador__presencia_ausencia,Hecho Generador,Presencia / Ausencia,41,Elementos del tributo
+hecho_generador__realizacion_directa,Hecho Generador,Realización Directa,42,Elementos del tributo
+hecho_generador__realizacion_indirecta,Hecho Generador,Realización Indirecta,43,Elementos del tributo
+hecho_generador__de_forma_permanente,Hecho Generador,De Forma Permanente,44,Elementos del tributo
+hecho_generador__de_forma_ocasional,Hecho Generador,De Forma Ocasional,45,Elementos del tributo
+hecho_generador__con_establecimiento,Hecho Generador,Con Establecimiento,46,Elementos del tributo
+hecho_generador__sin_establecimiento,Hecho Generador,Sin Establecimiento,47,Elementos del tributo
+hecho_generador__a_traves_del_uso_de_las_tic,Hecho Generador,A través del uso de las TIC,48,Elementos del tributo
+hecho_generador__otros,Hecho Generador,Otros,49,Elementos del tributo
+hecho_generador__cuales,Hecho Generador,¿Cuáles?,50,Elementos del tributo
+hecho_imponible__art,Hecho Imponible,Art.,51,Elementos del tributo
+hecho_imponible__pag,Hecho Imponible,Pág.,52,Elementos del tributo
+hecho_imponible__definicion,Hecho Imponible,Definición,53,Elementos del tributo
+hecho_imponible__presencia_ausencia,Hecho Imponible,Presencia / Ausencia,54,Elementos del tributo
+hecho_imponible,Hecho Imponible,,55,Elementos del tributo
+periodo_gravable__art,Periodo Gravable,Art.,56,Elementos del tributo
+periodo_gravable__pag,Periodo Gravable,Pág.,57,Elementos del tributo
+periodo_gravable__definicion,Periodo Gravable,Definición,58,Elementos del tributo
+periodo_gravable__presencia_ausencia,Periodo Gravable,Presencia / Ausencia,59,Elementos del tributo
+periodo_gravable__anual,Periodo Gravable,Anual,60,Elementos del tributo
+periodo_gravable__semestral,Periodo Gravable,Semestral,61,Elementos del tributo
+periodo_gravable__cuatrimestral,Periodo Gravable,Cuatrimestral,62,Elementos del tributo
+periodo_gravable__trimestral,Periodo Gravable,Trimestral,63,Elementos del tributo
+periodo_gravable__bimestral,Periodo Gravable,Bimestral,64,Elementos del tributo
+periodo_gravable__mensual,Periodo Gravable,Mensual,65,Elementos del tributo
+periodo_gravable__condiciones_de_periodicidad_si_son_mas_de_un_periodo,Periodo Gravable,Condiciones de Periodicidad; Sí son mas de Un Periodo,66,Elementos del tributo
+periodo_gravable,Periodo Gravable,,67,Elementos del tributo
+causacion_del_ingreso_para_el_ica__art,Causación del Ingreso para el ICA,Art.,68,Elementos del tributo
+causacion_del_ingreso_para_el_ica__pag,Causación del Ingreso para el ICA,Pág.,69,Elementos del tributo
+causacion_del_ingreso_para_el_ica__definicion,Causación del Ingreso para el ICA,Definición,70,Elementos del tributo
+causacion_del_ingreso_para_el_ica__presencia_ausencia,Causación del Ingreso para el ICA,Presencia / Ausencia,71,Elementos del tributo
+causacion_del_ingreso_para_el_ica__fecha_de_generacion_del_primer_ingreso_gravable,Causación del Ingreso para el ICA,"Fecha de Generación del 
+Primer Ingreso Gravable",72,Elementos del tributo
+causacion_del_ingreso_para_el_ica__faccion_del_ano_inicio_fin,Causación del Ingreso para el ICA,Facción del Año: Inicio - Fin,73,Elementos del tributo
+causacion_del_ingreso_para_el_ica__realizacion_del_ingreso_art_28_et,Causación del Ingreso para el ICA,Realización del Ingreso Art. 28 ET,74,Elementos del tributo
+causacion_del_ingreso_para_el_ica__otros,Causación del Ingreso para el ICA,Otros,75,Elementos del tributo
+causacion_del_ingreso_para_el_ica__cuales,Causación del Ingreso para el ICA,¿Cuáles?,76,Elementos del tributo
+causacion_del_ingreso_para_el_ica,Causación del Ingreso para el ICA,,77,Elementos del tributo
+causacion_de_los_servicios_publicos_domiciliarios_para_el_ica__art,Causación de los Servicios Públicos Domiciliarios para el ICA,Art.,78,Elementos del tributo
+causacion_de_los_servicios_publicos_domiciliarios_para_el_ica__pag,Causación de los Servicios Públicos Domiciliarios para el ICA,Pág.,79,Elementos del tributo
+causacion_de_los_servicios_publicos_domiciliarios_para_el_ica__definicion,Causación de los Servicios Públicos Domiciliarios para el ICA,Definición,80,Elementos del tributo
+causacion_de_los_servicios_publicos_domiciliarios_para_el_ica__presencia_ausencia,Causación de los Servicios Públicos Domiciliarios para el ICA,Presencia / Ausencia,81,Elementos del tributo
+causacion_de_los_servicios_publicos_domiciliarios_para_el_ica__generacion_de_energia_ley_56_de_1981,Causación de los Servicios Públicos Domiciliarios para el ICA,Generación de Energía Ley 56 de 1981,82,Elementos del tributo
+causacion_de_los_servicios_publicos_domiciliarios_para_el_ica__transmision_y_conexion_de_energia,Causación de los Servicios Públicos Domiciliarios para el ICA,Transmisión y Conexión de Energía,83,Elementos del tributo
+causacion_de_los_servicios_publicos_domiciliarios_para_el_ica__transporte_de_gas_combustible,Causación de los Servicios Públicos Domiciliarios para el ICA,Transporte de Gas Combustible,84,Elementos del tributo
+causacion_de_los_servicios_publicos_domiciliarios_para_el_ica__energia_electrica_de_empresas_no_generadoras,Causación de los Servicios Públicos Domiciliarios para el ICA,"Energía Eléctrica de Empresas 
+No Generadoras",85,Elementos del tributo
+causacion_de_los_servicios_publicos_domiciliarios_para_el_ica__otros,Causación de los Servicios Públicos Domiciliarios para el ICA,¿Otros?,86,Elementos del tributo
+causacion_de_los_servicios_publicos_domiciliarios_para_el_ica__cuales,Causación de los Servicios Públicos Domiciliarios para el ICA,¿Cuáles?,87,Elementos del tributo
+causacion_de_los_servicios_publicos_domiciliarios_para_el_ica,Causación de los Servicios Públicos Domiciliarios para el ICA,,88,Elementos del tributo
+base_gravable__art,Base Gravable,Art.,89,Elementos del tributo
+base_gravable__pag,Base Gravable,Pág.,90,Elementos del tributo
+base_gravable__definicion,Base Gravable,Definición,91,Elementos del tributo
+base_gravable__presencia_ausencia,Base Gravable,Presencia / Ausencia,92,Elementos del tributo
+base_gravable__ley_14_de_1983,Base Gravable,Ley 14 de 1983,93,Elementos del tributo
+base_gravable__ley_1819_de_2016,Base Gravable,Ley 1819 de 2016,94,Elementos del tributo
+base_gravable__otros,Base Gravable,¿Otros?,95,Elementos del tributo
+base_gravable__cuales,Base Gravable,¿Cuáles?,96,Elementos del tributo
+base_gravable,Base Gravable,,97,Elementos del tributo
+base_gravable_especial__art,Base Gravable Especial,Art.,98,Elementos del tributo
+base_gravable_especial__pag,Base Gravable Especial,Pág.,99,Elementos del tributo
+base_gravable_especial__definicion,Base Gravable Especial,Definición,100,Elementos del tributo
+base_gravable_especial__presencia_ausencia,Base Gravable Especial,Presencia / Ausencia,101,Elementos del tributo
+base_gravable_especial__intermediacion_agencias_de_publicidad_administradoras_y_corredoras_de_bienes_inmuebles_y_corredores_de_seguros,Base Gravable Especial,"Intermediación: Agencias de Publicidad, Administradoras y Corredoras de Bienes Inmuebles y Corredores de Seguros",102,Elementos del tributo
+base_gravable_especial__mercancias_en_consignacion,Base Gravable Especial,Mercancías en Consignación,103,Elementos del tributo
+base_gravable_especial__distribuido_de_gas_propano,Base Gravable Especial,Distribuido de Gas Propano,104,Elementos del tributo
+base_gravable_especial__cooperativas_de_trabajo_asociado,Base Gravable Especial,Cooperativas de Trabajo Asociado,105,Elementos del tributo
+base_gravable_especial__temporales_y_aseo_y_vigilancia,Base Gravable Especial,Temporales y Aseo y Vigilancia,106,Elementos del tributo
+base_gravable_especial__ips_eps_arl_y_ars,Base Gravable Especial,"IPS, EPS, ARL y ARS",107,Elementos del tributo
+base_gravable_especial__industriales,Base Gravable Especial,Industriales,108,Elementos del tributo
+base_gravable_especial__margen_bruto_de_comercializacion_de_los_combustibles_distribuidor_mayorista,Base Gravable Especial,"Margen Bruto de Comercialización 
+de los combustibles. Distribuidor 
+Mayorista",109,Elementos del tributo
+base_gravable_especial__margen_bruto_de_comercializacion_de_los_combustibles_distribuidor_minorista,Base Gravable Especial,"Margen Bruto de Comercialización 
+de los combustibles. Distribuidor 
+Minorista",110,Elementos del tributo
+base_gravable_especial__distribucion_de_ingresos_transporte_terrestre_entre_empresa_y_propietario,Base Gravable Especial,"Distribución de Ingresos Transporte
+ Terrestre entre Empresa y Propietario",111,Elementos del tributo
+base_gravable_especial__impuesto_al_consumo,Base Gravable Especial,Impuesto al Consumo,112,Elementos del tributo
+base_gravable_especial__venta_de_medios_de_pago,Base Gravable Especial,Venta de Medios de Pago,113,Elementos del tributo
+base_gravable_especial__patrimonios_autonomos,Base Gravable Especial,Patrimonios Autónomos,114,Elementos del tributo
+base_gravable_especial__cual,Base Gravable Especial,¿Cuál?,115,Elementos del tributo
+base_gravable_especial__arrendamientos,Base Gravable Especial,Arrendamientos,116,Elementos del tributo
+base_gravable_especial__cual_2,Base Gravable Especial,¿Cuál?,117,Elementos del tributo
+base_gravable_especial__otra,Base Gravable Especial,¿Otra?,118,Elementos del tributo
+base_gravable_especial__cual_3,Base Gravable Especial,¿Cuál?,119,Elementos del tributo
+base_gravable_especial,Base Gravable Especial,,120,Elementos del tributo
+base_presunta_minima__art,Base Presunta Mínima,Art.,121,Elementos del tributo
+base_presunta_minima__pag,Base Presunta Mínima,Pág.,122,Elementos del tributo
+base_presunta_minima__definicion,Base Presunta Mínima,Definición,123,Elementos del tributo
+base_presunta_minima__presencia_ausencia,Base Presunta Mínima,Presencia / Ausencia,124,Elementos del tributo
+base_presunta_minima__valor_expresado_uvt,Base Presunta Mínima,Valor expresado UVT,125,Elementos del tributo
+base_presunta_minima__cuantas_uvt,Base Presunta Mínima,¿Cuántas UVT?,126,Elementos del tributo
+base_presunta_minima__equivalente_en_pesos,Base Presunta Mínima,Equivalente en Pesos,127,Elementos del tributo
+base_presunta_minima__valor_expresado_smmlv,Base Presunta Mínima,Valor expresado SMMLV,128,Elementos del tributo
+base_presunta_minima__cuantas_smmlv,Base Presunta Mínima,¿Cuántas SMMLV?,129,Elementos del tributo
+base_presunta_minima__equivalente_en_pesos_2,Base Presunta Mínima,Equivalente en Pesos,130,Elementos del tributo
+base_presunta_minima__otra,Base Presunta Mínima,¿Otra?,131,Elementos del tributo
+base_presunta_minima__cual,Base Presunta Mínima,¿Cuál?,132,Elementos del tributo
+base_presunta_minima,Base Presunta Mínima,,133,Elementos del tributo
+evidencia_de_la_disminucion_de_la_base_gravable__art,Evidencia de la Disminución de la Base Gravable,Art.,134,Elementos del tributo
+evidencia_de_la_disminucion_de_la_base_gravable__pag,Evidencia de la Disminución de la Base Gravable,Pág.,135,Elementos del tributo
+evidencia_de_la_disminucion_de_la_base_gravable__definicion,Evidencia de la Disminución de la Base Gravable,Definición,136,Elementos del tributo
+evidencia_de_la_disminucion_de_la_base_gravable__presencia_ausencia,Evidencia de la Disminución de la Base Gravable,Presencia / Ausencia,137,Elementos del tributo
+evidencia_de_la_disminucion_de_la_base_gravable,Evidencia de la Disminución de la Base Gravable,,138,Elementos del tributo
+actividades_ocasionales__art,Actividades Ocasionales,Art.,139,Elementos del tributo
+actividades_ocasionales__pag,Actividades Ocasionales,Pág.,140,Elementos del tributo
+actividades_ocasionales__definicion,Actividades Ocasionales,Definición,141,Elementos del tributo
+actividades_ocasionales__presencia_ausencia,Actividades Ocasionales,Presencia / Ausencia,142,Elementos del tributo
+actividades_ocasionales,Actividades Ocasionales,,143,Elementos del tributo
+anticipo__art,Anticipo,Art.,144,Elementos del tributo
+anticipo__pag,Anticipo,Pág.,145,Elementos del tributo
+anticipo__definicion,Anticipo,Definición,146,Elementos del tributo
+anticipo__presencia_ausencia,Anticipo,Presencia / Ausencia,147,Elementos del tributo
+anticipo__tarifa_porcentual,Anticipo,Tarifa Porcentual,148,Elementos del tributo
+anticipo__sobre_que_base,Anticipo,Sobre que base,149,Elementos del tributo
+anticipo__otra,Anticipo,¿Otra?,150,Elementos del tributo
+anticipo__cual,Anticipo,¿Cuál?,151,Elementos del tributo
+consecutivo,,,1,Actividades No Sujetas
+codigo_dane,IDENTIFICACIÓN DEL ACUERDO,Código Dane,2,Actividades No Sujetas
+departamento,IDENTIFICACIÓN DEL ACUERDO,Departamento,3,Actividades No Sujetas
+municipio,IDENTIFICACIÓN DEL ACUERDO,Municipio,4,Actividades No Sujetas
+acuerdo,IDENTIFICACIÓN DEL ACUERDO,Acuerdo,5,Actividades No Sujetas
+anio_actualizacion,IDENTIFICACIÓN DEL ACUERDO,Año de actualización,6,Actividades No Sujetas
+actividades_no_sujetas__art,Actividades No Sujetas,Art.,7,Actividades No Sujetas
+actividades_no_sujetas__pag,Actividades No Sujetas,Pág.,8,Actividades No Sujetas
+actividades_no_sujetas__definicion,Actividades No Sujetas,Definición,9,Actividades No Sujetas
+actividades_no_sujetas__presencia_ausencia,Actividades No Sujetas,Presencia / Ausencia,10,Actividades No Sujetas
+actividades_no_sujetas__produccion_primaria_agricola_ganadera_y_avicola_sin_proceso_industrial,Actividades No Sujetas,"Producción Primaria Agrícola, Ganadera y Avícola; sin Proceso Industrial",11,Actividades No Sujetas
+actividades_no_sujetas__establecimientos_educativos_publicos,Actividades No Sujetas,Establecimientos Educativos Públicos,12,Actividades No Sujetas
+actividades_no_sujetas__actividades_de_beneficencia,Actividades No Sujetas,Actividades de Beneficencia,13,Actividades No Sujetas
+actividades_no_sujetas__entidades_culturales,Actividades No Sujetas,Entidades Culturales,14,Actividades No Sujetas
+actividades_no_sujetas__entidades_deportivas,Actividades No Sujetas,Entidades Deportivas,15,Actividades No Sujetas
+actividades_no_sujetas__sindicatos,Actividades No Sujetas,Sindicatos,16,Actividades No Sujetas
+actividades_no_sujetas__asociaciones_profesionales_sin_lucro,Actividades No Sujetas,Asociaciones Profesionales sin Lucro,17,Actividades No Sujetas
+actividades_no_sujetas__asociaciones_gremiales_sin_lucro,Actividades No Sujetas,Asociaciones Gremiales sin Lucro,18,Actividades No Sujetas
+actividades_no_sujetas__partidos_politicos,Actividades No Sujetas,Partidos  Políticos,19,Actividades No Sujetas
+actividades_no_sujetas__hospitales_vinculados_al_sistema_de_salud,Actividades No Sujetas,Hospitales Vinculados al Sistema de Salud,20,Actividades No Sujetas
+actividades_no_sujetas__primera_etapa_de_transformacion_de_predios_rurales_cuando_se_trate_de_actividades_agropecuarias,Actividades No Sujetas,"Primera Etapa de Transformación de 
+Predios Rurales Cuando Se Trate de 
+Actividades Agropecuarias",21,Actividades No Sujetas
+actividades_no_sujetas__la_explotacion_de_canteras_y_minas_diferentes_a_las_de_sal_esmeraldas_y_metales_preciosos,Actividades No Sujetas,"La explotación de Canteras y Minas diferentes a las de Sal, Esmeraldas y Metales preciosos",22,Actividades No Sujetas
+actividades_no_sujetas__exportaciones,Actividades No Sujetas,Exportaciones,23,Actividades No Sujetas
+actividades_no_sujetas__mercancia_en_transito_ley_26_de_1904,Actividades No Sujetas,Mercancía en Transito Ley 26 de 1904,24,Actividades No Sujetas
+actividades_no_sujetas__propiedad_horizontal_ley_675_de_2001_y_decreto_1060_de_2019,Actividades No Sujetas,"Propiedad Horizontal Ley 675 de 2001 
+y Decreto 1060 de 2019",25,Actividades No Sujetas
+actividades_no_sujetas__ips_y_eps_por_los_ingresos_del_pos,Actividades No Sujetas,IPS y EPS por los Ingresos del POS,26,Actividades No Sujetas
+actividades_no_sujetas__juegos_de_suerte_y_azar_ley_643_de_2001_art_49,Actividades No Sujetas,Juegos de Suerte y Azar Ley 643 de 2001 Art. 49,27,Actividades No Sujetas
+actividades_no_sujetas__otra,Actividades No Sujetas,¿Otra?,28,Actividades No Sujetas
+actividades_no_sujetas__cual,Actividades No Sujetas,¿Cuál?,29,Actividades No Sujetas
+actividades_no_sujetas,Actividades No Sujetas,,30,Actividades No Sujetas
+contribuyentes_que_realicen_actividades_no_sujetas_estan_obligados_a__art,Contribuyentes que Realicen Actividades No Sujetas Están Obligados a:,Art.,31,Actividades No Sujetas
+contribuyentes_que_realicen_actividades_no_sujetas_estan_obligados_a__pag,Contribuyentes que Realicen Actividades No Sujetas Están Obligados a:,Pág.,32,Actividades No Sujetas
+contribuyentes_que_realicen_actividades_no_sujetas_estan_obligados_a__definicion,Contribuyentes que Realicen Actividades No Sujetas Están Obligados a:,Definición,33,Actividades No Sujetas
+contribuyentes_que_realicen_actividades_no_sujetas_estan_obligados_a__registrarse_en_ica,Contribuyentes que Realicen Actividades No Sujetas Están Obligados a:,Registrarse en ICA,34,Actividades No Sujetas
+contribuyentes_que_realicen_actividades_no_sujetas_estan_obligados_a__declarar_ica,Contribuyentes que Realicen Actividades No Sujetas Están Obligados a:,Declarar ICA,35,Actividades No Sujetas
+consecutivo,,,1,Deducciones y Exclusiones
+codigo_dane,IDENTIFICACIÓN DEL ACUERDO,Código Dane,2,Deducciones y Exclusiones
+departamento,IDENTIFICACIÓN DEL ACUERDO,Departamento,3,Deducciones y Exclusiones
+municipio,IDENTIFICACIÓN DEL ACUERDO,Municipio,4,Deducciones y Exclusiones
+acuerdo,IDENTIFICACIÓN DEL ACUERDO,Acuerdo,5,Deducciones y Exclusiones
+anio_actualizacion,IDENTIFICACIÓN DEL ACUERDO,Año de actualización,6,Deducciones y Exclusiones
+de_la_base_gravable__art,De la Base Gravable,Art.,7,Deducciones y Exclusiones
+de_la_base_gravable__pag,De la Base Gravable,Pág.,8,Deducciones y Exclusiones
+de_la_base_gravable__definicion,De la Base Gravable,Definición,9,Deducciones y Exclusiones
+de_la_base_gravable__presencia_ausencia,De la Base Gravable,Presencia / Ausencia,10,Deducciones y Exclusiones
+de_la_base_gravable__impuesto_al_consumo,De la Base Gravable,Impuesto al Consumo,11,Deducciones y Exclusiones
+de_la_base_gravable__devoluciones_rebajas_y_dsctos,De la Base Gravable,"Devoluciones, Rebajas y Dsctos",12,Deducciones y Exclusiones
+de_la_base_gravable__venta_de_activos_fijos,De la Base Gravable,Venta de Activos Fijos,13,Deducciones y Exclusiones
+de_la_base_gravable__ingresos_por_exportaciones,De la Base Gravable,Ingresos por Exportaciones,14,Deducciones y Exclusiones
+de_la_base_gravable__diferencia_en_cambio,De la Base Gravable,Diferencia en Cambio,15,Deducciones y Exclusiones
+de_la_base_gravable__aportes_patronales_recibidos,De la Base Gravable,Aportes Patronales Recibidos,16,Deducciones y Exclusiones
+de_la_base_gravable__subsidios_recibidos_cert,De la Base Gravable,Subsidios Recibidos (CERT),17,Deducciones y Exclusiones
+de_la_base_gravable__recuperacion_de_deducciones,De la Base Gravable,Recuperación de Deducciones,18,Deducciones y Exclusiones
+de_la_base_gravable__ingresos_por_recuperacion_de_costos_y_gastos,De la Base Gravable,Ingresos por Recuperación de Costos y Gastos,19,Deducciones y Exclusiones
+de_la_base_gravable__indemnizacion_de_seguros_por_dano_emergente,De la Base Gravable,Indemnización de Seguros por Daño Emergente,20,Deducciones y Exclusiones
+de_la_base_gravable__fondos_mutuos_de_inversion,De la Base Gravable,Fondos Mutuos de Inversión,21,Deducciones y Exclusiones
+de_la_base_gravable__expedicion_de_actos_notariales,De la Base Gravable,Expedición de Actos Notariales,22,Deducciones y Exclusiones
+de_la_base_gravable__otras_deducciones_y_exclusiones,De la Base Gravable,¿Otras Deducciones y Exclusiones?,23,Deducciones y Exclusiones
+de_la_base_gravable__cual,De la Base Gravable,¿Cuál?,24,Deducciones y Exclusiones
+de_la_base_gravable,De la Base Gravable,,25,Deducciones y Exclusiones
+requisitos_para_la_exclusion_de_la_base_gravable__art,Requisitos para la Exclusión de la Base Gravable,Art.,26,Deducciones y Exclusiones
+requisitos_para_la_exclusion_de_la_base_gravable__pag,Requisitos para la Exclusión de la Base Gravable,Pág.,27,Deducciones y Exclusiones
+requisitos_para_la_exclusion_de_la_base_gravable__definicion,Requisitos para la Exclusión de la Base Gravable,Definición,28,Deducciones y Exclusiones
+requisitos_para_la_exclusion_de_la_base_gravable__presencia_ausencia,Requisitos para la Exclusión de la Base Gravable,Presencia / Ausencia,29,Deducciones y Exclusiones
+requisitos_para_la_exclusion_de_la_base_gravable__exportaciones,Requisitos para la Exclusión de la Base Gravable,Exportaciones,30,Deducciones y Exclusiones
+requisitos_para_la_exclusion_de_la_base_gravable__cuales,Requisitos para la Exclusión de la Base Gravable,¿Cuáles?,31,Deducciones y Exclusiones
+requisitos_para_la_exclusion_de_la_base_gravable__ingresos_de_otros_municipios,Requisitos para la Exclusión de la Base Gravable,Ingresos de Otros Municipios,32,Deducciones y Exclusiones
+requisitos_para_la_exclusion_de_la_base_gravable__cuales_2,Requisitos para la Exclusión de la Base Gravable,¿Cuáles?,33,Deducciones y Exclusiones
+requisitos_para_la_exclusion_de_la_base_gravable__otros_requisitos,Requisitos para la Exclusión de la Base Gravable,¿Otros Requisitos?,34,Deducciones y Exclusiones
+requisitos_para_la_exclusion_de_la_base_gravable__cuales_3,Requisitos para la Exclusión de la Base Gravable,¿Cuáles?,35,Deducciones y Exclusiones
+consecutivo,,,1,Exenciones e Incentivos
+codigo_dane,IDENTIFICACIÓN DEL ACUERDO,Código Dane,2,Exenciones e Incentivos
+departamento,IDENTIFICACIÓN DEL ACUERDO,Departamento,3,Exenciones e Incentivos
+municipio,IDENTIFICACIÓN DEL ACUERDO,Municipio,4,Exenciones e Incentivos
+acuerdo,IDENTIFICACIÓN DEL ACUERDO,Acuerdo,5,Exenciones e Incentivos
+anio_actualizacion,IDENTIFICACIÓN DEL ACUERDO,Año de actualización,6,Exenciones e Incentivos
+para_fomentar__art,Para Fomentar:,Art.,7,Exenciones e Incentivos
+para_fomentar__pag,Para Fomentar:,Pág.,8,Exenciones e Incentivos
+para_fomentar__definicion,Para Fomentar:,Definición,9,Exenciones e Incentivos
+para_fomentar__presencia_ausencia,Para Fomentar:,Presencia / Ausencia,10,Exenciones e Incentivos
+para_fomentar__inversion_en_infraestructura,Para Fomentar:,Inversión en Infraestructura,11,Exenciones e Incentivos
+para_fomentar__generacion_de_empleo,Para Fomentar:,Generación de Empleo,12,Exenciones e Incentivos
+para_fomentar__fortalecimiento_institucional,Para Fomentar:,Fortalecimiento Institucional,13,Exenciones e Incentivos
+para_fomentar__gestion_integral_del_riesgo,Para Fomentar:,Gestión Integral del  Riesgo,14,Exenciones e Incentivos
+para_fomentar__otra,Para Fomentar:,¿Otra?,15,Exenciones e Incentivos
+para_fomentar__cual,Para Fomentar:,¿Cuál?,16,Exenciones e Incentivos
+para_fomentar,Para Fomentar:,,17,Exenciones e Incentivos
+tipo_de_exencion_y_exclusion__art,Tipo de Exención y Exclusión,Art.,18,Exenciones e Incentivos
+tipo_de_exencion_y_exclusion__pag,Tipo de Exención y Exclusión,Pág.,19,Exenciones e Incentivos
+tipo_de_exencion_y_exclusion__definicion,Tipo de Exención y Exclusión,Definición,20,Exenciones e Incentivos
+tipo_de_exencion_y_exclusion__exoneracion_del_pago,Tipo de Exención y Exclusión,Exoneración del Pago,21,Exenciones e Incentivos
+tipo_de_exencion_y_exclusion__tarifa_preferencial,Tipo de Exención y Exclusión,Tarifa Preferencial,22,Exenciones e Incentivos
+tipo_de_exencion_y_exclusion__reduccion_de_tarifa,Tipo de Exención y Exclusión,Reducción de Tarifa,23,Exenciones e Incentivos
+tipo_de_exencion_y_exclusion__otros_tipos_de_exencion_y_exclusion,Tipo de Exención y Exclusión,¿Otros Tipos de Exención y Exclusión?,24,Exenciones e Incentivos
+tipo_de_exencion_y_exclusion__cual,Tipo de Exención y Exclusión,¿Cuál?,25,Exenciones e Incentivos
+tipo_de_exencion_y_exclusion,Tipo de Exención y Exclusión,,26,Exenciones e Incentivos
+exoneracion_de_pago__art,Exoneración de pago,Art.,27,Exenciones e Incentivos
+exoneracion_de_pago__pag,Exoneración de pago,Pág.,28,Exenciones e Incentivos
+exoneracion_de_pago__definicion,Exoneración de pago,Definición,29,Exenciones e Incentivos
+exoneracion_de_pago__por_tipo_de_contribuyente,Exoneración de pago,Por Tipo de Contribuyente,30,Exenciones e Incentivos
+exoneracion_de_pago__cuales_contribuyentes,Exoneración de pago,¿Cuáles Contribuyentes?,31,Exenciones e Incentivos
+exoneracion_de_pago__por_actividad_economica,Exoneración de pago,Por Actividad Económica,32,Exenciones e Incentivos
+exoneracion_de_pago__ciiu,Exoneración de pago,CIIU,33,Exenciones e Incentivos
+exoneracion_de_pago__mencione_la_actividad_economica,Exoneración de pago,Mencione la Actividad Económica,34,Exenciones e Incentivos
+exoneracion_de_pago__plazo_de_exencion,Exoneración de pago,Plazo de Exención,35,Exenciones e Incentivos
+exoneracion_de_pago__cuanto_tiempo,Exoneración de pago,¿Cuánto Tiempo?,36,Exenciones e Incentivos
+exoneracion_de_pago__anual,Exoneración de pago,Anual,37,Exenciones e Incentivos
+exoneracion_de_pago__semestral,Exoneración de pago,Semestral,38,Exenciones e Incentivos
+exoneracion_de_pago__cuatrimestral,Exoneración de pago,Cuatrimestral,39,Exenciones e Incentivos
+exoneracion_de_pago__trimestral,Exoneración de pago,Trimestral,40,Exenciones e Incentivos
+exoneracion_de_pago__bimestral,Exoneración de pago,Bimestral,41,Exenciones e Incentivos
+exoneracion_de_pago__mensual,Exoneración de pago,Mensual,42,Exenciones e Incentivos
+exoneracion_de_pago__otra_condicion_para_la_exoneracion_de_pago,Exoneración de pago,¿Otra Condición para la Exoneración de pago?,43,Exenciones e Incentivos
+exoneracion_de_pago__cual,Exoneración de pago,¿Cuál?,44,Exenciones e Incentivos
+exoneracion_de_pago,Exoneración de pago,,45,Exenciones e Incentivos
+tarifa_preferencial__art,Tarifa Preferencial,Art.,46,Exenciones e Incentivos
+tarifa_preferencial__pag,Tarifa Preferencial,Pág.,47,Exenciones e Incentivos
+tarifa_preferencial__definicion,Tarifa Preferencial,Definición,48,Exenciones e Incentivos
+tarifa_preferencial__por_tipo_de_contribuyente,Tarifa Preferencial,Por Tipo de Contribuyente,49,Exenciones e Incentivos
+tarifa_preferencial__cuales_contribuyentes,Tarifa Preferencial,¿Cuáles Contribuyentes?,50,Exenciones e Incentivos
+tarifa_preferencial__por_actividad_economica,Tarifa Preferencial,Por Actividad Económica,51,Exenciones e Incentivos
+tarifa_preferencial__ciiu,Tarifa Preferencial,CIIU,52,Exenciones e Incentivos
+tarifa_preferencial__mencione_la_actividad_economica,Tarifa Preferencial,Mencione la Actividad Económica,53,Exenciones e Incentivos
+tarifa_preferencial__tarifa_preferencial,Tarifa Preferencial,Tarifa Preferencial,54,Exenciones e Incentivos
+tarifa_preferencial__que_tarifa,Tarifa Preferencial,¿Qué Tarifa?,55,Exenciones e Incentivos
+tarifa_preferencial__plazo_de_exencion,Tarifa Preferencial,Plazo de Exención,56,Exenciones e Incentivos
+tarifa_preferencial__cuanto_tiempo,Tarifa Preferencial,¿Cuánto Tiempo?,57,Exenciones e Incentivos
+tarifa_preferencial__anual,Tarifa Preferencial,Anual,58,Exenciones e Incentivos
+tarifa_preferencial__semestral,Tarifa Preferencial,Semestral,59,Exenciones e Incentivos
+tarifa_preferencial__cuatrimestral,Tarifa Preferencial,Cuatrimestral,60,Exenciones e Incentivos
+tarifa_preferencial__trimestral,Tarifa Preferencial,Trimestral,61,Exenciones e Incentivos
+tarifa_preferencial__bimestral,Tarifa Preferencial,Bimestral,62,Exenciones e Incentivos
+tarifa_preferencial__mensual,Tarifa Preferencial,Mensual,63,Exenciones e Incentivos
+tarifa_preferencial__otra_condicion_para_la_tarifa_preferencial,Tarifa Preferencial,¿Otra Condición para la Tarifa Preferencial?,64,Exenciones e Incentivos
+tarifa_preferencial__cual,Tarifa Preferencial,¿Cuál?,65,Exenciones e Incentivos
+tarifa_preferencial,Tarifa Preferencial,,66,Exenciones e Incentivos
+reduccion_de_tarifa__art,Reducción de Tarifa,Art.,67,Exenciones e Incentivos
+reduccion_de_tarifa__pag,Reducción de Tarifa,Pág.,68,Exenciones e Incentivos
+reduccion_de_tarifa__definicion,Reducción de Tarifa,Definición,69,Exenciones e Incentivos
+reduccion_de_tarifa__por_tipo_de_contribuyente,Reducción de Tarifa,Por Tipo de Contribuyente,70,Exenciones e Incentivos
+reduccion_de_tarifa__cuales_contribuyentes,Reducción de Tarifa,¿Cuáles Contribuyentes?,71,Exenciones e Incentivos
+reduccion_de_tarifa__por_actividad_economica,Reducción de Tarifa,Por Actividad Económica,72,Exenciones e Incentivos
+reduccion_de_tarifa__ciiu,Reducción de Tarifa,CIIU,73,Exenciones e Incentivos
+reduccion_de_tarifa__mencione_la_actividad_economica,Reducción de Tarifa,Mencione la Actividad Económica,74,Exenciones e Incentivos
+reduccion_de_tarifa__plazo_de_exencion,Reducción de Tarifa,Plazo de Exención,75,Exenciones e Incentivos
+reduccion_de_tarifa__cuanto_tiempo,Reducción de Tarifa,¿Cuánto Tiempo?,76,Exenciones e Incentivos
+reduccion_de_tarifa__anual,Reducción de Tarifa,Anual,77,Exenciones e Incentivos
+reduccion_de_tarifa__semestral,Reducción de Tarifa,Semestral,78,Exenciones e Incentivos
+reduccion_de_tarifa__cuatrimestral,Reducción de Tarifa,Cuatrimestral,79,Exenciones e Incentivos
+reduccion_de_tarifa__trimestral,Reducción de Tarifa,Trimestral,80,Exenciones e Incentivos
+reduccion_de_tarifa__bimestral,Reducción de Tarifa,Bimestral,81,Exenciones e Incentivos
+reduccion_de_tarifa__mensual,Reducción de Tarifa,Mensual,82,Exenciones e Incentivos
+reduccion_de_tarifa__otra_condiciones_para_la_reduccion,Reducción de Tarifa,¿Otra Condiciones para la Reducción?,83,Exenciones e Incentivos
+reduccion_de_tarifa__cual,Reducción de Tarifa,¿Cuál?,84,Exenciones e Incentivos
+reduccion_de_tarifa,Reducción de Tarifa,,85,Exenciones e Incentivos
+otras_exenciones_y_exclusiones__art,Otras Exenciones y Exclusiones,Art.,86,Exenciones e Incentivos
+otras_exenciones_y_exclusiones__pag,Otras Exenciones y Exclusiones,Pág.,87,Exenciones e Incentivos
+otras_exenciones_y_exclusiones__definicion,Otras Exenciones y Exclusiones,Definición,88,Exenciones e Incentivos
+otras_exenciones_y_exclusiones__por_tipo_de_contribuyente,Otras Exenciones y Exclusiones,Por Tipo de Contribuyente,89,Exenciones e Incentivos
+otras_exenciones_y_exclusiones__cuales_contribuyentes,Otras Exenciones y Exclusiones,¿Cuáles Contribuyentes?,90,Exenciones e Incentivos
+otras_exenciones_y_exclusiones__por_actividad_economica,Otras Exenciones y Exclusiones,Por Actividad Económica,91,Exenciones e Incentivos
+otras_exenciones_y_exclusiones__ciiu,Otras Exenciones y Exclusiones,CIIU,92,Exenciones e Incentivos
+otras_exenciones_y_exclusiones__mencione_la_actividad_economica,Otras Exenciones y Exclusiones,Mencione la Actividad Económica,93,Exenciones e Incentivos
+otras_exenciones_y_exclusiones__plazo_de_exencion,Otras Exenciones y Exclusiones,Plazo de Exención,94,Exenciones e Incentivos
+otras_exenciones_y_exclusiones__cuanto_tiempo,Otras Exenciones y Exclusiones,¿Cuánto Tiempo?,95,Exenciones e Incentivos
+otras_exenciones_y_exclusiones__anual,Otras Exenciones y Exclusiones,Anual,96,Exenciones e Incentivos
+otras_exenciones_y_exclusiones__semestral,Otras Exenciones y Exclusiones,Semestral,97,Exenciones e Incentivos
+otras_exenciones_y_exclusiones__cuatrimestral,Otras Exenciones y Exclusiones,Cuatrimestral,98,Exenciones e Incentivos
+otras_exenciones_y_exclusiones__trimestral,Otras Exenciones y Exclusiones,Trimestral,99,Exenciones e Incentivos
+otras_exenciones_y_exclusiones__bimestral,Otras Exenciones y Exclusiones,Bimestral,100,Exenciones e Incentivos
+otras_exenciones_y_exclusiones__mensual,Otras Exenciones y Exclusiones,Mensual,101,Exenciones e Incentivos
+otras_exenciones_y_exclusiones__otra_condicion_para_la_exencion_o_exclusion,Otras Exenciones y Exclusiones,¿Otra Condición para la Exención o Exclusión?,102,Exenciones e Incentivos
+otras_exenciones_y_exclusiones__cual,Otras Exenciones y Exclusiones,¿Cuál?,103,Exenciones e Incentivos
+otras_exenciones_y_exclusiones,Otras Exenciones y Exclusiones,,104,Exenciones e Incentivos
+requisitos__art,Requisitos,Art.,105,Exenciones e Incentivos
+requisitos__pag,Requisitos,Pág.,106,Exenciones e Incentivos
+requisitos__definicion,Requisitos,Definición,107,Exenciones e Incentivos
+requisitos__presencia_ausencia,Requisitos,Presencia / Ausencia,108,Exenciones e Incentivos
+requisitos__solicitud_de_exencion,Requisitos,Solicitud de Exención,109,Exenciones e Incentivos
+requisitos__copia_del_documento_de_constitucion,Requisitos,"Copia del Documento 
+de Constitución",110,Exenciones e Incentivos
+requisitos__certificado_de_la_camara_de_cio,Requisitos,Certificado de la Cámara de Cio,111,Exenciones e Incentivos
+requisitos__normas_ambientales,Requisitos,Normas Ambientales,112,Exenciones e Incentivos
+requisitos__uso_de_suelo,Requisitos,Uso de Suelo,113,Exenciones e Incentivos
+requisitos__paz_y_salvo_del_municipio,Requisitos,Paz y Salvo del Municipio,114,Exenciones e Incentivos
+requisitos__otros,Requisitos,¿Otros?,115,Exenciones e Incentivos
+requisitos__cuales,Requisitos,¿Cuáles?,116,Exenciones e Incentivos
+requisitos,Requisitos,,117,Exenciones e Incentivos
+expulsion_de_la_exencion__art,Expulsión de la Exención,Art.,118,Exenciones e Incentivos
+expulsion_de_la_exencion__pag,Expulsión de la Exención,Pág.,119,Exenciones e Incentivos
+expulsion_de_la_exencion__definicion,Expulsión de la Exención,Definición,120,Exenciones e Incentivos
+expulsion_de_la_exencion__presencia_ausencia,Expulsión de la Exención,Presencia / Ausencia,121,Exenciones e Incentivos
+expulsion_de_la_exencion,Expulsión de la Exención,,122,Exenciones e Incentivos
+sanciones__art,Sanciones,Art.,123,Exenciones e Incentivos
+sanciones__pag,Sanciones,Pág.,124,Exenciones e Incentivos
+sanciones__definicion,Sanciones,Definición,125,Exenciones e Incentivos
+sanciones__presencia_ausencia,Sanciones,Presencia / Ausencia,126,Exenciones e Incentivos
+sanciones__incumplimiento,Sanciones,Incumplimiento,127,Exenciones e Incentivos
+sanciones__inducir_a_error,Sanciones,Inducir a Error,128,Exenciones e Incentivos
+sanciones__otro_sancion,Sanciones,¿Otro Sanción?,129,Exenciones e Incentivos
+sanciones__cual,Sanciones,¿Cuál?,130,Exenciones e Incentivos
+sanciones__sancion_monetaria,Sanciones,Sanción Monetaria,131,Exenciones e Incentivos
+sanciones__valor_expresado_uvt,Sanciones,Valor expresado UVT,132,Exenciones e Incentivos
+sanciones__cuantas_uvt,Sanciones,¿Cuantas UVT?,133,Exenciones e Incentivos
+sanciones__equivalente_en_pesos,Sanciones,Equivalente en Pesos,134,Exenciones e Incentivos
+sanciones__valor_expresado_smmlv,Sanciones,Valor expresado SMMLV,135,Exenciones e Incentivos
+sanciones__cuantos_smmlv,Sanciones,¿Cuántos SMMLV?,136,Exenciones e Incentivos
+sanciones__equivalente_en_pesos_2,Sanciones,Equivalente en Pesos,137,Exenciones e Incentivos
+sanciones__base_de_la_sancion,Sanciones,Base de la Sanción,138,Exenciones e Incentivos
+sanciones,Sanciones,,139,Exenciones e Incentivos
+limites_y_condiciones__art,Límites y Condiciones,Art.,140,Exenciones e Incentivos
+limites_y_condiciones__pag,Límites y Condiciones,Pág.,141,Exenciones e Incentivos
+limites_y_condiciones__escriba_el_presupuesto,Límites y Condiciones,Escriba el Presupuesto,142,Exenciones e Incentivos
+limites_y_condiciones__presencia_ausencia,Límites y Condiciones,Presencia / Ausencia,143,Exenciones e Incentivos
+limites_y_condiciones__permanencia,Límites y Condiciones,Permanencia,144,Exenciones e Incentivos
+limites_y_condiciones__exonera_de_presentar_la_declaracion,Límites y Condiciones,"Exonera de Presentar 
+la Declaración",145,Exenciones e Incentivos
+limites_y_condiciones__exonera_los_avisos_y_tableros,Límites y Condiciones,Exonera los Avisos y Tableros,146,Exenciones e Incentivos
+limites_y_condiciones__exonera_la_sobre_tasa_bomberil,Límites y Condiciones,Exonera la Sobre Tasa Bomberil,147,Exenciones e Incentivos
+limites_y_condiciones__otra_limitacion_o_condicion,Límites y Condiciones,¿Otra Limitación o Condición?,148,Exenciones e Incentivos
+limites_y_condiciones__cual,Límites y Condiciones,¿Cuál?,149,Exenciones e Incentivos
+consecutivo,,,1,Tarifas
+codigo_dane,IDENTIFICACIÓN DEL ACUERDO,Código Dane,2,Tarifas
+departamento,IDENTIFICACIÓN DEL ACUERDO,Departamento,3,Tarifas
+municipio,IDENTIFICACIÓN DEL ACUERDO,Municipio,4,Tarifas
+acuerdo,IDENTIFICACIÓN DEL ACUERDO,Acuerdo,5,Tarifas
+anio_actualizacion,IDENTIFICACIÓN DEL ACUERDO,Año de actualización,6,Tarifas
+tarifas_actividades_economicas__art,Tarifas Actividades Económicas,Art.,7,Tarifas
+tarifas_actividades_economicas__pag,Tarifas Actividades Económicas,Pág.,8,Tarifas
+tarifas_actividades_economicas__definicion,Tarifas Actividades Económicas,Definición,9,Tarifas
+tarifas_actividades_economicas__presencia_ausencia,Tarifas Actividades Económicas,Presencia / Ausencia,10,Tarifas
+agricultura_ganaderia_caza_silvicultura_y_pesca__minimo,Mínimo,"Agricultura, ganadería, caza, silvicultura y pesca",11,Tarifas
+agricultura_ganaderia_caza_silvicultura_y_pesca__maximo,Máximo,"Agricultura, ganadería, caza, silvicultura y pesca",12,Tarifas
+explotacion_de_minas_y_canteras__minimo,Mínimo,Explotación de minas y canteras,13,Tarifas
+explotacion_de_minas_y_canteras__maximo,Máximo,Explotación de minas y canteras,14,Tarifas
+industrias_manufactureras__minimo,Mínimo,Industrias manufactureras,15,Tarifas
+industrias_manufactureras__maximo,Máximo,Industrias manufactureras,16,Tarifas
+suministro_de_electricidad_gas_vapor_y_aire_acondicionado__minimo,Mínimo,"Suministro de electricidad, gas, vapor y aire acondicionado",17,Tarifas
+suministro_de_electricidad_gas_vapor_y_aire_acondicionado__maximo,Máximo,"Suministro de electricidad, gas, vapor y aire acondicionado",18,Tarifas
+distribucion_de_agua_evacuacion_y_tratamiento_de_aguas_residuales_gestion_de_desechos_y_actividades__minimo,Mínimo,"Distribución de agua; evacuación y tratamiento de aguas residuales, gestión de desechos y actividades",19,Tarifas
+distribucion_de_agua_evacuacion_y_tratamiento_de_aguas_residuales_gestion_de_desechos_y_actividades__maximo,Máximo,"Distribución de agua; evacuación y tratamiento de aguas residuales, gestión de desechos y actividades",20,Tarifas
+construccion__minimo,Mínimo,Construcción,21,Tarifas
+construccion__maximo,Máximo,Construcción,22,Tarifas
+comercio_al_por_mayor_y_al_por_menor_reparacion_de_vehiculos_automotores_y_motocicletas__minimo,Mínimo,Comercio al por mayor y al por menor; reparación de vehículos automotores y motocicletas,23,Tarifas
+comercio_al_por_mayor_y_al_por_menor_reparacion_de_vehiculos_automotores_y_motocicletas__maximo,Máximo,Comercio al por mayor y al por menor; reparación de vehículos automotores y motocicletas,24,Tarifas
+transporte_y_almacenamiento__minimo,Mínimo,Transporte y almacenamiento,25,Tarifas
+transporte_y_almacenamiento__maximo,Máximo,Transporte y almacenamiento,26,Tarifas
+alojamiento_y_servicios_de_comida__minimo,Mínimo,Alojamiento y servicios de comida,27,Tarifas
+alojamiento_y_servicios_de_comida__maximo,Máximo,Alojamiento y servicios de comida,28,Tarifas
+informacion_y_comunicaciones__minimo,Mínimo,Información y comunicaciones,29,Tarifas
+informacion_y_comunicaciones__maximo,Máximo,Información y comunicaciones,30,Tarifas
+actividades_financieras_y_de_seguros__minimo,Mínimo,Actividades financieras y de seguros,31,Tarifas
+actividades_financieras_y_de_seguros__maximo,Máximo,Actividades financieras y de seguros,32,Tarifas
+actividades_inmobiliarias__minimo,Mínimo,Actividades inmobiliarias,33,Tarifas
+actividades_inmobiliarias__maximo,Máximo,Actividades inmobiliarias,34,Tarifas
+actividades_profesionales_cientificas_y_tecnicas__minimo,Mínimo,"Actividades profesionales, científicas y técnicas",35,Tarifas
+actividades_profesionales_cientificas_y_tecnicas__maximo,Máximo,"Actividades profesionales, científicas y técnicas",36,Tarifas
+actividades_de_servicios_administrativos_y_de_apoyo__minimo,Mínimo,Actividades de servicios administrativos y de apoyo,37,Tarifas
+actividades_de_servicios_administrativos_y_de_apoyo__maximo,Máximo,Actividades de servicios administrativos y de apoyo,38,Tarifas
+administracion_publica_y_defensa_planes_de_seguridad_social_de_afiliacion_obligatoria__minimo,Mínimo,Administración pública y defensa; planes de seguridad social de afiliación obligatoria,39,Tarifas
+administracion_publica_y_defensa_planes_de_seguridad_social_de_afiliacion_obligatoria__maximo,Máximo,Administración pública y defensa; planes de seguridad social de afiliación obligatoria,40,Tarifas
+educacion__minimo,Mínimo,Educación,41,Tarifas
+educacion__maximo,Máximo,Educación,42,Tarifas
+actividades_de_atencion_de_la_salud_humana_y_de_asistencia_social__minimo,Mínimo,Actividades de atención de la salud humana y de asistencia social,43,Tarifas
+actividades_de_atencion_de_la_salud_humana_y_de_asistencia_social__maximo,Máximo,Actividades de atención de la salud humana y de asistencia social,44,Tarifas
+actividades_artisticas_de_entretenimiento_y_recreacion__minimo,Mínimo,"Actividades artísticas, de entretenimiento y recreación",45,Tarifas
+actividades_artisticas_de_entretenimiento_y_recreacion__maximo,Máximo,"Actividades artísticas, de entretenimiento y recreación",46,Tarifas
+otras_actividades_de_servicios__minimo,Mínimo,Otras actividades de servicios,47,Tarifas
+otras_actividades_de_servicios__maximo,Máximo,Otras actividades de servicios,48,Tarifas
+tarifas_de_ica_e_commerce__art,Tarifas de ICA e-Commerce,Art.,49,Tarifas
+tarifas_de_ica_e_commerce__pag,Tarifas de ICA e-Commerce,Pág.,50,Tarifas
+tarifas_de_ica_e_commerce__definicion,Tarifas de ICA e-Commerce,Definición,51,Tarifas
+tarifas_de_ica_e_commerce__presencia_ausencia,Tarifas de ICA e-Commerce,Presencia / Ausencia,52,Tarifas
+tarifas_de_ica_e_commerce__servicio_de_procesamiento,Tarifas de ICA e-Commerce,Servicio de Procesamiento,53,Tarifas
+tarifas_de_ica_e_commerce__almacenamiento_masivo_de_datos,Tarifas de ICA e-Commerce,Almacenamiento Masivo de Datos,54,Tarifas
+tarifas_de_ica_e_commerce__comercio_de_datos,Tarifas de ICA e-Commerce,Comercio de Datos,55,Tarifas
+tarifas_de_ica_e_commerce__plataformas_digitales_de_economia_colaborativa,Tarifas de ICA e-Commerce,Plataformas Digitales de Economía Colaborativa,56,Tarifas
+tarifas_de_ica_e_commerce__descarga_o_consumo_de_contenidos_digitales,Tarifas de ICA e-Commerce,Descarga o Consumo de Contenidos Digitales,57,Tarifas
+tarifas_de_ica_e_commerce__servicios_de_mensajeria_de_uso_de_plataformas,Tarifas de ICA e-Commerce,Servicios de Mensajería  de Uso de Plataformas,58,Tarifas
+tarifas_de_ica_e_commerce__venta_de_bienes_y_servicios_a_traves_de_plataformas_de_e_commerce,Tarifas de ICA e-Commerce,Venta de Bienes y Servicios  a Través de Plataformas de e-Commerce,59,Tarifas
+tarifas_de_ica_e_commerce__publicidad_online,Tarifas de ICA e-Commerce,Publicidad online.,60,Tarifas
+tarifas_de_ica_e_commerce__servicios_de_transmision_libre,Tarifas de ICA e-Commerce,Servicios de Transmisión Libre,61,Tarifas
+tarifas_de_ica_e_commerce__las_suscripciones_digitales_a_medios_audiovisuales,Tarifas de ICA e-Commerce,Las Suscripciones Digitales a Medios Audiovisuales,62,Tarifas
+tarifas_de_ica_e_commerce__no_precisa_los_hechos_sujetos_a_ica,Tarifas de ICA e-Commerce,No precisa los Hechos Sujetos a ICA,63,Tarifas
+consecutivo,,,1,Econonmía Digital
+codigo_dane,IDENTIFICACIÓN DEL ACUERDO,Código Dane,2,Econonmía Digital
+departamento,IDENTIFICACIÓN DEL ACUERDO,Departamento,3,Econonmía Digital
+municipio,IDENTIFICACIÓN DEL ACUERDO,Municipio,4,Econonmía Digital
+acuerdo,IDENTIFICACIÓN DEL ACUERDO,Acuerdo,5,Econonmía Digital
+anio_actualizacion,IDENTIFICACIÓN DEL ACUERDO,Año de actualización,6,Econonmía Digital
+hechos_generadores_de_la_economia_digital__art,Hechos Generadores de la Economía Digital,Art.,7,Econonmía Digital
+hechos_generadores_de_la_economia_digital__pag,Hechos Generadores de la Economía Digital,Pág.,8,Econonmía Digital
+hechos_generadores_de_la_economia_digital__definicion,Hechos Generadores de la Economía Digital,Definición,9,Econonmía Digital
+hechos_generadores_de_la_economia_digital__presencia_ausencia,Hechos Generadores de la Economía Digital,Presencia / Ausencia,10,Econonmía Digital
+hechos_generadores_de_la_economia_digital__servicio_de_procesamiento,Hechos Generadores de la Economía Digital,Servicio de Procesamiento,11,Econonmía Digital
+hechos_generadores_de_la_economia_digital__almacenamiento_masivo_de_datos,Hechos Generadores de la Economía Digital,Almacenamiento Masivo de Datos,12,Econonmía Digital
+hechos_generadores_de_la_economia_digital__comercio_de_datos,Hechos Generadores de la Economía Digital,Comercio de Datos,13,Econonmía Digital
+hechos_generadores_de_la_economia_digital__plataformas_digitales_de_economia_colaborativa,Hechos Generadores de la Economía Digital,Plataformas Digitales de Economía Colaborativa,14,Econonmía Digital
+hechos_generadores_de_la_economia_digital__descarga_o_consumo_de_contenidos_digitales,Hechos Generadores de la Economía Digital,Descarga o Consumo de Contenidos Digitales,15,Econonmía Digital
+hechos_generadores_de_la_economia_digital__servicios_de_mensajeria_de_uso_de_plataformas,Hechos Generadores de la Economía Digital,Servicios de Mensajería  de Uso de Plataformas,16,Econonmía Digital
+hechos_generadores_de_la_economia_digital__venta_de_bienes_y_servicios_a_traves_de_plataformas_de_e_commerce,Hechos Generadores de la Economía Digital,Venta de Bienes y Servicios  a Través de Plataformas de e-Commerce,17,Econonmía Digital
+hechos_generadores_de_la_economia_digital__publicidad_online,Hechos Generadores de la Economía Digital,Publicidad online.,18,Econonmía Digital
+hechos_generadores_de_la_economia_digital__servicios_de_transmision_libre,Hechos Generadores de la Economía Digital,Servicios de Transmisión Libre,19,Econonmía Digital
+hechos_generadores_de_la_economia_digital__las_suscripciones_digitales_a_medios_audiovisuales,Hechos Generadores de la Economía Digital,Las Suscripciones Digitales a Medios Audiovisuales,20,Econonmía Digital
+hechos_generadores_de_la_economia_digital__no_precisa_los_hechos_sujetos_a_ica,Hechos Generadores de la Economía Digital,No precisa los Hechos Sujetos a ICA,21,Econonmía Digital
+hechos_generadores_de_la_economia_digital__otros,Hechos Generadores de la Economía Digital,¿Otros?,22,Econonmía Digital
+hechos_generadores_de_la_economia_digital__cuales,Hechos Generadores de la Economía Digital,¿Cuáles?,23,Econonmía Digital
+consecutivo,,,1,Territorialidad
+codigo_dane,IDENTIFICACIÓN DEL ACUERDO,Código Dane,2,Territorialidad
+departamento,IDENTIFICACIÓN DEL ACUERDO,Departamento,3,Territorialidad
+municipio,IDENTIFICACIÓN DEL ACUERDO,Municipio,4,Territorialidad
+acuerdo,IDENTIFICACIÓN DEL ACUERDO,Acuerdo,5,Territorialidad
+anio_actualizacion,IDENTIFICACIÓN DEL ACUERDO,Año de actualización,6,Territorialidad
+identificacion_del_acuerdo__art,IDENTIFICACIÓN DEL ACUERDO,Art.,7,Territorialidad
+identificacion_del_acuerdo__pag,IDENTIFICACIÓN DEL ACUERDO,Pág.,8,Territorialidad
+identificacion_del_acuerdo__definicion,IDENTIFICACIÓN DEL ACUERDO,Definición,9,Territorialidad
+identificacion_del_acuerdo__presencia_ausencia,IDENTIFICACIÓN DEL ACUERDO,Presencia / Ausencia,10,Territorialidad
+identificacion_del_acuerdo__ley_14_de_1983,IDENTIFICACIÓN DEL ACUERDO,Ley 14 de 1983,11,Territorialidad
+identificacion_del_acuerdo__ley_1819_de_2016,IDENTIFICACIÓN DEL ACUERDO,Ley 1819 de 2016,12,Territorialidad
+identificacion_del_acuerdo__otra,IDENTIFICACIÓN DEL ACUERDO,¿Otra?,13,Territorialidad
+identificacion_del_acuerdo__cual,IDENTIFICACIÓN DEL ACUERDO,¿Cuál?,14,Territorialidad
+identificacion_del_acuerdo__industrial,IDENTIFICACIÓN DEL ACUERDO,Industrial,15,Territorialidad
+identificacion_del_acuerdo__comercial,IDENTIFICACIÓN DEL ACUERDO,Comercial:,16,Territorialidad
+identificacion_del_acuerdo__establecimiento_de_comercio,IDENTIFICACIÓN DEL ACUERDO,Establecimiento de Comercio,17,Territorialidad
+identificacion_del_acuerdo__pactan_los_elementos_esenciales_de_la_venta,IDENTIFICACIÓN DEL ACUERDO,"Pactan los Elementos
+Esenciales de la Venta",18,Territorialidad
+identificacion_del_acuerdo__ventas_a_traves_del_e_commerce,IDENTIFICACIÓN DEL ACUERDO,Ventas a través del e-Commerce,19,Territorialidad
+identificacion_del_acuerdo__inversionistas,IDENTIFICACIÓN DEL ACUERDO,Inversionistas,20,Territorialidad
+identificacion_del_acuerdo__entidades_publicas,IDENTIFICACIÓN DEL ACUERDO,Entidades Públicas,21,Territorialidad
+identificacion_del_acuerdo__otra_2,IDENTIFICACIÓN DEL ACUERDO,¿Otra?,22,Territorialidad
+identificacion_del_acuerdo__cual_2,IDENTIFICACIÓN DEL ACUERDO,¿Cuál?,23,Territorialidad
+identificacion_del_acuerdo__servicios,IDENTIFICACIÓN DEL ACUERDO,Servicios:,24,Territorialidad
+identificacion_del_acuerdo__general,IDENTIFICACIÓN DEL ACUERDO,General,25,Territorialidad
+identificacion_del_acuerdo__transporte_de_carga_o_personas,IDENTIFICACIÓN DEL ACUERDO,Transporte de Carga o Personas,26,Territorialidad
+identificacion_del_acuerdo__tv_e_por_suscripcion,IDENTIFICACIÓN DEL ACUERDO,TV e @ por Suscripción,27,Territorialidad
+identificacion_del_acuerdo__telefonia_e,IDENTIFICACIÓN DEL ACUERDO,Telefonía e @,28,Territorialidad
+identificacion_del_acuerdo__otra_3,IDENTIFICACIÓN DEL ACUERDO,¿Otra?,29,Territorialidad
+identificacion_del_acuerdo__cual_3,IDENTIFICACIÓN DEL ACUERDO,¿Cuál?,30,Territorialidad
+identificacion_del_acuerdo__e_commerce,IDENTIFICACIÓN DEL ACUERDO,e-Commerce,31,Territorialidad
+identificacion_del_acuerdo__escriba_las_condiciones_de_la_territorialidad,IDENTIFICACIÓN DEL ACUERDO,Escriba las Condiciones de la Territorialidad,32,Territorialidad
+identificacion_del_acuerdo__plataformas_digitales_de_economia_colaborativa_o_intermediccion,IDENTIFICACIÓN DEL ACUERDO,Plataformas Digitales de Economía Colaborativa o Intermedicción,33,Territorialidad
+identificacion_del_acuerdo__transporte_digital_rappi_uber_indriver,IDENTIFICACIÓN DEL ACUERDO,"Transporte Digital (Rappi, Uber, Indriver",34,Territorialidad
+identificacion_del_acuerdo__alojamiento_airbn_booking_trivago,IDENTIFICACIÓN DEL ACUERDO,"Alojamiento (Airbn, Booking; Trivago)",35,Territorialidad
+identificacion_del_acuerdo__venta_de_mercancias,IDENTIFICACIÓN DEL ACUERDO,Venta de Mercancías,36,Territorialidad
+identificacion_del_acuerdo__demas_actividades_de_intermediacion,IDENTIFICACIÓN DEL ACUERDO,Demás Actividades de Intermediación,37,Territorialidad
+identificacion_del_acuerdo__otra_4,IDENTIFICACIÓN DEL ACUERDO,¿Otra?,38,Territorialidad
+identificacion_del_acuerdo__cual_4,IDENTIFICACIÓN DEL ACUERDO,¿Cuál?,39,Territorialidad
+identificacion_del_acuerdo__descarga_o_consumo_online_de_contenidos_digitales,IDENTIFICACIÓN DEL ACUERDO,"Descarga o Consumo online de 
+Contenidos Digitales",40,Territorialidad
+identificacion_del_acuerdo__procesamiento_y_almacenamiento_masivo_de_datos,IDENTIFICACIÓN DEL ACUERDO,"Procesamiento y Almacenamiento 
+Masivo de Datos",41,Territorialidad
+identificacion_del_acuerdo__servicios_de_correo_electronico_mensajeria_electronica_software_y_demas_aplicaciones_digitales,IDENTIFICACIÓN DEL ACUERDO,"Servicios de Correo Electrónico, 
+Mensajería Electrónica, Software
+ y demás Aplicaciones Digitales",42,Territorialidad
+identificacion_del_acuerdo__comercio_de_datos,IDENTIFICACIÓN DEL ACUERDO,Comercio de Datos,43,Territorialidad
+identificacion_del_acuerdo__descarga_o_consumo_de_contenidos_digitales,IDENTIFICACIÓN DEL ACUERDO,Descarga o Consumo de Contenidos Digitales,44,Territorialidad
+identificacion_del_acuerdo__servicios_de_mensajeria_de_uso_de_plataformas,IDENTIFICACIÓN DEL ACUERDO,Servicios de Mensajería  de Uso de Plataformas,45,Territorialidad
+identificacion_del_acuerdo__venta_de_bienes_y_servicios_a_traves_de_plataformas_de_e_commerce,IDENTIFICACIÓN DEL ACUERDO,Venta de Bienes y Servicios  a Través de Plataformas de e-Commerce,46,Territorialidad
+identificacion_del_acuerdo__publicidad_online,IDENTIFICACIÓN DEL ACUERDO,Publicidad online.,47,Territorialidad
+identificacion_del_acuerdo__servicios_de_transmision_libre,IDENTIFICACIÓN DEL ACUERDO,Servicios de Transmisión Libre,48,Territorialidad
+identificacion_del_acuerdo__las_suscripciones_digitales_a_medios_audiovisuales,IDENTIFICACIÓN DEL ACUERDO,Las Suscripciones Digitales a Medios Audiovisuales,49,Territorialidad
+identificacion_del_acuerdo__no_precisa_los_hechos_sujetos_a_ica,IDENTIFICACIÓN DEL ACUERDO,No precisa los Hechos Sujetos a ICA,50,Territorialidad
+identificacion_del_acuerdo__otra_5,IDENTIFICACIÓN DEL ACUERDO,¿Otra?,51,Territorialidad
+identificacion_del_acuerdo__cual_5,IDENTIFICACIÓN DEL ACUERDO,¿Cuál?,52,Territorialidad
+consecutivo,,,1,S_Financiero
+codigo_dane,IDENTIFICACIÓN DEL ACUERDO,Código Dane,2,S_Financiero
+departamento,IDENTIFICACIÓN DEL ACUERDO,Departamento,3,S_Financiero
+municipio,IDENTIFICACIÓN DEL ACUERDO,Municipio,4,S_Financiero
+acuerdo,IDENTIFICACIÓN DEL ACUERDO,Acuerdo,5,S_Financiero
+anio_actualizacion,IDENTIFICACIÓN DEL ACUERDO,Año de actualización,6,S_Financiero
+entidades_del_sector_financiero__art,Entidades del Sector Financiero,Art.,7,S_Financiero
+entidades_del_sector_financiero__pag,Entidades del Sector Financiero,Pág.,8,S_Financiero
+entidades_del_sector_financiero__definicion,Entidades del Sector Financiero,Definición,9,S_Financiero
+entidades_del_sector_financiero__presencia_ausencia,Entidades del Sector Financiero,Presencia / Ausencia,10,S_Financiero
+entidades_del_sector_financiero__bancos,Entidades del Sector Financiero,Bancos,11,S_Financiero
+entidades_del_sector_financiero__corporaciones_financieras,Entidades del Sector Financiero,Corporaciones Financieras,12,S_Financiero
+entidades_del_sector_financiero__almacenes_generales_de_deposito,Entidades del Sector Financiero,Almacenes Generales de Depósito,13,S_Financiero
+entidades_del_sector_financiero__companias_de_seguros,Entidades del Sector Financiero,Compañías de Seguros,14,S_Financiero
+entidades_del_sector_financiero__companias_de_seguros_de_vida,Entidades del Sector Financiero,Compañías de Seguros de Vida,15,S_Financiero
+entidades_del_sector_financiero__companias_reaseguradoras,Entidades del Sector Financiero,Compañías Reaseguradoras,16,S_Financiero
+entidades_del_sector_financiero__companias_de_financiamiento_comercial,Entidades del Sector Financiero,Compañías de Financiamiento Comercial,17,S_Financiero
+entidades_del_sector_financiero__sociedades_de_capitalizacion,Entidades del Sector Financiero,Sociedades de Capitalización,18,S_Financiero
+entidades_del_sector_financiero__comisionistas_de_bolsa,Entidades del Sector Financiero,Comisionistas de Bolsa,19,S_Financiero
+entidades_del_sector_financiero__demas_establecimientos_de_credito,Entidades del Sector Financiero,Demás Establecimientos de Crédito,20,S_Financiero
+entidades_del_sector_financiero__otros,Entidades del Sector Financiero,Otros,21,S_Financiero
+entidades_del_sector_financiero__cuales,Entidades del Sector Financiero,¿Cuáles?,22,S_Financiero
+entidades_del_sector_financiero,Entidades del Sector Financiero,,23,S_Financiero
+bases_especiales__art,Bases Especiales,Art.,24,S_Financiero
+bases_especiales__pag,Bases Especiales,Pág.,25,S_Financiero
+bases_especiales__definicion,Bases Especiales,Definición,26,S_Financiero
+bancos__presencia_ausencia,Bancos,Presencia / Ausencia,27,S_Financiero
+bancos__cambios_posicion_y_certificado_de_cambios,Bancos,Cambios: Posición y Certificado de Cambios,28,S_Financiero
+bancos__comisiones_de_operaciones_en_moneda_nacional_y_extranjera,Bancos,Comisiones de Operaciones en Moneda Nacional y Extranjera,29,S_Financiero
+bancos__intereses_de_operaciones_con_entidades_publicas_y_en_moneda_nacional_y_extranjera,Bancos,Intereses de Operaciones con Entidades Públicas y en Moneda Nacional y Extranjera,30,S_Financiero
+bancos__rendimiento_de_inversiones_de_la_seccion_de_ahorros,Bancos,Rendimiento de Inversiones de la Sección de Ahorros,31,S_Financiero
+bancos__operaciones_con_tarjeta_de_credito,Bancos,Operaciones con Tarjeta de Crédito,32,S_Financiero
+bancos__ingresos_varios,Bancos,Ingresos Varios,33,S_Financiero
+bancos__otra,Bancos,¿Otra?,34,S_Financiero
+bancos__cual,Bancos,¿Cuál?,35,S_Financiero
+corporaciones_financieras__presencia_ausencia,Corporaciones Financieras,Presencia / Ausencia,36,S_Financiero
+corporaciones_financieras__cambios_posicion_y_certificado_de_cambios,Corporaciones Financieras,Cambios: Posición y Certificado de Cambios,37,S_Financiero
+corporaciones_financieras__comisiones_de_operaciones_en_moneda_nacional_y_extranjera,Corporaciones Financieras,Comisiones de Operaciones en Moneda Nacional y Extranjera,38,S_Financiero
+corporaciones_financieras__intereses_de_operaciones_con_entidades_publicas_y_en_moneda_nacional_y_extranjera,Corporaciones Financieras,Intereses de Operaciones con Entidades Públicas y en Moneda Nacional y Extranjera,39,S_Financiero
+corporaciones_financieras__rendimiento_de_inversiones_de_la_seccion_de_ahorros,Corporaciones Financieras,Rendimiento de Inversiones de la Sección de Ahorros,40,S_Financiero
+corporaciones_financieras__ingresos_varios,Corporaciones Financieras,Ingresos Varios,41,S_Financiero
+corporaciones_financieras__otra,Corporaciones Financieras,¿Otra?,42,S_Financiero
+corporaciones_financieras__cual,Corporaciones Financieras,¿Cuál?,43,S_Financiero
+corporaciones_de_ahorro_y_vivienda__presencia_ausencia,Corporaciones de Ahorro y Vivienda,Presencia / Ausencia,44,S_Financiero
+corporaciones_de_ahorro_y_vivienda__intereses,Corporaciones de Ahorro y Vivienda,Intereses,45,S_Financiero
+corporaciones_de_ahorro_y_vivienda__comisiones,Corporaciones de Ahorro y Vivienda,Comisiones,46,S_Financiero
+corporaciones_de_ahorro_y_vivienda__ingresos_varios,Corporaciones de Ahorro y Vivienda,Ingresos Varios,47,S_Financiero
+corporaciones_de_ahorro_y_vivienda__correccion_monetaria,Corporaciones de Ahorro y Vivienda,Corrección Monetaria,48,S_Financiero
+corporaciones_de_ahorro_y_vivienda__otra,Corporaciones de Ahorro y Vivienda,¿Otra?,49,S_Financiero
+corporaciones_de_ahorro_y_vivienda__cual,Corporaciones de Ahorro y Vivienda,¿Cuál?,50,S_Financiero
+seguros_y_reaseguros__presencia_ausencia,Seguros y Reaseguros,Presencia / Ausencia,51,S_Financiero
+seguros_y_reaseguros__primas_retenidas,Seguros y Reaseguros,Primas Retenidas,52,S_Financiero
+seguros_y_reaseguros__otra,Seguros y Reaseguros,¿Otra?,53,S_Financiero
+seguros_y_reaseguros__cual,Seguros y Reaseguros,¿Cuál?,54,S_Financiero
+companias_de_financiamiento_comercial__presencia_ausencia,Compañías de Financiamiento Comercial,Presencia / Ausencia,55,S_Financiero
+companias_de_financiamiento_comercial__intereses,Compañías de Financiamiento Comercial,Intereses,56,S_Financiero
+companias_de_financiamiento_comercial__comisiones,Compañías de Financiamiento Comercial,Comisiones,57,S_Financiero
+companias_de_financiamiento_comercial__ingresos_varios,Compañías de Financiamiento Comercial,Ingresos Varios,58,S_Financiero
+companias_de_financiamiento_comercial__otra,Compañías de Financiamiento Comercial,¿Otra?,59,S_Financiero
+companias_de_financiamiento_comercial__cual,Compañías de Financiamiento Comercial,¿Cuál?,60,S_Financiero
+almacenes_generales_de_deposito__presencia_ausencia,Almacenes Generales de Depósito,Presencia / Ausencia,61,S_Financiero
+almacenes_generales_de_deposito__servicios_de_almacenaje_en_bodega_y_silos,Almacenes Generales de Depósito,Servicios de Almacenaje en Bodega y Silos,62,S_Financiero
+almacenes_generales_de_deposito__servicios_de_aduana,Almacenes Generales de Depósito,Servicios de Aduana,63,S_Financiero
+almacenes_generales_de_deposito__servicios_varios,Almacenes Generales de Depósito,Servicios Varios,64,S_Financiero
+almacenes_generales_de_deposito__intereses_percibidos,Almacenes Generales de Depósito,Intereses Percibidos,65,S_Financiero
+almacenes_generales_de_deposito__comisiones_recibidas,Almacenes Generales de Depósito,Comisiones Recibidas,66,S_Financiero
+almacenes_generales_de_deposito__ingresos_varios,Almacenes Generales de Depósito,Ingresos Varios,67,S_Financiero
+almacenes_generales_de_deposito__otra,Almacenes Generales de Depósito,¿Otra?,68,S_Financiero
+almacenes_generales_de_deposito__cual,Almacenes Generales de Depósito,¿Cuál?,69,S_Financiero
+sociedades_de_capitalizacion__presencia_ausencia,Sociedades de Capitalización,Presencia / Ausencia,70,S_Financiero
+sociedades_de_capitalizacion__intereses,Sociedades de Capitalización,Intereses,71,S_Financiero
+sociedades_de_capitalizacion__comisiones,Sociedades de Capitalización,Comisiones,72,S_Financiero
+sociedades_de_capitalizacion__dividendos,Sociedades de Capitalización,Dividendos,73,S_Financiero
+sociedades_de_capitalizacion__ingresos_varios,Sociedades de Capitalización,Ingresos Varios,74,S_Financiero
+sociedades_de_capitalizacion__otra,Sociedades de Capitalización,¿Otra?,75,S_Financiero
+sociedades_de_capitalizacion__cual,Sociedades de Capitalización,¿Cuál?,76,S_Financiero
+comisionistas_de_bolsa__presencia_ausencia,Comisionistas de Bolsa,Presencia / Ausencia,77,S_Financiero
+comisionistas_de_bolsa__comisiones_de_operaciones_en_moneda_nacional_y_extranjera,Comisionistas de Bolsa,Comisiones de Operaciones en Moneda Nacional y Extranjera,78,S_Financiero
+comisionistas_de_bolsa__intereses_de_operaciones_con_entidades_publicas_y_en_moneda_nacional_y_extranjera,Comisionistas de Bolsa,Intereses de Operaciones con Entidades Públicas y en Moneda Nacional y Extranjera,79,S_Financiero
+comisionistas_de_bolsa__rendimiento_de_inversiones_de_la_seccion_de_ahorros,Comisionistas de Bolsa,Rendimiento de Inversiones de la Sección de Ahorros,80,S_Financiero
+comisionistas_de_bolsa__otros_rendimientos_financieros,Comisionistas de Bolsa,Otros Rendimientos Financieros,81,S_Financiero
+comisionistas_de_bolsa__ingresos_varios,Comisionistas de Bolsa,Ingresos Varios,82,S_Financiero
+comisionistas_de_bolsa__otra,Comisionistas de Bolsa,¿Otra?,83,S_Financiero
+comisionistas_de_bolsa__cual,Comisionistas de Bolsa,¿Cuál?,84,S_Financiero
+demas_establecimientos_de_credito__presencia_ausencia,Demás Establecimientos de Crédito,Presencia / Ausencia,85,S_Financiero
+demas_establecimientos_de_credito__cambios_posicion_y_certificado_de_cambios,Demás Establecimientos de Crédito,Cambios: Posición y Certificado de Cambios,86,S_Financiero
+demas_establecimientos_de_credito__comisiones_de_operaciones_en_moneda_nacional_y_extranjera,Demás Establecimientos de Crédito,Comisiones de Operaciones en Moneda Nacional y Extranjera,87,S_Financiero
+demas_establecimientos_de_credito__intereses_de_operaciones_con_entidades_publicas_y_en_moneda_nacional_y_extranjera,Demás Establecimientos de Crédito,Intereses de Operaciones con Entidades Públicas y en Moneda Nacional y Extranjera,88,S_Financiero
+demas_establecimientos_de_credito__rendimiento_de_inversiones_de_la_seccion_de_ahorros,Demás Establecimientos de Crédito,Rendimiento de Inversiones de la Sección de Ahorros,89,S_Financiero
+demas_establecimientos_de_credito__operaciones_con_tarjeta_de_credito,Demás Establecimientos de Crédito,Operaciones con Tarjeta de Crédito,90,S_Financiero
+demas_establecimientos_de_credito__ingresos_varios,Demás Establecimientos de Crédito,Ingresos Varios,91,S_Financiero
+demas_establecimientos_de_credito__otra,Demás Establecimientos de Crédito,¿Otra?,92,S_Financiero
+demas_establecimientos_de_credito__cual,Demás Establecimientos de Crédito,¿Cuál?,93,S_Financiero
+banco_de_la_republica__presencia_ausencia,Banco de la República,Presencia / Ausencia,94,S_Financiero
+banco_de_la_republica__cambios_posicion_y_certificado_de_cambios,Banco de la República,Cambios: Posición y Certificado de Cambios,95,S_Financiero
+banco_de_la_republica__comisiones_de_operaciones_en_moneda_nacional_y_extranjera,Banco de la República,Comisiones de Operaciones en Moneda Nacional y Extranjera,96,S_Financiero
+banco_de_la_republica__intereses_de_operaciones_con_entidades_publicas_y_en_moneda_nacional_y_extranjera,Banco de la República,Intereses de Operaciones con Entidades Públicas y en Moneda Nacional y Extranjera,97,S_Financiero
+banco_de_la_republica__rendimiento_de_inversiones_de_la_seccion_de_ahorros,Banco de la República,"Rendimiento de Inversiones 
+de la Sección de Ahorros",98,S_Financiero
+banco_de_la_republica__operaciones_con_tarjeta_de_credito,Banco de la República,Operaciones con Tarjeta de Crédito,99,S_Financiero
+banco_de_la_republica__ingresos_varios,Banco de la República,Ingresos Varios,100,S_Financiero
+banco_de_la_republica__otra,Banco de la República,¿Otra?,101,S_Financiero
+banco_de_la_republica__cual,Banco de la República,¿Cuál?,102,S_Financiero
+banco_de_la_republica__exclusiones,Banco de la República,Exclusiones,103,S_Financiero
+banco_de_la_republica__intereses_por_cupos_ordinarios_y_extraordinarios_concedidos_a_entidades_financieras,Banco de la República,Intereses por Cupos Ordinarios y Extraordinarios Concedidos a Entidades Financieras,104,S_Financiero
+banco_de_la_republica__otros_cupos_de_credito_autorizados_por_la_junta_directiva,Banco de la República,Otros Cupos de Crédito  Autorizados por la Junta Directiva,105,S_Financiero
+banco_de_la_republica__lineas_de_credito_de_fomento,Banco de la República,Líneas de Crédito de Fomento,106,S_Financiero
+banco_de_la_republica__prestamos_al_gobierno_nacional,Banco de la República,Préstamos al Gobierno Nacional,107,S_Financiero
+banco_de_la_republica__otra_2,Banco de la República,¿Otra?,108,S_Financiero
+banco_de_la_republica__cual_2,Banco de la República,¿Cuál?,109,S_Financiero
+banco_de_la_republica,Banco de la República,,110,S_Financiero
+pago_complementario__art,Pago Complementario,Art.,111,S_Financiero
+pago_complementario__pag,Pago Complementario,Pág.,112,S_Financiero
+pago_complementario__definicion,Pago Complementario,Definición,113,S_Financiero
+pago_complementario__presencia_ausencia,Pago Complementario,Presencia / Ausencia,114,S_Financiero
+pago_complementario__valor_expresado_uvt,Pago Complementario,Valor expresado UVT,115,S_Financiero
+pago_complementario__cuantas_uvt,Pago Complementario,¿Cuántas UVT?,116,S_Financiero
+pago_complementario__equivalente_en_pesos,Pago Complementario,Equivalente en Pesos,117,S_Financiero
+pago_complementario__valor_expresado_smmlv,Pago Complementario,Valor expresado SMMLV,118,S_Financiero
+pago_complementario__cuantas_smmlv,Pago Complementario,¿Cuántas SMMLV?,119,S_Financiero
+pago_complementario__equivalente_en_pesos_2,Pago Complementario,Equivalente en Pesos,120,S_Financiero
+pago_complementario__otra,Pago Complementario,¿Otra?,121,S_Financiero
+pago_complementario__cual_y_valor,Pago Complementario,¿Cuál y valor?,122,S_Financiero
+pago_complementario,Pago Complementario,,123,S_Financiero
+causacion_y_territorialidad_en_el_sector_financiero__art,Causación y Territorialidad en el Sector Financiero,Art.,124,S_Financiero
+causacion_y_territorialidad_en_el_sector_financiero__pag,Causación y Territorialidad en el Sector Financiero,Pág.,125,S_Financiero
+causacion_y_territorialidad_en_el_sector_financiero__definicion,Causación y Territorialidad en el Sector Financiero,Definición,126,S_Financiero
+causacion_y_territorialidad_en_el_sector_financiero__presencia_ausencia,Causación y Territorialidad en el Sector Financiero,Presencia / Ausencia,127,S_Financiero
+causacion_y_territorialidad_en_el_sector_financiero__oficina_principal,Causación y Territorialidad en el Sector Financiero,Oficina Principal,128,S_Financiero
+causacion_y_territorialidad_en_el_sector_financiero__sucursal,Causación y Territorialidad en el Sector Financiero,Sucursal,129,S_Financiero
+causacion_y_territorialidad_en_el_sector_financiero__agencia_u_oficina,Causación y Territorialidad en el Sector Financiero,Agencia u Oficina,130,S_Financiero
+causacion_y_territorialidad_en_el_sector_financiero__otra,Causación y Territorialidad en el Sector Financiero,¿Otra?,131,S_Financiero
+causacion_y_territorialidad_en_el_sector_financiero__cual,Causación y Territorialidad en el Sector Financiero,¿Cuál?,132,S_Financiero
+consecutivo,,,1,RST
+codigo_dane,IDENTIFICACIÓN DEL ACUERDO,Código Dane,2,RST
+departamento,IDENTIFICACIÓN DEL ACUERDO,Departamento,3,RST
+municipio,IDENTIFICACIÓN DEL ACUERDO,Municipio,4,RST
+acuerdo,IDENTIFICACIÓN DEL ACUERDO,Acuerdo,5,RST
+anio_actualizacion,IDENTIFICACIÓN DEL ACUERDO,Año de actualización,6,RST
+vigencia__art,Vigencia,Art.,7,RST
+vigencia__pag,Vigencia,Pág.,8,RST
+vigencia__definicion,Vigencia,Definición,9,RST
+vigencia__presencia_ausencia,Vigencia,Presencia / Ausencia,10,RST
+vigencia__ano_de_entrada_en_vigencia,Vigencia,Año de Entrada en Vigencia,11,RST
+tarifas_y_hechos_generadores__incluye_avisos_y_tableros,Tarifas y Hechos Generadores,Incluye Avisos y Tableros,12,RST
+tarifas_y_hechos_generadores__incluye_sobretasa_bomberil,Tarifas y Hechos Generadores,Incluye Sobretasa Bomberil,13,RST
+tarifas_y_hechos_generadores__tiendas_pequenas_mini_mercados_micro_mercados_y_peluqueria,Tarifas y Hechos Generadores,"Tiendas pequeñas, mini-mercados, micro-mercados y peluquería",14,RST
+tarifas_y_hechos_generadores__tarifa_comercial,Tarifas y Hechos Generadores,Tarifa Comercial,15,RST
+tarifas_y_hechos_generadores__valor_expresado_en_miles,Tarifas y Hechos Generadores,Valor expresado en Miles,16,RST
+tarifas_y_hechos_generadores__valor_expresado_en_porciento,Tarifas y Hechos Generadores,Valor expresado en Porciento,17,RST
+tarifas_y_hechos_generadores__tarifa_progresiva,Tarifas y Hechos Generadores,Tarifa Progresiva,18,RST
+tarifas_y_hechos_generadores__otra,Tarifas y Hechos Generadores,Otra,19,RST
+tarifas_y_hechos_generadores__valor_de_la_tarifa,Tarifas y Hechos Generadores,¿Valor de la Tarifa?,20,RST
+tarifas_y_hechos_generadores__tarifa_de_servicios,Tarifas y Hechos Generadores,Tarifa de Servicios,21,RST
+tarifas_y_hechos_generadores__valor_expresado_en_miles_2,Tarifas y Hechos Generadores,Valor expresado en Miles,22,RST
+tarifas_y_hechos_generadores__valor_expresado_en_porciento_2,Tarifas y Hechos Generadores,Valor expresado en Porciento,23,RST
+tarifas_y_hechos_generadores__tarifa_progresiva_2,Tarifas y Hechos Generadores,Tarifa Progresiva,24,RST
+tarifas_y_hechos_generadores__otra_2,Tarifas y Hechos Generadores,Otra,25,RST
+tarifas_y_hechos_generadores__valor_de_la_tarifa_2,Tarifas y Hechos Generadores,¿Valor de la Tarifa?,26,RST
+tarifas_y_hechos_generadores__actividades_comerciales_al_por_mayor_y_detal_servicios_tecnicos_y_mecanicos_en_los_que_predomina_el_factor_material_sobre_el_intelectual_los_electricistas_los_albaniles_los_servicios_de_construccion_y_electrodomesticos_actividades_industriales_incluidas_las_de_agro_industria_mini_industria_y_micro_industria_actividades_de_telecomunicaciones_y_las_demas_actividades_no_incluidas_en_los_siguientes_numerales,Tarifas y Hechos Generadores,"Actividades comerciales al por mayor y detal; servicios técnicos y mecánicos en los que predomina el factor material sobre el intelectual, los electricistas, los albañiles, los servicios de construcción y electrodomésticos; actividades industriales, incluidas las de agro-industria, mini-industria y micro-industria; actividades de telecomunicaciones y las demás actividades no incluidas en los siguientes numerales",27,RST
+tarifas_y_hechos_generadores__tarifa_comercial_2,Tarifas y Hechos Generadores,Tarifa Comercial,28,RST
+tarifas_y_hechos_generadores__valor_expresado_en_miles_3,Tarifas y Hechos Generadores,Valor expresado en Miles,29,RST
+tarifas_y_hechos_generadores__valor_expresado_en_porciento_3,Tarifas y Hechos Generadores,Valor expresado en Porciento,30,RST
+tarifas_y_hechos_generadores__tarifa_progresiva_3,Tarifas y Hechos Generadores,Tarifa Progresiva,31,RST
+tarifas_y_hechos_generadores__otra_3,Tarifas y Hechos Generadores,Otra,32,RST
+tarifas_y_hechos_generadores__valor_de_la_tarifa_3,Tarifas y Hechos Generadores,¿Valor de la Tarifa?,33,RST
+tarifas_y_hechos_generadores__tarifa_de_servicios_2,Tarifas y Hechos Generadores,Tarifa de Servicios,34,RST
+tarifas_y_hechos_generadores__valor_expresado_en_miles_4,Tarifas y Hechos Generadores,Valor expresado en Miles,35,RST
+tarifas_y_hechos_generadores__valor_expresado_en_porciento_4,Tarifas y Hechos Generadores,Valor expresado en Porciento,36,RST
+tarifas_y_hechos_generadores__tarifa_progresiva_4,Tarifas y Hechos Generadores,Tarifa Progresiva,37,RST
+tarifas_y_hechos_generadores__otra_4,Tarifas y Hechos Generadores,Otra,38,RST
+tarifas_y_hechos_generadores__valor_de_la_tarifa_4,Tarifas y Hechos Generadores,¿Valor de la Tarifa?,39,RST
+tarifas_y_hechos_generadores__tarifa_industrial,Tarifas y Hechos Generadores,Tarifa Industrial,40,RST
+tarifas_y_hechos_generadores__valor_expresado_en_miles_5,Tarifas y Hechos Generadores,Valor expresado en Miles,41,RST
+tarifas_y_hechos_generadores__valor_expresado_en_porciento_5,Tarifas y Hechos Generadores,Valor expresado en Porciento,42,RST
+tarifas_y_hechos_generadores__tarifa_progresiva_5,Tarifas y Hechos Generadores,Tarifa Progresiva,43,RST
+tarifas_y_hechos_generadores__otra_5,Tarifas y Hechos Generadores,Otra,44,RST
+tarifas_y_hechos_generadores__valor_de_la_tarifa_5,Tarifas y Hechos Generadores,¿Valor de la Tarifa?,45,RST
+tarifas_y_hechos_generadores__servicios_profesionales_de_consultoria_y_cientificos_en_los_que_predomine_el_factor_intelectual_sobre_el_material_incluidos_los_servicios_profesionales_liberales,Tarifas y Hechos Generadores,"Servicios profesionales, de consultoría y científicos en los que predomine el factor intelectual sobre el material, incluidos los servicios profesionales liberales",46,RST
+tarifas_y_hechos_generadores__tarifa_de_servicios_3,Tarifas y Hechos Generadores,Tarifa de Servicios,47,RST
+tarifas_y_hechos_generadores__valor_expresado_en_miles_6,Tarifas y Hechos Generadores,Valor expresado en Miles,48,RST
+tarifas_y_hechos_generadores__valor_expresado_en_porciento_6,Tarifas y Hechos Generadores,Valor expresado en Porciento,49,RST
+tarifas_y_hechos_generadores__tarifa_progresiva_6,Tarifas y Hechos Generadores,Tarifa Progresiva,50,RST
+tarifas_y_hechos_generadores__otra_6,Tarifas y Hechos Generadores,Otra,51,RST
+tarifas_y_hechos_generadores__valor_de_la_tarifa_6,Tarifas y Hechos Generadores,¿Valor de la Tarifa?,52,RST
+tarifas_y_hechos_generadores__tarifa_industrial_2,Tarifas y Hechos Generadores,Tarifa Industrial,53,RST
+tarifas_y_hechos_generadores__valor_expresado_en_miles_7,Tarifas y Hechos Generadores,Valor expresado en Miles,54,RST
+tarifas_y_hechos_generadores__valor_expresado_en_porciento_7,Tarifas y Hechos Generadores,Valor expresado en Porciento,55,RST
+tarifas_y_hechos_generadores__tarifa_progresiva_7,Tarifas y Hechos Generadores,Tarifa Progresiva,56,RST
+tarifas_y_hechos_generadores__otra_7,Tarifas y Hechos Generadores,Otra,57,RST
+tarifas_y_hechos_generadores__valor_de_la_tarifa_7,Tarifas y Hechos Generadores,¿Valor de la Tarifa?,58,RST
+tarifas_y_hechos_generadores__actividades_de_expendio_de_comidas_y_bebidas_y_actividades_de_transporte,Tarifas y Hechos Generadores,"Actividades de expendio de comidas y  bebidas, y actividades de transporte",59,RST
+tarifas_y_hechos_generadores__tarifa_de_servicios_4,Tarifas y Hechos Generadores,Tarifa de Servicios,60,RST
+tarifas_y_hechos_generadores__valor_expresado_en_miles_8,Tarifas y Hechos Generadores,Valor expresado en Miles,61,RST
+tarifas_y_hechos_generadores__valor_expresado_en_porciento_8,Tarifas y Hechos Generadores,Valor expresado en Porciento,62,RST
+tarifas_y_hechos_generadores__tarifa_progresiva_8,Tarifas y Hechos Generadores,Tarifa Progresiva,63,RST
+tarifas_y_hechos_generadores__otra_8,Tarifas y Hechos Generadores,Otra,64,RST
+tarifas_y_hechos_generadores__valor_de_la_tarifa_8,Tarifas y Hechos Generadores,¿Valor de la Tarifa?,65,RST
+tarifas_y_hechos_generadores__otras_actividades_economicas,Tarifas y Hechos Generadores,Otras Actividades Económicas,66,RST
+tarifas_y_hechos_generadores__ciiu,Tarifas y Hechos Generadores,CIIU,67,RST
+tarifas_y_hechos_generadores__mencione_la_actividad_economica,Tarifas y Hechos Generadores,Mencione la Actividad Económica,68,RST
+tarifas_y_hechos_generadores__tarifa,Tarifas y Hechos Generadores,Tarifa,69,RST
+tarifas_y_hechos_generadores__valor_expresado_en_miles_9,Tarifas y Hechos Generadores,Valor expresado en Miles,70,RST
+tarifas_y_hechos_generadores__valor_expresado_en_porciento_9,Tarifas y Hechos Generadores,Valor expresado en Porciento,71,RST
+tarifas_y_hechos_generadores__tarifa_progresiva_9,Tarifas y Hechos Generadores,Tarifa Progresiva,72,RST
+tarifas_y_hechos_generadores__otra_9,Tarifas y Hechos Generadores,Otra,73,RST
+tarifas_y_hechos_generadores__valor_de_la_tarifa_9,Tarifas y Hechos Generadores,¿Valor de la Tarifa?,74,RST
+tarifas_y_hechos_generadores,Tarifas y Hechos Generadores,,75,RST
+territorialidad_en_el_rst__art,Territorialidad en el RST,Art.,76,RST
+territorialidad_en_el_rst__pag,Territorialidad en el RST,Pag.,77,RST
+territorialidad_en_el_rst__definicion,Territorialidad en el RST,Definición,78,RST
+territorialidad_en_el_rst__presencia_ausencia,Territorialidad en el RST,Presencia / Ausencia,79,RST
+territorialidad_en_el_rst__comercial,Territorialidad en el RST,Comercial,80,RST
+territorialidad_en_el_rst__ofinina_principal,Territorialidad en el RST,Ofinina Principal,81,RST
+territorialidad_en_el_rst__sucursal,Territorialidad en el RST,Sucursal,82,RST
+territorialidad_en_el_rst__agencia_u_oficina,Territorialidad en el RST,Agencia u Oficina,83,RST
+territorialidad_en_el_rst__otra,Territorialidad en el RST,¿Otra?,84,RST
+territorialidad_en_el_rst__cual,Territorialidad en el RST,¿Cuál?,85,RST
+territorialidad_en_el_rst,Territorialidad en el RST,,86,RST
+requisitos_para_pertenecer_al_rst_en_el_ica__art,Requisitos para Pertenecer al RST en el ICA,Art.,87,RST
+requisitos_para_pertenecer_al_rst_en_el_ica__pag,Requisitos para Pertenecer al RST en el ICA,Pag.,88,RST
+requisitos_para_pertenecer_al_rst_en_el_ica__definicion,Requisitos para Pertenecer al RST en el ICA,Definición,89,RST
+requisitos_para_pertenecer_al_rst_en_el_ica__presencia_ausencia,Requisitos para Pertenecer al RST en el ICA,Presencia / Ausencia,90,RST
+requisitos_para_pertenecer_al_rst_en_el_ica__persona_natural,Requisitos para Pertenecer al RST en el ICA,Persona Natural,91,RST
+requisitos_para_pertenecer_al_rst_en_el_ica__persona_juridica,Requisitos para Pertenecer al RST en el ICA,Persona Jurídica,92,RST
+requisitos_para_pertenecer_al_rst_en_el_ica__un_establecimiento_de_comercio,Requisitos para Pertenecer al RST en el ICA,Un Establecimiento de Comercio,93,RST
+requisitos_para_pertenecer_al_rst_en_el_ica__ingresos_inferiorees_a_2500_uvt,Requisitos para Pertenecer al RST en el ICA,Ingresos Inferiorees a 2500 UVT,94,RST
+requisitos_para_pertenecer_al_rst_en_el_ica__hubiese_presentado_el_ica,Requisitos para Pertenecer al RST en el ICA,Hubiese Presentado el ICA,95,RST
+requisitos_para_pertenecer_al_rst_en_el_ica__otra,Requisitos para Pertenecer al RST en el ICA,¿Otra?,96,RST
+requisitos_para_pertenecer_al_rst_en_el_ica__cual,Requisitos para Pertenecer al RST en el ICA,¿Cuál?,97,RST
+requisitos_para_pertenecer_al_rst_en_el_ica,Requisitos para Pertenecer al RST en el ICA,,98,RST
+inclusion_al_rst__art,Inclusión al RST,Art.,99,RST
+inclusion_al_rst__pag,Inclusión al RST,Pag.,100,RST
+inclusion_al_rst__definicion,Inclusión al RST,Definición,101,RST
+inclusion_al_rst__presencia_ausencia,Inclusión al RST,Presencia / Ausencia,102,RST
+inclusion_al_rst__el_contribueynte_envia_la_solicitud,Inclusión al RST,El Contribueynte Envia la Solicitud,103,RST
+inclusion_al_rst__por_oficio,Inclusión al RST,Por Oficio,104,RST
+inclusion_al_rst__otra,Inclusión al RST,¿Otra?,105,RST
+inclusion_al_rst__cual,Inclusión al RST,¿Cuál?,106,RST
+inclusion_al_rst,Inclusión al RST,,107,RST
+exclusion_al_rst__art,Exclusión al RST,Art.,108,RST
+exclusion_al_rst__pag,Exclusión al RST,Pag.,109,RST
+exclusion_al_rst__definicion,Exclusión al RST,Definición,110,RST
+exclusion_al_rst__presencia_ausencia,Exclusión al RST,Presencia / Ausencia,111,RST
+exclusion_al_rst__incumplimiento_de_los_requisitos,Exclusión al RST,Incumplimiento de los Requisitos,112,RST
+exclusion_al_rst__por_solicitud_del_contribuyente,Exclusión al RST,Por Solicitud del Contribuyente,113,RST
+exclusion_al_rst__por_ingresos_ordinarios_y_extraordinarios_superiores_a_2_500_uvt,Exclusión al RST,Por Ingresos Ordinarios y Extraordinarios Superiores a 2.500 UVT,114,RST
+exclusion_al_rst__otra,Exclusión al RST,¿Otra?,115,RST
+exclusion_al_rst__cual,Exclusión al RST,¿Cuál?,116,RST
+consecutivo,,,1,Regimen Preferencial
+codigo_dane,IDENTIFICACIÓN DEL ACUERDO,Código Dane,2,Regimen Preferencial
+departamento,IDENTIFICACIÓN DEL ACUERDO,Departamento,3,Regimen Preferencial
+municipio,IDENTIFICACIÓN DEL ACUERDO,Municipio,4,Regimen Preferencial
+acuerdo,IDENTIFICACIÓN DEL ACUERDO,Acuerdo,5,Regimen Preferencial
+anio_actualizacion,IDENTIFICACIÓN DEL ACUERDO,Año de actualización,6,Regimen Preferencial
+condiciones_para_pertenecer_al_regimen_preferencial__art,Condiciones para Pertenecer al Régimen Preferencial,Art.,7,Regimen Preferencial
+condiciones_para_pertenecer_al_regimen_preferencial__pag,Condiciones para Pertenecer al Régimen Preferencial,Pág.,8,Regimen Preferencial
+condiciones_para_pertenecer_al_regimen_preferencial__definicion,Condiciones para Pertenecer al Régimen Preferencial,Definición,9,Regimen Preferencial
+condiciones_para_pertenecer_al_regimen_preferencial__presencia_ausencia,Condiciones para Pertenecer al Régimen Preferencial,Presencia / Ausencia,10,Regimen Preferencial
+condiciones_para_pertenecer_al_regimen_preferencial__aplica_a_personas_naturales,Condiciones para Pertenecer al Régimen Preferencial,Aplica a Personas Naturales,11,Regimen Preferencial
+condiciones_para_pertenecer_al_regimen_preferencial__aplica_a_personas_juridicas,Condiciones para Pertenecer al Régimen Preferencial,Aplica a Personas Jurídicas,12,Regimen Preferencial
+condiciones_para_pertenecer_al_regimen_preferencial__puede_ser_distribuidor,Condiciones para Pertenecer al Régimen Preferencial,¿Puede Ser Distribuidor?,13,Regimen Preferencial
+condiciones_para_pertenecer_al_regimen_preferencial__puede_ser_usuario_aduanero,Condiciones para Pertenecer al Régimen Preferencial,¿Puede Ser Usuario Aduanero?,14,Regimen Preferencial
+condiciones_para_pertenecer_al_regimen_preferencial__cooperativas,Condiciones para Pertenecer al Régimen Preferencial,Cooperativas,15,Regimen Preferencial
+condiciones_para_pertenecer_al_regimen_preferencial__contratos_de_colaboracion_empresarial,Condiciones para Pertenecer al Régimen Preferencial,Contratos de Colaboración Empresarial,16,Regimen Preferencial
+condiciones_para_pertenecer_al_regimen_preferencial__otros,Condiciones para Pertenecer al Régimen Preferencial,Otros,17,Regimen Preferencial
+condiciones_para_pertenecer_al_regimen_preferencial__cual,Condiciones para Pertenecer al Régimen Preferencial,¿Cuál?,18,Regimen Preferencial
+condiciones_para_pertenecer_al_regimen_preferencial__tiene_condiciones,Condiciones para Pertenecer al Régimen Preferencial,¿Tiene Condiciones?,19,Regimen Preferencial
+condiciones_para_pertenecer_al_regimen_preferencial__ingresos,Condiciones para Pertenecer al Régimen Preferencial,¿Ingresos?,20,Regimen Preferencial
+condiciones_para_pertenecer_al_regimen_preferencial__valor_expresado_uvt,Condiciones para Pertenecer al Régimen Preferencial,Valor expresado UVT,21,Regimen Preferencial
+condiciones_para_pertenecer_al_regimen_preferencial__cuantas_uvt,Condiciones para Pertenecer al Régimen Preferencial,¿Cuantas UVT?,22,Regimen Preferencial
+condiciones_para_pertenecer_al_regimen_preferencial__equivalente_en_pesos,Condiciones para Pertenecer al Régimen Preferencial,Equivalente en Pesos,23,Regimen Preferencial
+condiciones_para_pertenecer_al_regimen_preferencial__otra_unidad_demedida_de_los_ingresos,Condiciones para Pertenecer al Régimen Preferencial,Otra Unidad deMedida de los Ingresos,24,Regimen Preferencial
+condiciones_para_pertenecer_al_regimen_preferencial__cual_2,Condiciones para Pertenecer al Régimen Preferencial,¿Cuál?,25,Regimen Preferencial
+condiciones_para_pertenecer_al_regimen_preferencial__establecimientos_de_comercio,Condiciones para Pertenecer al Régimen Preferencial,¿Establecimientos de Comercio?,26,Regimen Preferencial
+condiciones_para_pertenecer_al_regimen_preferencial__cuantos_establecimientos,Condiciones para Pertenecer al Régimen Preferencial,¿Cuantos Establecimientos?,27,Regimen Preferencial
+condiciones_para_pertenecer_al_regimen_preferencial__no_celebracion_de_contratos_superiores_a,Condiciones para Pertenecer al Régimen Preferencial,¿No Celebración de Contratos Superiores a?,28,Regimen Preferencial
+condiciones_para_pertenecer_al_regimen_preferencial__valor_expresado_uvt_2,Condiciones para Pertenecer al Régimen Preferencial,Valor expresado UVT,29,Regimen Preferencial
+condiciones_para_pertenecer_al_regimen_preferencial__cuantas_uvt_2,Condiciones para Pertenecer al Régimen Preferencial,¿Cuantas UVT?,30,Regimen Preferencial
+condiciones_para_pertenecer_al_regimen_preferencial__equivalente_en_pesos_2,Condiciones para Pertenecer al Régimen Preferencial,Equivalente en Pesos,31,Regimen Preferencial
+condiciones_para_pertenecer_al_regimen_preferencial__otra_unidad_demedida_de_los_contratos,Condiciones para Pertenecer al Régimen Preferencial,Otra Unidad deMedida de los Contratos,32,Regimen Preferencial
+condiciones_para_pertenecer_al_regimen_preferencial__cual_3,Condiciones para Pertenecer al Régimen Preferencial,¿Cuál?,33,Regimen Preferencial
+condiciones_para_pertenecer_al_regimen_preferencial__monto_en_consignaciones_bancarias,Condiciones para Pertenecer al Régimen Preferencial,"¿Monto en Consignaciones
+Bancarias?",34,Regimen Preferencial
+condiciones_para_pertenecer_al_regimen_preferencial__valor_expresado_uvt_3,Condiciones para Pertenecer al Régimen Preferencial,Valor expresado UVT,35,Regimen Preferencial
+condiciones_para_pertenecer_al_regimen_preferencial__cuantas_uvt_3,Condiciones para Pertenecer al Régimen Preferencial,¿Cuantas UVT?,36,Regimen Preferencial
+condiciones_para_pertenecer_al_regimen_preferencial__equivalente_en_pesos_3,Condiciones para Pertenecer al Régimen Preferencial,Equivalente en Pesos,37,Regimen Preferencial
+condiciones_para_pertenecer_al_regimen_preferencial__no_estar_en_el_regimen_simple_rst,Condiciones para Pertenecer al Régimen Preferencial,No estar en el Régimen Simple RST,38,Regimen Preferencial
+condiciones_para_pertenecer_al_regimen_preferencial__no_ejercer_una_profesion_liberal,Condiciones para Pertenecer al Régimen Preferencial,No ejercer una Profesión Liberal,39,Regimen Preferencial
+condiciones_para_pertenecer_al_regimen_preferencial__otra,Condiciones para Pertenecer al Régimen Preferencial,Otra,40,Regimen Preferencial
+condiciones_para_pertenecer_al_regimen_preferencial__cual_4,Condiciones para Pertenecer al Régimen Preferencial,¿Cuál?,41,Regimen Preferencial
+condiciones_para_pertenecer_al_regimen_preferencial,Condiciones para Pertenecer al Régimen Preferencial,,42,Regimen Preferencial
+tarifa__art,Tarifa,Art.,43,Regimen Preferencial
+tarifa__pag,Tarifa,Pág.,44,Regimen Preferencial
+tarifa__definicion,Tarifa,Definición,45,Regimen Preferencial
+tarifa__presencia_ausencia,Tarifa,Presencia / Ausencia,46,Regimen Preferencial
+tarifa__tarifa_unica_en_pesos,Tarifa,Tarifa Única en Pesos,47,Regimen Preferencial
+tarifa__valor,Tarifa,Valor,48,Regimen Preferencial
+tarifa__valor_expresado_en_miles,Tarifa,Valor expresado en Miles,49,Regimen Preferencial
+tarifa__tarifa,Tarifa,Tarifa,50,Regimen Preferencial
+tarifa__valor_expresado_en_porciento,Tarifa,Valor expresado en Porciento,51,Regimen Preferencial
+tarifa__tarifa_2,Tarifa,Tarifa,52,Regimen Preferencial
+tarifa__otra,Tarifa,Otra,53,Regimen Preferencial
+tarifa__cual,Tarifa,¿Cuál?,54,Regimen Preferencial
+tarifa__tarifa_progresiva,Tarifa,Tarifa Progresiva,55,Regimen Preferencial
+tarifa__si_la_tarifa_es_progresiva_escribir_los_rangos_de_ingresos_y_tarifas,Tarifa,Si la Tarifa es Prógresiva: Escribir los rangos de ingresos  y tarifas.,56,Regimen Preferencial
+tarifa__exoneracion_a_la_tarifa,Tarifa,Exoneración a la Tarifa,57,Regimen Preferencial
+tarifa__escribir_los_rangos_de_tiempo_y_de_exoneracion,Tarifa,Escribir los Rangos de tiempo y % de exoneración.,58,Regimen Preferencial
+tarifa__observaciones,Tarifa,Observaciones,59,Regimen Preferencial
+tarifa,Tarifa,,60,Regimen Preferencial
+actividades_economicas__art,Actividades Económicas,Art.,61,Regimen Preferencial
+actividades_economicas__pag,Actividades Económicas,Pág.,62,Regimen Preferencial
+actividades_economicas__definicion,Actividades Económicas,Definición,63,Regimen Preferencial
+actividades_economicas__presencia_ausencia,Actividades Económicas,Presencia / Ausencia,64,Regimen Preferencial
+actividades_economicas__actrividad_industrial,Actividades Económicas,Actrividad Industrial,65,Regimen Preferencial
+actividades_economicas__actividad_comercial,Actividades Económicas,Actividad Comercial,66,Regimen Preferencial
+actividades_economicas__actividad_de_servicios,Actividades Económicas,Actividad de Servicios,67,Regimen Preferencial
+actividades_economicas__otra,Actividades Económicas,Otra,68,Regimen Preferencial
+actividades_economicas__cual,Actividades Económicas,¿Cuál?,69,Regimen Preferencial
+actividades_economicas__codigos_ciiu_actividad_industrial,Actividades Económicas,"Codigos CIIU
+Actividad Industrial",70,Regimen Preferencial
+actividades_economicas__descripcion,Actividades Económicas,Descripción,71,Regimen Preferencial
+actividades_economicas__codigos_ciiu_actividad_comercial,Actividades Económicas,"Codigos CIIU
+Actividad Comercial",72,Regimen Preferencial
+actividades_economicas__descripcion_2,Actividades Económicas,Descripción,73,Regimen Preferencial
+actividades_economicas__codigos_ciiu_actividad_de_servicios,Actividades Económicas,"Codigos CIIU
+Actividad de Servicios",74,Regimen Preferencial
+consecutivo,,,1,Avisos y Tableros
+codigo_dane,IDENTIFICACIÓN DEL ACUERDO,Código Dane,2,Avisos y Tableros
+departamento,IDENTIFICACIÓN DEL ACUERDO,Departamento,3,Avisos y Tableros
+municipio,IDENTIFICACIÓN DEL ACUERDO,Municipio,4,Avisos y Tableros
+acuerdo,IDENTIFICACIÓN DEL ACUERDO,Acuerdo,5,Avisos y Tableros
+anio_actualizacion,IDENTIFICACIÓN DEL ACUERDO,Año de actualización,6,Avisos y Tableros
+sujeto_activo__art,Sujeto Activo,Art.,7,Avisos y Tableros
+sujeto_activo__pag,Sujeto Activo,Pág.,8,Avisos y Tableros
+sujeto_activo__definicion,Sujeto Activo,Definición,9,Avisos y Tableros
+sujeto_activo__presencia_ausencia,Sujeto Activo,Presencia / Ausencia,10,Avisos y Tableros
+sujeto_activo,Sujeto Activo,,11,Avisos y Tableros
+sujeto_pasivo__art,Sujeto Pasivo,Art.,12,Avisos y Tableros
+sujeto_pasivo__pag,Sujeto Pasivo,Pág.,13,Avisos y Tableros
+sujeto_pasivo__definicion,Sujeto Pasivo,Definición,14,Avisos y Tableros
+sujeto_pasivo__presencia_ausencia,Sujeto Pasivo,Presencia / Ausencia,15,Avisos y Tableros
+sujeto_pasivo__contri_buyentes_del_ica,Sujeto Pasivo,Contri buyentes del ICA,16,Avisos y Tableros
+sujeto_pasivo__otros,Sujeto Pasivo,Otros,17,Avisos y Tableros
+sujeto_pasivo__cuales,Sujeto Pasivo,¿Cuáles?,18,Avisos y Tableros
+sujeto_pasivo,Sujeto Pasivo,,19,Avisos y Tableros
+hecho_generador__art,Hecho Generador,Art.,20,Avisos y Tableros
+hecho_generador__pag,Hecho Generador,Pág.,21,Avisos y Tableros
+hecho_generador__definicion,Hecho Generador,Definición,22,Avisos y Tableros
+hecho_generador__presencia_ausencia,Hecho Generador,Presencia / Ausencia,23,Avisos y Tableros
+hecho_generador__vallas,Hecho Generador,Vallas,24,Avisos y Tableros
+hecho_generador__avisos,Hecho Generador,Avisos,25,Avisos y Tableros
+hecho_generador__tableros,Hecho Generador,Tableros,26,Avisos y Tableros
+hecho_generador__emplemas_y_ensenas_comerciales,Hecho Generador,"Emplemas y Enseñas 
+Comerciales",27,Avisos y Tableros
+hecho_generador__en_via_publica,Hecho Generador,En Vía Pública,28,Avisos y Tableros
+hecho_generador__lugares_publicos,Hecho Generador,Lugares Públicos,29,Avisos y Tableros
+hecho_generador__lugares_privados,Hecho Generador,Lugares Privados,30,Avisos y Tableros
+hecho_generador__pasajes_comerciales,Hecho Generador,Pasajes Comerciales,31,Avisos y Tableros
+hecho_generador__centro_comerciales,Hecho Generador,Centro Comerciales,32,Avisos y Tableros
+hecho_generador__cualquier_vehiculo,Hecho Generador,Cualquier Vehículo,33,Avisos y Tableros
+hecho_generador__otros,Hecho Generador,Otros,34,Avisos y Tableros
+hecho_generador__cuales,Hecho Generador,¿Cuáles?,35,Avisos y Tableros
+hecho_generador__condiciones_del_aviso,Hecho Generador,Condiciones del Aviso,36,Avisos y Tableros
+hecho_generador__nombre_del_sujeto_pasivo,Hecho Generador,Nombre del Sujeto Pasivo,37,Avisos y Tableros
+hecho_generador__marca,Hecho Generador,Marca,38,Avisos y Tableros
+hecho_generador__emblema,Hecho Generador,Emblema,39,Avisos y Tableros
+hecho_generador__eslogan,Hecho Generador,Eslogan,40,Avisos y Tableros
+hecho_generador__cualquier_elemento_que_determine_la_realizacion_de_la_actividad_del_sujeto_paviso,Hecho Generador,Cualquier Elemento que Determine la Realización de la Actividad del Sujeto Paviso,41,Avisos y Tableros
+hecho_generador__otros_2,Hecho Generador,Otros,42,Avisos y Tableros
+hecho_generador__cuales_2,Hecho Generador,¿Cuáles?,43,Avisos y Tableros
+hecho_generador,Hecho Generador,,44,Avisos y Tableros
+base_gravable__art,Base Gravable,Art.,45,Avisos y Tableros
+base_gravable__pag,Base Gravable,Pág.,46,Avisos y Tableros
+base_gravable__definicion,Base Gravable,Definición,47,Avisos y Tableros
+base_gravable__presencia_ausencia,Base Gravable,Presencia / Ausencia,48,Avisos y Tableros
+base_gravable__constituye_el_valor_del_ica,Base Gravable,Constituye el Valor del ICA,49,Avisos y Tableros
+base_gravable__otros,Base Gravable,Otros,50,Avisos y Tableros
+base_gravable__cuales,Base Gravable,¿Cuáles?,51,Avisos y Tableros
+base_gravable,Base Gravable,,52,Avisos y Tableros
+tarifa__art,Tarifa,Art.,53,Avisos y Tableros
+tarifa__pag,Tarifa,Pág.,54,Avisos y Tableros
+tarifa__definicion,Tarifa,Definición,55,Avisos y Tableros
+tarifa__presencia_ausencia,Tarifa,Presencia / Ausencia,56,Avisos y Tableros
+tarifa__tarifa_unica_en_pesos,Tarifa,Tarifa Única en Pesos,57,Avisos y Tableros
+tarifa__valor,Tarifa,Valor,58,Avisos y Tableros
+tarifa__valor_expresado_en_miles,Tarifa,Valor expresado en Miles,59,Avisos y Tableros
+tarifa__tarifa,Tarifa,Tarifa,60,Avisos y Tableros
+tarifa__valor_expresado_en_porciento,Tarifa,Valor expresado en Porciento,61,Avisos y Tableros
+tarifa__tarifa_2,Tarifa,Tarifa,62,Avisos y Tableros
+tarifa__otra,Tarifa,Otra,63,Avisos y Tableros
+tarifa__cual,Tarifa,¿Cuál?,64,Avisos y Tableros
+consecutivo,,,1,Sobretasa Bomberil
+codigo_dane,IDENTIFICACIÓN DEL ACUERDO,Código Dane,2,Sobretasa Bomberil
+departamento,IDENTIFICACIÓN DEL ACUERDO,Departamento,3,Sobretasa Bomberil
+municipio,IDENTIFICACIÓN DEL ACUERDO,Municipio,4,Sobretasa Bomberil
+acuerdo,IDENTIFICACIÓN DEL ACUERDO,Acuerdo,5,Sobretasa Bomberil
+anio_actualizacion,IDENTIFICACIÓN DEL ACUERDO,Año de actualización,6,Sobretasa Bomberil
+sujeto_activo__art,Sujeto Activo,Art.,7,Sobretasa Bomberil
+sujeto_activo__pag,Sujeto Activo,Pág.,8,Sobretasa Bomberil
+sujeto_activo__definicion,Sujeto Activo,Definición,9,Sobretasa Bomberil
+sujeto_activo__presencia_ausencia,Sujeto Activo,Presencia / Ausencia,10,Sobretasa Bomberil
+sujeto_activo,Sujeto Activo,,11,Sobretasa Bomberil
+sujeto_pasivo__art,Sujeto Pasivo,Art.,12,Sobretasa Bomberil
+sujeto_pasivo__pag,Sujeto Pasivo,Pág.,13,Sobretasa Bomberil
+sujeto_pasivo__definicion,Sujeto Pasivo,Definición,14,Sobretasa Bomberil
+sujeto_pasivo__presencia_ausencia,Sujeto Pasivo,Presencia / Ausencia,15,Sobretasa Bomberil
+sujeto_pasivo__contribuyentes_del_ica,Sujeto Pasivo,Contribuyentes del ICA,16,Sobretasa Bomberil
+sujeto_pasivo__contribuyentes_del_predial,Sujeto Pasivo,Contribuyentes del Predial,17,Sobretasa Bomberil
+sujeto_pasivo__otros,Sujeto Pasivo,Otros,18,Sobretasa Bomberil
+sujeto_pasivo__cuales,Sujeto Pasivo,¿Cuáles?,19,Sobretasa Bomberil
+sujeto_pasivo,Sujeto Pasivo,,20,Sobretasa Bomberil
+hecho_generador__art,Hecho Generador,Art.,21,Sobretasa Bomberil
+hecho_generador__pag,Hecho Generador,Pág.,22,Sobretasa Bomberil
+hecho_generador__definicion,Hecho Generador,Definición,23,Sobretasa Bomberil
+hecho_generador__presencia_ausencia,Hecho Generador,Presencia / Ausencia,24,Sobretasa Bomberil
+hecho_generador__realizacion_de_actividades_sujetas_al_ica,Hecho Generador,"Realización de Actividades
+Sujetas al ICA",25,Sobretasa Bomberil
+hecho_generador__posesion_de_bienes_inmuebles,Hecho Generador,Posesión de  Bienes Inmuebles,26,Sobretasa Bomberil
+hecho_generador__otros,Hecho Generador,Otros,27,Sobretasa Bomberil
+hecho_generador__cuales,Hecho Generador,¿Cuáles?,28,Sobretasa Bomberil
+hecho_generador,Hecho Generador,,29,Sobretasa Bomberil
+base_gravable__art,Base Gravable,Art.,30,Sobretasa Bomberil
+base_gravable__pag,Base Gravable,Pág.,31,Sobretasa Bomberil
+base_gravable__definicion,Base Gravable,Definición,32,Sobretasa Bomberil
+base_gravable__presencia_ausencia,Base Gravable,Presencia / Ausencia,33,Sobretasa Bomberil
+base_gravable__impuesto_de_ica,Base Gravable,Impuesto de ICA,34,Sobretasa Bomberil
+base_gravable__impuesto_de_ica_avisos_tableros,Base Gravable,"Impuesto de ICA + Avisos
+Tableros",35,Sobretasa Bomberil
+base_gravable__impuesto_predial,Base Gravable,Impuesto Predial,36,Sobretasa Bomberil
+base_gravable__avaluos,Base Gravable,Avalúos,37,Sobretasa Bomberil
+base_gravable__otros,Base Gravable,Otros,38,Sobretasa Bomberil
+base_gravable__cuales,Base Gravable,¿Cuáles?,39,Sobretasa Bomberil
+base_gravable,Base Gravable,,40,Sobretasa Bomberil
+tarifa__art,Tarifa,Art.,41,Sobretasa Bomberil
+tarifa__pag,Tarifa,Pág.,42,Sobretasa Bomberil
+tarifa__definicion,Tarifa,Definición,43,Sobretasa Bomberil
+tarifa__tarifa_porcentual,Tarifa,Tarifa Porcentual,44,Sobretasa Bomberil
+tarifa__valor_porcentual,Tarifa,Valor Porcentual,45,Sobretasa Bomberil
+tarifa__otras,Tarifa,Otras,46,Sobretasa Bomberil
+tarifa__cuales,Tarifa,¿Cuáles?,47,Sobretasa Bomberil

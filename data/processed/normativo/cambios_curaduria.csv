@@ -1,0 +1,959 @@
+hoja,fila_excel,codigo_dane,campo,valor_original,valor_curado,regla
+Principios,66,70820,codigo_dane,70823,70820,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,254,15425,codigo_dane,15426,15425,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,267,15759,codigo_dane,15779,15759,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,324,15664,codigo_dane,15696,15664,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,347,63111,codigo_dane,63130,63111,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,357,25506,codigo_dane,25861,25506,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,366,25200,codigo_dane,200,25200,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,370,25878,codigo_dane,95015,25878,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,387,25779,codigo_dane,25799,25779,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,410,97161,codigo_dane,97001,97161,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,464,68020,codigo_dane,20,68020,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,465,68101,codigo_dane,101,68101,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,466,68077,codigo_dane,77,68077,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,467,68209,codigo_dane,209,68209,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,468,68132,codigo_dane,132,68132,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,469,68176,codigo_dane,176,68176,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,470,68307,codigo_dane,307,68307,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,471,68322,codigo_dane,322,68322,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,472,68296,codigo_dane,296,68296,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,473,68320,codigo_dane,320,68320,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,474,68324,codigo_dane,324,68324,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,475,68271,codigo_dane,271,68271,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,476,68344,codigo_dane,344,68344,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,477,68250,codigo_dane,250,68250,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,478,68397,codigo_dane,397,68397,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,479,68425,codigo_dane,425,68425,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,480,68432,codigo_dane,432,68432,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,481,68444,codigo_dane,444,68444,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,482,68468,codigo_dane,468,68468,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,483,68524,codigo_dane,524,68524,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,484,68547,codigo_dane,547,68547,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,485,68573,codigo_dane,573,68573,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,486,68770,codigo_dane,770,68770,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,487,68669,codigo_dane,669,68669,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,488,68673,codigo_dane,673,68673,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,489,68745,codigo_dane,745,68745,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,490,68755,codigo_dane,755,68755,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,491,68867,codigo_dane,867,68867,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,492,68895,codigo_dane,895,68895,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,493,68705,codigo_dane,705,68705,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,494,68720,codigo_dane,720,68720,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,495,68820,codigo_dane,820,68820,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,496,68276,codigo_dane,276,68276,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,497,68686,codigo_dane,686,68686,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,498,68298,codigo_dane,298,68298,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,499,68207,codigo_dane,207,68207,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,500,68211,codigo_dane,211,68211,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,501,68266,codigo_dane,266,68266,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,502,68179,codigo_dane,179,68179,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,503,68190,codigo_dane,190,68190,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,504,68152,codigo_dane,152,68152,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,505,68255,codigo_dane,255,68255,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,506,68780,codigo_dane,780,68780,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,507,68406,codigo_dane,406,68406,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,508,68368,codigo_dane,368,68368,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,509,68377,codigo_dane,377,68377,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,510,68162,codigo_dane,162,68162,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,511,68013,codigo_dane,13,68013,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,512,68615,codigo_dane,615,68615,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,513,68169,codigo_dane,169,68169,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,514,68861,codigo_dane,861,68861,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,515,68773,codigo_dane,733,68773,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,516,68245,codigo_dane,245,68245,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,517,68147,codigo_dane,147,68147,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,518,68684,codigo_dane,684,68684,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,519,68500,codigo_dane,500,68500,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,520,68318,codigo_dane,318,68318,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,521,68418,codigo_dane,418,68418,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,522,68327,codigo_dane,327,68327,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,523,68572,codigo_dane,572,68572,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,524,68385,codigo_dane,385,68385,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,525,68522,codigo_dane,522,68522,Código corregido buscando el municipio por nombre en DIVIPOLA
+Principios,360,25269,(registro),Facatativa,,Registro duplicado excluido; se conserva la fila 391
+Actividades No Sujetas,66,70820,codigo_dane,70823,70820,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,254,15425,codigo_dane,15426,15425,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,267,15759,codigo_dane,15779,15759,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,324,15664,codigo_dane,15696,15664,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,347,63111,codigo_dane,63130,63111,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,357,25506,codigo_dane,25861,25506,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,366,25200,codigo_dane,200,25200,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,370,25878,codigo_dane,95015,25878,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,387,25779,codigo_dane,25799,25779,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,410,97161,codigo_dane,97001,97161,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,464,68020,codigo_dane,20,68020,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,465,68101,codigo_dane,101,68101,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,466,68077,codigo_dane,77,68077,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,467,68209,codigo_dane,209,68209,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,468,68132,codigo_dane,132,68132,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,469,68176,codigo_dane,176,68176,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,470,68307,codigo_dane,307,68307,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,471,68322,codigo_dane,322,68322,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,472,68296,codigo_dane,296,68296,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,473,68320,codigo_dane,320,68320,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,474,68324,codigo_dane,324,68324,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,475,68271,codigo_dane,271,68271,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,476,68344,codigo_dane,344,68344,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,477,68250,codigo_dane,250,68250,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,478,68397,codigo_dane,397,68397,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,479,68425,codigo_dane,425,68425,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,480,68432,codigo_dane,432,68432,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,481,68444,codigo_dane,444,68444,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,482,68468,codigo_dane,468,68468,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,483,68524,codigo_dane,524,68524,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,484,68547,codigo_dane,547,68547,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,485,68573,codigo_dane,573,68573,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,486,68770,codigo_dane,770,68770,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,487,68669,codigo_dane,669,68669,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,488,68673,codigo_dane,673,68673,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,489,68745,codigo_dane,745,68745,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,490,68755,codigo_dane,755,68755,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,491,68867,codigo_dane,867,68867,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,492,68895,codigo_dane,895,68895,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,493,68705,codigo_dane,705,68705,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,494,68720,codigo_dane,720,68720,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,495,68820,codigo_dane,820,68820,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,496,68276,codigo_dane,276,68276,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,497,68686,codigo_dane,686,68686,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,498,68298,codigo_dane,298,68298,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,499,68207,codigo_dane,207,68207,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,500,68211,codigo_dane,211,68211,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,501,68266,codigo_dane,266,68266,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,502,68179,codigo_dane,179,68179,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,503,68190,codigo_dane,190,68190,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,504,68152,codigo_dane,152,68152,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,505,68255,codigo_dane,255,68255,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,506,68780,codigo_dane,780,68780,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,507,68406,codigo_dane,406,68406,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,508,68368,codigo_dane,368,68368,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,509,68377,codigo_dane,377,68377,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,510,68162,codigo_dane,162,68162,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,511,68013,codigo_dane,13,68013,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,512,68615,codigo_dane,615,68615,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,513,68169,codigo_dane,169,68169,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,514,68861,codigo_dane,861,68861,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,515,68773,codigo_dane,733,68773,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,516,68245,codigo_dane,245,68245,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,517,68147,codigo_dane,147,68147,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,518,68684,codigo_dane,684,68684,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,519,68500,codigo_dane,500,68500,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,520,68318,codigo_dane,318,68318,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,521,68418,codigo_dane,418,68418,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,522,68327,codigo_dane,327,68327,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,523,68572,codigo_dane,572,68572,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,524,68385,codigo_dane,385,68385,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,525,68522,codigo_dane,522,68522,Código corregido buscando el municipio por nombre en DIVIPOLA
+Actividades No Sujetas,360,25269,(registro),Facatativa,,Registro duplicado excluido; se conserva la fila 391
+Avisos y Tableros,66,70820,codigo_dane,70823,70820,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,254,15425,codigo_dane,15426,15425,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,267,15759,codigo_dane,15779,15759,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,324,15664,codigo_dane,15696,15664,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,347,63111,codigo_dane,63130,63111,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,357,25506,codigo_dane,25861,25506,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,366,25200,codigo_dane,200,25200,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,370,25878,codigo_dane,95015,25878,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,387,25779,codigo_dane,25799,25779,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,410,97161,codigo_dane,97001,97161,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,464,68020,codigo_dane,20,68020,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,465,68101,codigo_dane,101,68101,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,466,68077,codigo_dane,77,68077,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,467,68209,codigo_dane,209,68209,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,468,68132,codigo_dane,132,68132,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,469,68176,codigo_dane,176,68176,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,470,68307,codigo_dane,307,68307,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,471,68322,codigo_dane,322,68322,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,472,68296,codigo_dane,296,68296,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,473,68320,codigo_dane,320,68320,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,474,68324,codigo_dane,324,68324,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,475,68271,codigo_dane,271,68271,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,476,68344,codigo_dane,344,68344,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,477,68250,codigo_dane,250,68250,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,478,68397,codigo_dane,397,68397,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,479,68425,codigo_dane,425,68425,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,480,68432,codigo_dane,432,68432,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,481,68444,codigo_dane,444,68444,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,482,68468,codigo_dane,468,68468,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,483,68524,codigo_dane,524,68524,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,484,68547,codigo_dane,547,68547,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,485,68573,codigo_dane,573,68573,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,486,68770,codigo_dane,770,68770,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,487,68669,codigo_dane,669,68669,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,488,68673,codigo_dane,673,68673,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,489,68745,codigo_dane,745,68745,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,490,68755,codigo_dane,755,68755,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,491,68867,codigo_dane,867,68867,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,492,68895,codigo_dane,895,68895,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,493,68705,codigo_dane,705,68705,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,494,68720,codigo_dane,720,68720,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,495,68820,codigo_dane,820,68820,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,496,68276,codigo_dane,276,68276,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,497,68686,codigo_dane,686,68686,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,498,68298,codigo_dane,298,68298,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,499,68207,codigo_dane,207,68207,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,500,68211,codigo_dane,211,68211,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,501,68266,codigo_dane,266,68266,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,502,68179,codigo_dane,179,68179,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,503,68190,codigo_dane,190,68190,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,504,68152,codigo_dane,152,68152,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,505,68255,codigo_dane,255,68255,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,506,68780,codigo_dane,780,68780,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,507,68406,codigo_dane,406,68406,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,508,68368,codigo_dane,368,68368,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,509,68377,codigo_dane,377,68377,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,510,68162,codigo_dane,162,68162,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,511,68013,codigo_dane,13,68013,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,512,68615,codigo_dane,615,68615,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,513,68169,codigo_dane,169,68169,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,514,68861,codigo_dane,861,68861,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,515,68773,codigo_dane,733,68773,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,516,68245,codigo_dane,245,68245,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,517,68147,codigo_dane,147,68147,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,518,68684,codigo_dane,684,68684,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,519,68500,codigo_dane,500,68500,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,520,68318,codigo_dane,318,68318,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,521,68418,codigo_dane,418,68418,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,522,68327,codigo_dane,327,68327,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,523,68572,codigo_dane,572,68572,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,524,68385,codigo_dane,385,68385,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,525,68522,codigo_dane,522,68522,Código corregido buscando el municipio por nombre en DIVIPOLA
+Avisos y Tableros,360,25269,(registro),Facatativa,,Registro duplicado excluido; se conserva la fila 391
+Deducciones y Exclusiones,66,70820,codigo_dane,70823,70820,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,254,15425,codigo_dane,15426,15425,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,267,15759,codigo_dane,15779,15759,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,324,15664,codigo_dane,15696,15664,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,347,63111,codigo_dane,63130,63111,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,357,25506,codigo_dane,25861,25506,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,366,25200,codigo_dane,200,25200,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,370,25878,codigo_dane,95015,25878,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,387,25779,codigo_dane,25799,25779,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,410,97161,codigo_dane,97001,97161,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,464,68020,codigo_dane,20,68020,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,465,68101,codigo_dane,101,68101,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,466,68077,codigo_dane,77,68077,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,467,68209,codigo_dane,209,68209,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,468,68132,codigo_dane,132,68132,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,469,68176,codigo_dane,176,68176,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,470,68307,codigo_dane,307,68307,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,471,68322,codigo_dane,322,68322,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,472,68296,codigo_dane,296,68296,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,473,68320,codigo_dane,320,68320,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,474,68324,codigo_dane,324,68324,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,475,68271,codigo_dane,271,68271,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,476,68344,codigo_dane,344,68344,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,477,68250,codigo_dane,250,68250,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,478,68397,codigo_dane,397,68397,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,479,68425,codigo_dane,425,68425,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,480,68432,codigo_dane,432,68432,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,481,68444,codigo_dane,444,68444,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,482,68468,codigo_dane,468,68468,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,483,68524,codigo_dane,524,68524,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,484,68547,codigo_dane,547,68547,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,485,68573,codigo_dane,573,68573,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,486,68770,codigo_dane,770,68770,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,487,68669,codigo_dane,669,68669,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,488,68673,codigo_dane,673,68673,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,489,68745,codigo_dane,745,68745,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,490,68755,codigo_dane,755,68755,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,491,68867,codigo_dane,867,68867,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,492,68895,codigo_dane,895,68895,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,493,68705,codigo_dane,705,68705,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,494,68720,codigo_dane,720,68720,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,495,68820,codigo_dane,820,68820,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,496,68276,codigo_dane,276,68276,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,497,68686,codigo_dane,686,68686,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,498,68298,codigo_dane,298,68298,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,499,68207,codigo_dane,207,68207,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,500,68211,codigo_dane,211,68211,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,501,68266,codigo_dane,266,68266,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,502,68179,codigo_dane,179,68179,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,503,68190,codigo_dane,190,68190,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,504,68152,codigo_dane,152,68152,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,505,68255,codigo_dane,255,68255,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,506,68780,codigo_dane,780,68780,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,507,68406,codigo_dane,406,68406,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,508,68368,codigo_dane,368,68368,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,509,68377,codigo_dane,377,68377,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,510,68162,codigo_dane,162,68162,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,511,68013,codigo_dane,13,68013,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,512,68615,codigo_dane,615,68615,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,513,68169,codigo_dane,169,68169,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,514,68861,codigo_dane,861,68861,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,515,68773,codigo_dane,733,68773,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,516,68245,codigo_dane,245,68245,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,517,68147,codigo_dane,147,68147,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,518,68684,codigo_dane,684,68684,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,519,68500,codigo_dane,500,68500,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,520,68318,codigo_dane,318,68318,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,521,68418,codigo_dane,418,68418,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,522,68327,codigo_dane,327,68327,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,523,68572,codigo_dane,572,68572,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,524,68385,codigo_dane,385,68385,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,525,68522,codigo_dane,522,68522,Código corregido buscando el municipio por nombre en DIVIPOLA
+Deducciones y Exclusiones,360,25269,(registro),Facatativa,,Registro duplicado excluido; se conserva la fila 391
+Econonmía Digital,66,70820,codigo_dane,70823,70820,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,254,15425,codigo_dane,15426,15425,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,267,15759,codigo_dane,15779,15759,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,324,15664,codigo_dane,15696,15664,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,347,63111,codigo_dane,63130,63111,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,357,25506,codigo_dane,25861,25506,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,366,25200,codigo_dane,200,25200,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,370,25878,codigo_dane,95015,25878,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,387,25779,codigo_dane,25799,25779,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,410,97161,codigo_dane,97001,97161,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,464,68020,codigo_dane,20,68020,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,465,68101,codigo_dane,101,68101,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,466,68077,codigo_dane,77,68077,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,467,68209,codigo_dane,209,68209,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,468,68132,codigo_dane,132,68132,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,469,68176,codigo_dane,176,68176,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,470,68307,codigo_dane,307,68307,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,471,68322,codigo_dane,322,68322,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,472,68296,codigo_dane,296,68296,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,473,68320,codigo_dane,320,68320,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,474,68324,codigo_dane,324,68324,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,475,68271,codigo_dane,271,68271,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,476,68344,codigo_dane,344,68344,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,477,68250,codigo_dane,250,68250,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,478,68397,codigo_dane,397,68397,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,479,68425,codigo_dane,425,68425,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,480,68432,codigo_dane,432,68432,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,481,68444,codigo_dane,444,68444,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,482,68468,codigo_dane,468,68468,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,483,68524,codigo_dane,524,68524,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,484,68547,codigo_dane,547,68547,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,485,68573,codigo_dane,573,68573,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,486,68770,codigo_dane,770,68770,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,487,68669,codigo_dane,669,68669,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,488,68673,codigo_dane,673,68673,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,489,68745,codigo_dane,745,68745,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,490,68755,codigo_dane,755,68755,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,491,68867,codigo_dane,867,68867,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,492,68895,codigo_dane,895,68895,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,493,68705,codigo_dane,705,68705,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,494,68720,codigo_dane,720,68720,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,495,68820,codigo_dane,820,68820,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,496,68276,codigo_dane,276,68276,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,497,68686,codigo_dane,686,68686,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,498,68298,codigo_dane,298,68298,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,499,68207,codigo_dane,207,68207,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,500,68211,codigo_dane,211,68211,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,501,68266,codigo_dane,266,68266,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,502,68179,codigo_dane,179,68179,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,503,68190,codigo_dane,190,68190,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,504,68152,codigo_dane,152,68152,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,505,68255,codigo_dane,255,68255,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,506,68780,codigo_dane,780,68780,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,507,68406,codigo_dane,406,68406,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,508,68368,codigo_dane,368,68368,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,509,68377,codigo_dane,377,68377,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,510,68162,codigo_dane,162,68162,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,511,68013,codigo_dane,13,68013,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,512,68615,codigo_dane,615,68615,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,513,68169,codigo_dane,169,68169,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,514,68861,codigo_dane,861,68861,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,515,68773,codigo_dane,733,68773,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,516,68245,codigo_dane,245,68245,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,517,68147,codigo_dane,147,68147,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,518,68684,codigo_dane,684,68684,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,519,68500,codigo_dane,500,68500,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,520,68318,codigo_dane,318,68318,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,521,68418,codigo_dane,418,68418,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,522,68327,codigo_dane,327,68327,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,523,68572,codigo_dane,572,68572,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,524,68385,codigo_dane,385,68385,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,525,68522,codigo_dane,522,68522,Código corregido buscando el municipio por nombre en DIVIPOLA
+Econonmía Digital,391,25269,(registro),Facatativa,,Registro duplicado excluido; se conserva la fila 360
+Elementos del tributo,66,70820,codigo_dane,70823,70820,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,254,15425,codigo_dane,15426,15425,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,267,15759,codigo_dane,15779,15759,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,324,15664,codigo_dane,15696,15664,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,347,63111,codigo_dane,63130,63111,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,357,25506,codigo_dane,25861,25506,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,366,25200,codigo_dane,200,25200,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,370,25878,codigo_dane,95015,25878,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,387,25779,codigo_dane,25799,25779,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,410,97161,codigo_dane,97001,97161,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,464,68020,codigo_dane,20,68020,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,465,68101,codigo_dane,101,68101,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,466,68077,codigo_dane,77,68077,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,467,68209,codigo_dane,209,68209,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,468,68132,codigo_dane,132,68132,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,469,68176,codigo_dane,176,68176,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,470,68307,codigo_dane,307,68307,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,471,68322,codigo_dane,322,68322,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,472,68296,codigo_dane,296,68296,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,473,68320,codigo_dane,320,68320,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,474,68324,codigo_dane,324,68324,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,475,68271,codigo_dane,271,68271,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,476,68344,codigo_dane,344,68344,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,477,68250,codigo_dane,250,68250,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,478,68397,codigo_dane,397,68397,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,479,68425,codigo_dane,425,68425,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,480,68432,codigo_dane,432,68432,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,481,68444,codigo_dane,444,68444,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,482,68468,codigo_dane,468,68468,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,483,68524,codigo_dane,524,68524,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,484,68547,codigo_dane,547,68547,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,485,68573,codigo_dane,573,68573,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,486,68770,codigo_dane,770,68770,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,487,68669,codigo_dane,669,68669,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,488,68673,codigo_dane,673,68673,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,489,68745,codigo_dane,745,68745,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,490,68755,codigo_dane,755,68755,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,491,68867,codigo_dane,867,68867,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,492,68895,codigo_dane,895,68895,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,493,68705,codigo_dane,705,68705,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,494,68720,codigo_dane,720,68720,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,495,68820,codigo_dane,820,68820,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,496,68276,codigo_dane,276,68276,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,497,68686,codigo_dane,686,68686,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,498,68298,codigo_dane,298,68298,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,499,68207,codigo_dane,207,68207,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,500,68211,codigo_dane,211,68211,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,501,68266,codigo_dane,266,68266,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,502,68179,codigo_dane,179,68179,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,503,68190,codigo_dane,190,68190,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,504,68152,codigo_dane,152,68152,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,505,68255,codigo_dane,255,68255,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,506,68780,codigo_dane,780,68780,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,507,68406,codigo_dane,406,68406,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,508,68368,codigo_dane,368,68368,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,509,68377,codigo_dane,377,68377,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,510,68162,codigo_dane,162,68162,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,511,68013,codigo_dane,13,68013,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,512,68615,codigo_dane,615,68615,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,513,68169,codigo_dane,169,68169,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,514,68861,codigo_dane,861,68861,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,515,68773,codigo_dane,733,68773,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,516,68245,codigo_dane,245,68245,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,517,68147,codigo_dane,147,68147,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,518,68684,codigo_dane,684,68684,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,519,68500,codigo_dane,500,68500,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,520,68318,codigo_dane,318,68318,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,521,68418,codigo_dane,418,68418,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,522,68327,codigo_dane,327,68327,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,523,68572,codigo_dane,572,68572,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,524,68385,codigo_dane,385,68385,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,525,68522,codigo_dane,522,68522,Código corregido buscando el municipio por nombre en DIVIPOLA
+Elementos del tributo,360,25269,(registro),Facatativa,,Registro duplicado excluido; se conserva la fila 391
+Exenciones e Incentivos,66,70820,codigo_dane,70823,70820,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,254,15425,codigo_dane,15426,15425,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,267,15759,codigo_dane,15779,15759,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,324,15664,codigo_dane,15696,15664,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,347,63111,codigo_dane,63130,63111,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,357,25506,codigo_dane,25861,25506,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,366,25200,codigo_dane,200,25200,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,370,25878,codigo_dane,95015,25878,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,387,25779,codigo_dane,25799,25779,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,410,97161,codigo_dane,97001,97161,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,464,68020,codigo_dane,20,68020,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,465,68101,codigo_dane,101,68101,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,466,68077,codigo_dane,77,68077,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,467,68209,codigo_dane,209,68209,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,468,68132,codigo_dane,132,68132,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,469,68176,codigo_dane,176,68176,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,470,68307,codigo_dane,307,68307,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,471,68322,codigo_dane,322,68322,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,472,68296,codigo_dane,296,68296,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,473,68320,codigo_dane,320,68320,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,474,68324,codigo_dane,324,68324,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,475,68271,codigo_dane,271,68271,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,476,68344,codigo_dane,344,68344,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,477,68250,codigo_dane,250,68250,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,478,68397,codigo_dane,397,68397,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,479,68425,codigo_dane,425,68425,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,480,68432,codigo_dane,432,68432,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,481,68444,codigo_dane,444,68444,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,482,68468,codigo_dane,468,68468,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,483,68524,codigo_dane,524,68524,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,484,68547,codigo_dane,547,68547,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,485,68573,codigo_dane,573,68573,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,486,68770,codigo_dane,770,68770,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,487,68669,codigo_dane,669,68669,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,488,68673,codigo_dane,673,68673,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,489,68745,codigo_dane,745,68745,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,490,68755,codigo_dane,755,68755,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,491,68867,codigo_dane,867,68867,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,492,68895,codigo_dane,895,68895,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,493,68705,codigo_dane,705,68705,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,494,68720,codigo_dane,720,68720,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,495,68820,codigo_dane,820,68820,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,496,68276,codigo_dane,276,68276,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,497,68686,codigo_dane,686,68686,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,498,68298,codigo_dane,298,68298,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,499,68207,codigo_dane,207,68207,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,500,68211,codigo_dane,211,68211,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,501,68266,codigo_dane,266,68266,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,502,68179,codigo_dane,179,68179,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,503,68190,codigo_dane,190,68190,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,504,68152,codigo_dane,152,68152,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,505,68255,codigo_dane,255,68255,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,506,68780,codigo_dane,780,68780,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,507,68406,codigo_dane,406,68406,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,508,68368,codigo_dane,368,68368,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,509,68377,codigo_dane,377,68377,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,510,68162,codigo_dane,162,68162,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,511,68013,codigo_dane,13,68013,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,512,68615,codigo_dane,615,68615,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,513,68169,codigo_dane,169,68169,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,514,68861,codigo_dane,861,68861,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,515,68773,codigo_dane,733,68773,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,516,68245,codigo_dane,245,68245,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,517,68147,codigo_dane,147,68147,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,518,68684,codigo_dane,684,68684,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,519,68500,codigo_dane,500,68500,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,520,68318,codigo_dane,318,68318,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,521,68418,codigo_dane,418,68418,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,522,68327,codigo_dane,327,68327,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,523,68572,codigo_dane,572,68572,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,524,68385,codigo_dane,385,68385,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,525,68522,codigo_dane,522,68522,Código corregido buscando el municipio por nombre en DIVIPOLA
+Exenciones e Incentivos,391,25269,(registro),Facatativa,,Registro duplicado excluido; se conserva la fila 360
+RST,66,70820,codigo_dane,70823,70820,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,254,15425,codigo_dane,15426,15425,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,267,15759,codigo_dane,15779,15759,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,324,15664,codigo_dane,15696,15664,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,347,63111,codigo_dane,63130,63111,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,357,25506,codigo_dane,25861,25506,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,366,25200,codigo_dane,200,25200,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,370,25878,codigo_dane,95015,25878,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,387,25779,codigo_dane,25799,25779,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,410,97161,codigo_dane,97001,97161,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,464,68020,codigo_dane,20,68020,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,465,68101,codigo_dane,101,68101,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,466,68077,codigo_dane,77,68077,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,467,68209,codigo_dane,209,68209,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,468,68132,codigo_dane,132,68132,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,469,68176,codigo_dane,176,68176,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,470,68307,codigo_dane,307,68307,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,471,68322,codigo_dane,322,68322,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,472,68296,codigo_dane,296,68296,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,473,68320,codigo_dane,320,68320,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,474,68324,codigo_dane,324,68324,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,475,68271,codigo_dane,271,68271,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,476,68344,codigo_dane,344,68344,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,477,68250,codigo_dane,250,68250,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,478,68397,codigo_dane,397,68397,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,479,68425,codigo_dane,425,68425,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,480,68432,codigo_dane,432,68432,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,481,68444,codigo_dane,444,68444,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,482,68468,codigo_dane,468,68468,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,483,68524,codigo_dane,524,68524,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,484,68547,codigo_dane,547,68547,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,485,68573,codigo_dane,573,68573,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,486,68770,codigo_dane,770,68770,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,487,68669,codigo_dane,669,68669,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,488,68673,codigo_dane,673,68673,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,489,68745,codigo_dane,745,68745,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,490,68755,codigo_dane,755,68755,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,491,68867,codigo_dane,867,68867,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,492,68895,codigo_dane,895,68895,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,493,68705,codigo_dane,705,68705,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,494,68720,codigo_dane,720,68720,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,495,68820,codigo_dane,820,68820,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,496,68276,codigo_dane,276,68276,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,497,68686,codigo_dane,686,68686,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,498,68298,codigo_dane,298,68298,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,499,68207,codigo_dane,207,68207,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,500,68211,codigo_dane,211,68211,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,501,68266,codigo_dane,266,68266,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,502,68179,codigo_dane,179,68179,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,503,68190,codigo_dane,190,68190,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,504,68152,codigo_dane,152,68152,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,505,68255,codigo_dane,255,68255,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,506,68780,codigo_dane,780,68780,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,507,68406,codigo_dane,406,68406,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,508,68368,codigo_dane,368,68368,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,509,68377,codigo_dane,377,68377,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,510,68162,codigo_dane,162,68162,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,511,68013,codigo_dane,13,68013,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,512,68615,codigo_dane,615,68615,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,513,68169,codigo_dane,169,68169,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,514,68861,codigo_dane,861,68861,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,515,68773,codigo_dane,733,68773,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,516,68245,codigo_dane,245,68245,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,517,68147,codigo_dane,147,68147,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,518,68684,codigo_dane,684,68684,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,519,68500,codigo_dane,500,68500,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,520,68318,codigo_dane,318,68318,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,521,68418,codigo_dane,418,68418,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,522,68327,codigo_dane,327,68327,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,523,68572,codigo_dane,572,68572,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,524,68385,codigo_dane,385,68385,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,525,68522,codigo_dane,522,68522,Código corregido buscando el municipio por nombre en DIVIPOLA
+RST,426,73168,requisitos_para_pertenecer_al_rst_en_el_ica__presencia_ausencia,Presencia / Ausencia,,Valor fuera del dominio Sí/No: se deja vacío
+RST,426,73168,requisitos_para_pertenecer_al_rst_en_el_ica__persona_natural,Persona Natural,,Valor fuera del dominio Sí/No: se deja vacío
+RST,426,73168,requisitos_para_pertenecer_al_rst_en_el_ica__persona_juridica,Persona Jurídica,,Valor fuera del dominio Sí/No: se deja vacío
+RST,426,73168,requisitos_para_pertenecer_al_rst_en_el_ica__un_establecimiento_de_comercio,Un Establecimiento de Comercio,,Valor fuera del dominio Sí/No: se deja vacío
+RST,426,73168,requisitos_para_pertenecer_al_rst_en_el_ica__ingresos_inferiorees_a_2500_uvt,Ingresos Inferiorees a 2500 UVT,,Valor fuera del dominio Sí/No: se deja vacío
+RST,426,73168,requisitos_para_pertenecer_al_rst_en_el_ica__hubiese_presentado_el_ica,Hubiese Presentado el ICA,,Valor fuera del dominio Sí/No: se deja vacío
+RST,426,73168,requisitos_para_pertenecer_al_rst_en_el_ica__otra,¿Otra?,,Valor fuera del dominio Sí/No: se deja vacío
+RST,391,25269,(registro),Facatativa,,Registro duplicado excluido; se conserva la fila 360
+Regimen Preferencial,66,70820,codigo_dane,70823,70820,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,254,15425,codigo_dane,15426,15425,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,267,15759,codigo_dane,15779,15759,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,324,15664,codigo_dane,15696,15664,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,347,63111,codigo_dane,63130,63111,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,357,25506,codigo_dane,25861,25506,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,366,25200,codigo_dane,200,25200,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,370,25878,codigo_dane,95015,25878,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,387,25779,codigo_dane,25799,25779,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,410,97161,codigo_dane,97001,97161,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,464,68020,codigo_dane,20,68020,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,465,68101,codigo_dane,101,68101,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,466,68077,codigo_dane,77,68077,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,467,68209,codigo_dane,209,68209,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,468,68132,codigo_dane,132,68132,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,469,68176,codigo_dane,176,68176,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,470,68307,codigo_dane,307,68307,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,471,68322,codigo_dane,322,68322,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,472,68296,codigo_dane,296,68296,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,473,68320,codigo_dane,320,68320,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,474,68324,codigo_dane,324,68324,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,475,68271,codigo_dane,271,68271,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,476,68344,codigo_dane,344,68344,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,477,68250,codigo_dane,250,68250,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,478,68397,codigo_dane,397,68397,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,479,68425,codigo_dane,425,68425,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,480,68432,codigo_dane,432,68432,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,481,68444,codigo_dane,444,68444,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,482,68468,codigo_dane,468,68468,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,483,68524,codigo_dane,524,68524,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,484,68547,codigo_dane,547,68547,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,485,68573,codigo_dane,573,68573,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,486,68770,codigo_dane,770,68770,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,487,68669,codigo_dane,669,68669,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,488,68673,codigo_dane,673,68673,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,489,68745,codigo_dane,745,68745,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,490,68755,codigo_dane,755,68755,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,491,68867,codigo_dane,867,68867,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,492,68895,codigo_dane,895,68895,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,493,68705,codigo_dane,705,68705,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,494,68720,codigo_dane,720,68720,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,495,68820,codigo_dane,820,68820,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,496,68276,codigo_dane,276,68276,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,497,68686,codigo_dane,686,68686,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,498,68298,codigo_dane,298,68298,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,499,68207,codigo_dane,207,68207,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,500,68211,codigo_dane,211,68211,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,501,68266,codigo_dane,266,68266,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,502,68179,codigo_dane,179,68179,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,503,68190,codigo_dane,190,68190,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,504,68152,codigo_dane,152,68152,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,505,68255,codigo_dane,255,68255,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,506,68780,codigo_dane,780,68780,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,507,68406,codigo_dane,406,68406,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,508,68368,codigo_dane,368,68368,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,509,68377,codigo_dane,377,68377,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,510,68162,codigo_dane,162,68162,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,511,68013,codigo_dane,13,68013,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,512,68615,codigo_dane,615,68615,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,513,68169,codigo_dane,169,68169,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,514,68861,codigo_dane,861,68861,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,515,68773,codigo_dane,733,68773,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,516,68245,codigo_dane,245,68245,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,517,68147,codigo_dane,147,68147,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,518,68684,codigo_dane,684,68684,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,519,68500,codigo_dane,500,68500,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,520,68318,codigo_dane,318,68318,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,521,68418,codigo_dane,418,68418,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,522,68327,codigo_dane,327,68327,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,523,68572,codigo_dane,572,68572,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,524,68385,codigo_dane,385,68385,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,525,68522,codigo_dane,522,68522,Código corregido buscando el municipio por nombre en DIVIPOLA
+Regimen Preferencial,391,25269,(registro),Facatativa,,Registro duplicado excluido; se conserva la fila 360
+S_Financiero,66,70820,codigo_dane,70823,70820,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,254,15425,codigo_dane,15426,15425,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,267,15759,codigo_dane,15779,15759,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,324,15664,codigo_dane,15696,15664,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,347,63111,codigo_dane,63130,63111,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,357,25506,codigo_dane,25861,25506,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,366,25200,codigo_dane,200,25200,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,370,25878,codigo_dane,95015,25878,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,387,25779,codigo_dane,25799,25779,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,410,97161,codigo_dane,97001,97161,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,464,68020,codigo_dane,20,68020,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,465,68101,codigo_dane,101,68101,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,466,68077,codigo_dane,77,68077,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,467,68209,codigo_dane,209,68209,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,468,68132,codigo_dane,132,68132,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,469,68176,codigo_dane,176,68176,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,470,68307,codigo_dane,307,68307,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,471,68322,codigo_dane,322,68322,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,472,68296,codigo_dane,296,68296,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,473,68320,codigo_dane,320,68320,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,474,68324,codigo_dane,324,68324,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,475,68271,codigo_dane,271,68271,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,476,68344,codigo_dane,344,68344,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,477,68250,codigo_dane,250,68250,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,478,68397,codigo_dane,397,68397,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,479,68425,codigo_dane,425,68425,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,480,68432,codigo_dane,432,68432,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,481,68444,codigo_dane,444,68444,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,482,68468,codigo_dane,468,68468,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,483,68524,codigo_dane,524,68524,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,484,68547,codigo_dane,547,68547,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,485,68573,codigo_dane,573,68573,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,486,68770,codigo_dane,770,68770,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,487,68669,codigo_dane,669,68669,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,488,68673,codigo_dane,673,68673,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,489,68745,codigo_dane,745,68745,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,490,68755,codigo_dane,755,68755,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,491,68867,codigo_dane,867,68867,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,492,68895,codigo_dane,895,68895,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,493,68705,codigo_dane,705,68705,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,494,68720,codigo_dane,720,68720,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,495,68820,codigo_dane,820,68820,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,496,68276,codigo_dane,276,68276,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,497,68686,codigo_dane,686,68686,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,498,68298,codigo_dane,298,68298,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,499,68207,codigo_dane,207,68207,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,500,68211,codigo_dane,211,68211,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,501,68266,codigo_dane,266,68266,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,502,68179,codigo_dane,179,68179,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,503,68190,codigo_dane,190,68190,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,504,68152,codigo_dane,152,68152,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,505,68255,codigo_dane,255,68255,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,506,68780,codigo_dane,780,68780,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,507,68406,codigo_dane,406,68406,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,508,68368,codigo_dane,368,68368,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,509,68377,codigo_dane,377,68377,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,510,68162,codigo_dane,162,68162,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,511,68013,codigo_dane,13,68013,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,512,68615,codigo_dane,615,68615,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,513,68169,codigo_dane,169,68169,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,514,68861,codigo_dane,861,68861,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,515,68773,codigo_dane,733,68773,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,516,68245,codigo_dane,245,68245,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,517,68147,codigo_dane,147,68147,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,518,68684,codigo_dane,684,68684,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,519,68500,codigo_dane,500,68500,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,520,68318,codigo_dane,318,68318,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,521,68418,codigo_dane,418,68418,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,522,68327,codigo_dane,327,68327,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,523,68572,codigo_dane,572,68572,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,524,68385,codigo_dane,385,68385,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,525,68522,codigo_dane,522,68522,Código corregido buscando el municipio por nombre en DIVIPOLA
+S_Financiero,360,25269,(registro),Facatativa,,Registro duplicado excluido; se conserva la fila 391
+Sobretasa Bomberil,66,70820,codigo_dane,70823,70820,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,254,15425,codigo_dane,15426,15425,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,267,15759,codigo_dane,15779,15759,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,324,15664,codigo_dane,15696,15664,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,347,63111,codigo_dane,63130,63111,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,357,25506,codigo_dane,25861,25506,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,366,25200,codigo_dane,200,25200,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,370,25878,codigo_dane,95015,25878,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,387,25779,codigo_dane,25799,25779,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,410,97161,codigo_dane,97001,97161,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,464,68020,codigo_dane,20,68020,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,465,68101,codigo_dane,101,68101,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,466,68077,codigo_dane,77,68077,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,467,68209,codigo_dane,209,68209,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,468,68132,codigo_dane,132,68132,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,469,68176,codigo_dane,176,68176,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,470,68307,codigo_dane,307,68307,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,471,68322,codigo_dane,322,68322,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,472,68296,codigo_dane,296,68296,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,473,68320,codigo_dane,320,68320,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,474,68324,codigo_dane,324,68324,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,475,68271,codigo_dane,271,68271,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,476,68344,codigo_dane,344,68344,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,477,68250,codigo_dane,250,68250,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,478,68397,codigo_dane,397,68397,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,479,68425,codigo_dane,425,68425,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,480,68432,codigo_dane,432,68432,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,481,68444,codigo_dane,444,68444,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,482,68468,codigo_dane,468,68468,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,483,68524,codigo_dane,524,68524,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,484,68547,codigo_dane,547,68547,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,485,68573,codigo_dane,573,68573,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,486,68770,codigo_dane,770,68770,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,487,68669,codigo_dane,669,68669,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,488,68673,codigo_dane,673,68673,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,489,68745,codigo_dane,745,68745,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,490,68755,codigo_dane,755,68755,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,491,68867,codigo_dane,867,68867,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,492,68895,codigo_dane,895,68895,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,493,68705,codigo_dane,705,68705,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,494,68720,codigo_dane,720,68720,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,495,68820,codigo_dane,820,68820,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,496,68276,codigo_dane,276,68276,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,497,68686,codigo_dane,686,68686,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,498,68298,codigo_dane,298,68298,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,499,68207,codigo_dane,207,68207,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,500,68211,codigo_dane,211,68211,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,501,68266,codigo_dane,266,68266,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,502,68179,codigo_dane,179,68179,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,503,68190,codigo_dane,190,68190,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,504,68152,codigo_dane,152,68152,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,505,68255,codigo_dane,255,68255,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,506,68780,codigo_dane,780,68780,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,507,68406,codigo_dane,406,68406,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,508,68368,codigo_dane,368,68368,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,509,68377,codigo_dane,377,68377,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,510,68162,codigo_dane,162,68162,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,511,68013,codigo_dane,13,68013,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,512,68615,codigo_dane,615,68615,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,513,68169,codigo_dane,169,68169,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,514,68861,codigo_dane,861,68861,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,515,68773,codigo_dane,733,68773,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,516,68245,codigo_dane,245,68245,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,517,68147,codigo_dane,147,68147,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,518,68684,codigo_dane,684,68684,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,519,68500,codigo_dane,500,68500,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,520,68318,codigo_dane,318,68318,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,521,68418,codigo_dane,418,68418,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,522,68327,codigo_dane,327,68327,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,523,68572,codigo_dane,572,68572,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,524,68385,codigo_dane,385,68385,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,525,68522,codigo_dane,522,68522,Código corregido buscando el municipio por nombre en DIVIPOLA
+Sobretasa Bomberil,360,25269,(registro),Facatativa,,Registro duplicado excluido; se conserva la fila 391
+Tarifas,66,70820,codigo_dane,70823,70820,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,254,15425,codigo_dane,15426,15425,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,267,15759,codigo_dane,15779,15759,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,324,15664,codigo_dane,15696,15664,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,347,63111,codigo_dane,63130,63111,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,357,25506,codigo_dane,25861,25506,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,366,25200,codigo_dane,200,25200,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,370,25878,codigo_dane,95015,25878,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,387,25779,codigo_dane,25799,25779,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,410,97161,codigo_dane,97001,97161,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,464,68020,codigo_dane,20,68020,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,465,68101,codigo_dane,101,68101,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,466,68077,codigo_dane,77,68077,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,467,68209,codigo_dane,209,68209,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,468,68132,codigo_dane,132,68132,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,469,68176,codigo_dane,176,68176,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,470,68307,codigo_dane,307,68307,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,471,68322,codigo_dane,322,68322,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,472,68296,codigo_dane,296,68296,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,473,68320,codigo_dane,320,68320,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,474,68324,codigo_dane,324,68324,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,475,68271,codigo_dane,271,68271,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,476,68344,codigo_dane,344,68344,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,477,68250,codigo_dane,250,68250,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,478,68397,codigo_dane,397,68397,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,479,68425,codigo_dane,425,68425,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,480,68432,codigo_dane,432,68432,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,481,68444,codigo_dane,444,68444,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,482,68468,codigo_dane,468,68468,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,483,68524,codigo_dane,524,68524,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,484,68547,codigo_dane,547,68547,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,485,68573,codigo_dane,573,68573,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,486,68770,codigo_dane,770,68770,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,487,68669,codigo_dane,669,68669,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,488,68673,codigo_dane,673,68673,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,489,68745,codigo_dane,745,68745,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,490,68755,codigo_dane,755,68755,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,491,68867,codigo_dane,867,68867,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,492,68895,codigo_dane,895,68895,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,493,68705,codigo_dane,705,68705,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,494,68720,codigo_dane,720,68720,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,495,68820,codigo_dane,820,68820,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,496,68276,codigo_dane,276,68276,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,497,68686,codigo_dane,686,68686,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,498,68298,codigo_dane,298,68298,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,499,68207,codigo_dane,207,68207,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,500,68211,codigo_dane,211,68211,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,501,68266,codigo_dane,266,68266,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,502,68179,codigo_dane,179,68179,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,503,68190,codigo_dane,190,68190,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,504,68152,codigo_dane,152,68152,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,505,68255,codigo_dane,255,68255,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,506,68780,codigo_dane,780,68780,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,507,68406,codigo_dane,406,68406,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,508,68368,codigo_dane,368,68368,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,509,68377,codigo_dane,377,68377,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,510,68162,codigo_dane,162,68162,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,511,68013,codigo_dane,13,68013,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,512,68615,codigo_dane,615,68615,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,513,68169,codigo_dane,169,68169,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,514,68861,codigo_dane,861,68861,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,515,68773,codigo_dane,733,68773,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,516,68245,codigo_dane,245,68245,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,517,68147,codigo_dane,147,68147,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,518,68684,codigo_dane,684,68684,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,519,68500,codigo_dane,500,68500,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,520,68318,codigo_dane,318,68318,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,521,68418,codigo_dane,418,68418,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,522,68327,codigo_dane,327,68327,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,523,68572,codigo_dane,572,68572,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,524,68385,codigo_dane,385,68385,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,525,68522,codigo_dane,522,68522,Código corregido buscando el municipio por nombre en DIVIPOLA
+Tarifas,360,25269,(registro),Facatativa,,Registro duplicado excluido; se conserva la fila 391
+Territorialidad,65,70820,codigo_dane,70823,70820,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,253,15425,codigo_dane,15426,15425,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,266,15759,codigo_dane,15779,15759,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,323,15664,codigo_dane,15696,15664,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,346,63111,codigo_dane,63130,63111,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,356,25506,codigo_dane,25861,25506,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,365,25200,codigo_dane,200,25200,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,369,25878,codigo_dane,95015,25878,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,386,25779,codigo_dane,25799,25779,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,409,97161,codigo_dane,97001,97161,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,463,68020,codigo_dane,20,68020,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,464,68101,codigo_dane,101,68101,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,465,68077,codigo_dane,77,68077,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,466,68209,codigo_dane,209,68209,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,467,68132,codigo_dane,132,68132,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,468,68176,codigo_dane,176,68176,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,469,68307,codigo_dane,307,68307,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,470,68322,codigo_dane,322,68322,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,471,68296,codigo_dane,296,68296,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,472,68320,codigo_dane,320,68320,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,473,68324,codigo_dane,324,68324,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,474,68271,codigo_dane,271,68271,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,475,68344,codigo_dane,344,68344,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,476,68250,codigo_dane,250,68250,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,477,68397,codigo_dane,397,68397,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,478,68425,codigo_dane,425,68425,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,479,68432,codigo_dane,432,68432,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,480,68444,codigo_dane,444,68444,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,481,68468,codigo_dane,468,68468,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,482,68524,codigo_dane,524,68524,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,483,68547,codigo_dane,547,68547,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,484,68573,codigo_dane,573,68573,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,485,68770,codigo_dane,770,68770,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,486,68669,codigo_dane,669,68669,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,487,68673,codigo_dane,673,68673,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,488,68745,codigo_dane,745,68745,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,489,68755,codigo_dane,755,68755,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,490,68867,codigo_dane,867,68867,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,491,68895,codigo_dane,895,68895,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,492,68705,codigo_dane,705,68705,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,493,68720,codigo_dane,720,68720,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,494,68820,codigo_dane,820,68820,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,495,68276,codigo_dane,276,68276,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,496,68686,codigo_dane,686,68686,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,497,68298,codigo_dane,298,68298,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,498,68207,codigo_dane,207,68207,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,499,68211,codigo_dane,211,68211,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,500,68266,codigo_dane,266,68266,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,501,68179,codigo_dane,179,68179,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,502,68190,codigo_dane,190,68190,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,503,68152,codigo_dane,152,68152,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,504,68255,codigo_dane,255,68255,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,505,68780,codigo_dane,780,68780,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,506,68406,codigo_dane,406,68406,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,507,68368,codigo_dane,368,68368,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,508,68377,codigo_dane,377,68377,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,509,68162,codigo_dane,162,68162,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,510,68013,codigo_dane,13,68013,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,511,68615,codigo_dane,615,68615,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,512,68169,codigo_dane,169,68169,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,513,68861,codigo_dane,861,68861,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,514,68773,codigo_dane,733,68773,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,515,68245,codigo_dane,245,68245,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,516,68147,codigo_dane,147,68147,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,517,68684,codigo_dane,684,68684,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,518,68500,codigo_dane,500,68500,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,519,68318,codigo_dane,318,68318,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,520,68418,codigo_dane,418,68418,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,521,68327,codigo_dane,327,68327,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,522,68572,codigo_dane,572,68572,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,523,68385,codigo_dane,385,68385,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,524,68522,codigo_dane,522,68522,Código corregido buscando el municipio por nombre en DIVIPOLA
+Territorialidad,390,25269,(registro),Facatativa,,Registro duplicado excluido; se conserva la fila 359
+Actividades No Sujetas,193,05658,anio_actualizacion,0,,Año de actualización fuera de rango: se deja vacío
+Actividades No Sujetas,194,05660,anio_actualizacion,0,,Año de actualización fuera de rango: se deja vacío

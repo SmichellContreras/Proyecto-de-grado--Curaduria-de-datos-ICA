@@ -1,0 +1,575 @@
+codigo_dane,departamento,municipio,acuerdo,anio_actualizacion,tiene_pdf
+5001,Antioquia,Medellín,Acuerdo 93 de 2023 (Diciembre 11),2023,False
+13001,Bolivar,"Cartagena de Indias, Distrito Turístico y Capital",Decreto 0810 de 2023,2023,False
+68001,Santander,Bucaramanga,Decreto 0040 de 2022,2022,False
+8001,Atlántico,"Barranquilla, Distrito especial, Industrial y Portuario",Decreto 0119 de 2019 ,2019,False
+76001,Valle del Cauca,Cali,Acuerdo 0434 de 2017,2017,False
+11001,Distrito capital,Bogotá D.C,Decreto 352 de 2002,2002,False
+23807,Cordoba,Tierralta,Acuerdo No 006,2023,True
+23660,Cordoba,Sahagún,Acuerdo No 35,2022,True
+23464,Cordoba,Momil,Acuerdo No 20,2020,True
+23068,Cordoba,Ayapel,Acuerdo No 007,2018,True
+23168,Cordoba,Chima,Acuerdo No 009 ,2022,True
+23570,Cordoba,Pueblo Nuevo,Acuerdo No 268 ,2021,True
+23678,Cordoba,San Carlos,Acuerdo No 010,2021,True
+23079,Cordoba,Buenavista,Acuerdo No 03,2021,True
+23182,Cordoba,Chinu,Acuerdo No 017,2022,True
+23686,Cordoba,San Pelayo,Acuerdo No 017 ,2020,True
+23682,Cordoba,San Jose de Ure,Acuerdo No 12,2020,True
+23090,Cordoba,Canalete,No lo refleja el acuerdo,2009,True
+23162,Cordoba,Cerete,Acuerdo No 017,2017,True
+23189,Cordoba,Ciénaga de Oro,Acuerdo No 30,2017,True
+23350,Cordoba,La Apartada,Acuerdo No 008,2020,True
+23417,Cordoba,Lorica,Acuerdo No 017 ,2020,False
+23419,Cordoba,Los Cordobas,Acuerdo No 004,2017,True
+23466,Cordoba,Montelibano,Acuerdo No 13,2022,True
+23001,Cordoba,Monteria,Acuerdo No 078,2017,True
+23500,Cordoba,Moñitos,Acuerdo No 006,2019,True
+23555,Cordoba,Planeta Rica,Acuerdo No 11,2019,True
+23574,Cordoba,Puerto Escondido,Acuerdo No 09,2022,True
+23580,Cordoba,Puerto Libertador,Acuerdo No 13,2020,True
+23586,Cordoba,Purisima de la Concepción,Acuerdo No 07,2020,True
+23670,Cordoba,San Andrés Sotavento,Acuerdo No 021,2009,True
+23672,Cordoba,San Antero,Acuerdo No 13,2022,True
+23675,Cordoba,San Bernardo del Viento,Acuerdo No 008,2020,True
+23815,Cordoba,Tuchin,Acuerdo No 16,2020,True
+44078,Guajira,Barrancas,Acuerdo No 024,2020,True
+44110,Guajira,El Molino,Acuerdo No 021,2020,True
+44847,Guajira,Uribia,Acuerdo No 17,2020,True
+44035,Guajira,Albania,Acuerdo No 007,2013,True
+44001,Guajira,Riohacha,Acuerdo No 011,2020,True
+44420,Guajira,La Jagua del Pilar,Acuerdo No 005,2020,True
+44855,Guajira,Urumita,Acuerdo No 11,2022,True
+44560,Guajira,Manaure,Acuerdo No 022,2012,True
+44378,Guajira,Hatonuevo,Acuerdo No 002,2020,True
+44279,Guajira,Fonseca,Acuerdo No 28,2017,True
+44090,Guajira,Dibulla,Acuerdo No 022,2020,True
+44098,Guajira,Distraccion,Acuerdo No 028,2013,True
+44430,Guajira,Maicao,Acuerdo No 004,2023,True
+44650,Guajira,San Juan del Cesar,Acuerdo No 024 ,2020,True
+44874,Guajira,Villanueva,Acuerdo No 013,2023,True
+70221,Sucre,Coveñas,Acuerdo No 012,2020,True
+70400,Sucre,La Unión,Acuerdo No 011,2024,True
+70001,Sucre,Sincelejo,Acuerdo No 278,2020,True
+70708,Sucre,San Marcos,Acuerdo No 012,2019,True
+70215,Sucre,Corozal,Acuerdo No 020,2017,True
+70823,Sucre,Santiago de Tolu,Acuerdo No 014,2020,True
+70230,Sucre,Chalan,Acuerdo No 005,2024,True
+70233,Sucre,El Roble,Acuerdo No 007,2018,True
+70670,Sucre,Sampues,Acuerdo No 003,2015,True
+70110,Sucre,Buenavista,Acuerdo No 010,2013,True
+70124,Sucre,Caimito,Acuerdo No 015,2012,True
+70204,Sucre,Coloso,Acuerdo No 008,2017,True
+70235,Sucre,Galeras,Acuerdo No. 012,2024,True
+70265,Sucre,Guaranda,Acuerdo No 009,2016,True
+70429,Sucre,Majagual,Acuerdo No 015,2016,True
+70473,Sucre,Morroa,Acuerdo 007,2010,True
+70508,Sucre,Ovejas,Acuerdo No 017,2016,True
+70523,Sucre,San Antonio de Palmito,Acuerdo No. 019,2020,True
+70678,Sucre,San Benito Abad,Acuerdo No 013,2021,True
+70702,Sucre,San Juan de Betulia,Acuerdo No 005 ,2016,True
+70713,Sucre,San Onofre,Acuerdo No 006,2016,True
+70742,Sucre,Since,Acuerdo No 2016,2016,True
+70771,Sucre,Sucre,Acuerdo No 002,2019,True
+23855,Cordoba,Valencia,Acuerdo No 025,2021,True
+5364,Antioquia,Jardin,Acuerdo 025 de 2021,1905-07-13 00:00:00,False
+5353,Antioquia,Hispania,Acuerdo 016 de 2021,2021,False
+5390,Antioquia,La Pintada,Acuerdo 011 de 2023,2023,False
+5234,Antioquia,Dabeiba,Acuerdo 010 de 2020,2020,False
+5347,Antioquia,Heliconia,Acuerdo 023 de 2021,2021,False
+5761,Antioquia,Sopetran,Acuerdo 011 de 2020,2020,False
+5368,Antioquia,Jerico,Acuerdo 13 de 2017 Acuerdo 023 de 2022 ,2022,False
+5631,Antioquia,Sabaneta,Acuerdo 199 de 2022,2022,False
+5789,Antioquia,Tamesis,Acuerdo 019 de 2021 Acuerdo 004 de 2022,2022,False
+5088,Antioquia,Bello,Acuerdo 020 de 2020,2020,False
+5543,Antioquia,Peque,Aceurdo 016 de 2020,2020,False
+5042,Antioquia ,Santa Fe ,Acuerdo 009 de 2022,2022,False
+5036,Antioquia ,Angelopolis,Acuerdo 018 de 2022,2022,False
+5380,Antioquia,La Estrella,Acuerdo 024 de 2020 Acuerdo 019 de 2022,2022,False
+5792,Antioquia,Tarso,Acuerdo 019 de 2019,2019,False
+5847,Antioquia,Urrao ,Acuerdo 026 de 2020,2020,False
+5360,Antioquia,Itagui,Acuerdo 23 de 2021,2021,False
+5873,Antioquia ,Vigia del fuerte,Acuerdo 003 de 2022,2022,False
+5079,Antioquia,Barbosa,Acuerdo 018 de 2021 ,2021,False
+5576,Antioquia,Pueblorrico,Acuerdo 008 de 2014 Acuerdo 005 de 2022,2022,False
+5659,Antioquia,San juan de uraba,Acuerdo 010 de 2022,2022,False
+5091,Antioquia,Betania,Acuerdo 100 de 2022,2022,False
+5665,Antioquia,San pedro de uraba ,Acuerdo 005 de 2021,2021,False
+5093,Antioquia,Betulia,Acuerdo 013 de 2022,2022,False
+5475,Antioquia,Murindo,Acuerdo 014 de 2020 Acuerdo 004 de 2023,2023,False
+5642,Antioquia,Salgar,Acuerdo 026 de 2017 Acuerdo 011 de 2020,2020,False
+5030,Antioquia,Amaga,Acuerdo 017 de 2022 Acuerdo 200-02-01-009_x000D_ de 2024,2022,False
+5490,Antioquia,Necocli,Acuerdo 016 de 2022,2022,False
+5034,Antioquia,Andes ,Acuerdo 002 de 2023 ,2023,False
+5266,Antioquia,Envigado,Acuerdo 052 de 2017 Acuerdo 052 de 2021 Acuerdo 038 de 2022,2022,False
+5480,Antioquia,Mutata,Acuerdo 011 de 2018 Acuerdo 009 de 2022,2022,False
+5809,Antioquia,Titiribí,Acuerdo 020 de 2019 ,2019,False
+5004,Antioquia,Abriaqui,Acuerdo 017 de 2019,2019,False
+5467,Antioquia,Montebello,Acuerdo 006 de 2019 ,2019,False
+5240,Antioquia ,Ebéjico,Acuerdo 011 de 2013,2013,False
+5172,Antioquia ,Chigorodó,Acuerdo 008 de 2021,2021,False
+5145,Antioquia ,Caramanta,Acuerdo 018 de 2017 Acuerdo 027 de 2020,2020,False
+5656,Antioquia ,San Jerónimo,Acuerdo 022 de 2020,2020,False
+5129,Antioquia ,Caldas,Acuerdo 012 de 2020,2020,False
+5045,Antioquia ,Apartado ,Acuerdo 017 de 2020,2020,False
+5101,Antioquia ,Ciudad Bolivar,Acuerdo 018 de 2022,2022,False
+5138,Antioquia ,Cañasgordas,Acuerdo 029 de 2021,2021,False
+5861,Antioquia ,Venecia ,Acuerdo 031 de 2020,2020,False
+5837,Antioquia ,Turbo,Acuerdo 024 de 2020,2020,False
+5051,Antioquia,Arboletes ,Acuerdo 021 de 2017,2017,False
+5856,Antioquia,Valparaiso ,Acuerdo 015 de 2024,2024,False
+5679,Antioquia,Santa Barbara ,Acuerdo 014 de 2020,2020,False
+5044,Antioquia,Anza,Acuerdo 015 de 2020,2020,False
+5125,Antioquia,Caicedo ,Acuerdo 007 de 2021,2021,False
+5113,Antioquia,Buritaca ,Acuerdo 025 de 2021,2021,False
+5059,Antioquia,Armenia ,Acuerdo 022 de 2015,2015,False
+5842,Antioquia,Uramita,Acuerdo 013 de 2018,2018,False
+5308,Antioquia,Girardota,Acuerdo 018 de 2024,2024,False
+5284,Antioquia,Frontino,Acuerdo 022 de 2024,2024,False
+5282,Antioquia,Fredonia,Acuerdo 014 de 2020,2020,False
+5147,Antioquia,Carepa,Acuerdo 016 de 2021,2021,False
+5212,Antioquia,Copacabana,Acuerdo 182 de 2024,2024,False
+5411,Antioquia,Liborina,Acuerdo 019 de 2020,2020,False
+5209,Antioquia,Concordia,Acuerdo 013 de 2021,2021,False
+5306,Antioquia,Giraldo,Acuerdo 023 de 2020,2020,False
+5501,Antioquia,Olaya,Acuerdo 018 de 2020,2020,False
+5002,Antioquia,Abejorral,"Acuerdo No 19 de 2021
+Decreto No 10 de 2022",2021,False
+5021,Antioquia,Alejandría ,"Acuerdo No 14 de 2020
+Acuerdo No 12 de 2021
+Acuerdo No 05 de  2022",2020,False
+5031,Antioquia,Amalfi,Acuerdo No 21 de 2020,2020,False
+5038,Antioquia,Angostura,Acuerdo No 26 de 2017,2017,False
+5040,Antioquia,Anorí,Acuerdo No 23 de 2021,2021,False
+5055,Antioquia,Argelia,Acuerdo No 10 de 2019,2019,False
+5086,Antioquia,Belmira,Acuerdo No 10 de 2018,2018,False
+5107,Antioquia,Briceño,Acuerdo No 11 de 2019,2019,False
+5120,Antioquia,Cáceres,Acuerdo No 18 de 2021,2021,False
+5134,Antioquia,Campamento,Acuerdo No 17 de 2019,2019,False
+5142,Antioquia,Caracolí ,Acuerdo No 09 de 2019,2019,False
+5148,Antioquia,Carmen de Viboral,"Acuerdo No 19 de 2020
+Acuerdo No 11 de 2021",2020,False
+5150,Antioquia,Carolina del Príncipe,"Acuerdo No 16 de 2013
+Acuerdo No 16 de 2021",2013,False
+5154,Antioquia,Caucasia,Acuerdo No 18 de 2017,2017,False
+5190,Antioquia,Cisneros,Acuerdo No 26 de 2020,2020,False
+5197,Antioquia,Cocorná,"Acuerdo No 12 de 2016
+Decreto No 13 de 2017
+Decreto No 28 de 2017
+Acuerdo No 11 de 2021
+Decreto No 141 de 2023",2016,False
+5206,Antioquia,Concepción ,Acuerdo No 02 de 2021,2021,False
+5237,Antioquia,Don Matías    ,Acuerdo No 16 de 2021,2021,False
+5250,Antioquia,El Bagre,Acuerdo No 13 de 2020,2020,False
+5697,Antioquia,El Santuario,"Acuerdo No 25 de 2015
+Acuerdo No 15 de 2020
+Acuerdo No 08 de 2021",2015,False
+5264,Antioquia,Entrerríos,"Acuerdo No 06 de 2019
+Acuerdo No 18 de 2021
+Acuerdo No 27 de 2022",2019,False
+5310,Antioquia,Gómez Plata,"Acuerdo No 15 de 2017
+Acuerdo No 07 de 2019",2017,False
+5313,Antioquia,Granada,Acuerdo No 59 de 2014,2014,False
+5315,Antioquia,Guadalupe,"Acuerdo No 11 de 2020
+Acuerdo No 03 de 2022",2020,False
+5318,Antioquia,Guarne   ,Acuerdo No 24 de 2020,2020,False
+5321,Antioquia,Guatapé,"Acuerdo No 27 de 2020
+Acuerdo No 07 de 2021",2020,False
+5361,Antioquia,Ituango,Acuerdo No 04 de 2021,2021,False
+5376,Antioquia,La ceja del Tambo,"Acuerdo No 19 de 2021
+Acuerdo No 17 de 2024",2021,False
+5400,Antioquia,La unión ,Acuerdo No 19 de 2021,2021,False
+5425,Antioquia,Maceo  ,Acuerdo No 07 de 2022,2022,False
+5440,Antioquia,Marinilla,Acuerdo No 15 de 2021,2021,False
+5483,Antioquia,Nariño,"Acuerdo No 18 de 2014
+Acuerdo No 14 de 2020
+Acuerdo No 03 de 2022",2014,False
+5495,Antioquia,Nechi,Acuerdo No 21 de 2012,2012,False
+5541,Antioquia,Peñol,"Acuerdo No 17 de 2020
+Acuerdo No 28 de 2021",2020,False
+5579,Antioquia,Puerto Berrio,Acuerdo No 23 de 2021,2021,False
+5585,Antioquia,Puerto Nare (la magdalena),Acuerdo No 13 de 2021,2021,False
+5591,Antioquia,Puerto triunfo,Acuerdo No 13 de 2019,2019,False
+5604,Antioquia,Remedios    ,"Acuerdo No 24 de 2017
+Acuerdo No 08 de 2020",2017,False
+5607,Antioquia,Retiro ,"Acuerdo No 16 de 2017
+Acuerdo No 07 de 2018",2017,False
+5615,Antioquia,Rionegro,"Acuerdo No 23 de 2018
+Acuerdo No 30 de 2020",2018,False
+5628,Antioquia,Sabanalarga   ,"Acuerdo No 05 de 2016
+Acuerdo No 09 de 2018",2016,False
+5647,Antioquia,San Andrés de Cuerquia,Acuerdo No 16 de 2021,2021,False
+5649,Antioquia,San Carlos,Acuerdo No 13 de 2021,2021,False
+5652,Antioquia,San Francisco,Acuerdo No 10 de 2023,2023,False
+5658,Antioquia,San José de la Montaña,,,False
+5660,Antioquia,San Luis,,,False
+5664,Antioquia,San pedro,Acuerdo No 45 de 2022,2022,False
+5667,Antioquia,San Rafael    ,"Acuerdo No 24 de 2020
+Acuerdo No 01 de 2024",2020,False
+5670,Antioquia,San roque,Acuerdo No 08 de 2023,2023,False
+5674,Antioquia,San Vicente Ferrer,Acuerdo No 14 de 2019,2019,False
+5686,Antioquia,Santa rosa de osos,"Acuerdo No 16 de 2020
+Acuerdo No 08 de 2021",2020,False
+5690,Antioquia,Santo domingo,Acuerdo No 22 de 2021,2021,False
+5736,Antioquia,Segovia,Acuerdo No 12 de 2018,2018,False
+5756,Antioquia,Sonsón,Acuerdo No 33 de 2020,2020,False
+5790,Antioquia,Taraza,"Acuerdo No 03 de 2017
+Acuerdo No 19 de 2020",2017,False
+5819,Antioquia,Toledo ,Acuerdo No 08 de 2022,2022,False
+5854,Antioquia,Valdivia,Acuerdo No 31 de 2017,2017,False
+5858,Antioquia,Vegachi,Acuerdo No 11 de 2022,2022,False
+5885,Antioquia,Yalí    ,Acuerdo No 09 de 2021,2021,False
+5887,Antioquia,Yarumal    ,Acuerdo No 15 de 2021,2021,False
+5890,Antioquia,Yolombo   ,"Acuerdo No 17 de 2020
+Acuerdo No 18 de 2021
+Acuerdo No 04 de 2022",2020,False
+5893,Antioquia,Yondó (casabe),"Acuerdo No 15 de 2018
+Acuerdo No 08 de 2021
+Acuerdo No 24 de 2021
+Acuerdo No 08 de 2024",2018,False
+5895,Antioquia,Zaragoza,Acuerdo No 19 de 2020,2020,False
+15104,Departamento de Boyacá,Boyacá,"Acuerdo N° 200-02-26 de 2016
+Acuerdo 200-02-20 de 2020",2020,False
+15511,Departamento de Boyacá,Pachavita,Acuerdo N° 024 de 2017,2017,False
+15215,Departamento de Boyacá,Corrales,Acuerdo N°010 de 2020,2020,False
+15516,Departamento de Boyacá,Paipa,Acuerdo N° 019 DE 2022,2022,False
+15218,Departamento de Boyacá,Covarachía,Acuerdo N° 023 DE 2020,2020,False
+15518,Departamento de Boyacá,Pajarito,Acuerdo N°017 de 2021,2021,False
+15522,Departamento de Boyacá,Panqueba,Acuerdo N°017 de 2022,2022,False
+15723,Departamento de Boyacá,Sativasur,Acuerdo N° 034 de 2017,2017,False
+15332,Departamento de Boyacá,Guican,Acuerdo N° 0020 de 2019,2019,False
+15533,Departamento de Boyacá,Paya,Acuerdo N° 015 de 2020,2020,False
+15135,Departamento de Boyacá,Campohermoso,Acuerdo N° 017 de 2015,2015,False
+15835,Departamento de Boyacá,Turmequé,Acuerdo N°034 de2004,2004,False
+15837,Departamento de Boyacá,Tuta,"Acuerdo N°  29 de 2017
+Acuerdo N° 002 de 2021",2021,False
+15238,Departamento de Boyacá,Duitama,"Acuerdo 041 de 2008
+Acuerdo 031 de 2016",2016,False
+15244,Departamento de Boyacá,El Cocuy,Acuerdo N°008 de 2023,2023,False
+15248,Departamento de Boyacá,El Espino,Acuerdo 015 de 2021,2021,False
+15550,Departamento de Boyacá,Pisba,Acuerdo N°014 de 2020,2020,False
+15753,Departamento de Boyacá,Soata,"Acuerdo 013 de 2012
+Acuerdo 022 de 2020",2020,False
+15861,Departamento de Boyacá,Ventaquemada,Acuerdo N°030 de 2020,2020,False
+15762,Departamento de Boyacá,Sora,Acuerdo N°024 de 2020,2020,False
+15763,Departamento de Boyacá,Sotaquira,Acuerdo 021 de 2008,2008,False
+15367,Departamento de Boyacá,Jenesano,Acuerdo 021 de 2008,2008,False
+15172,Departamento de Boyacá,Chinavita,Acuerdo N°024 de 2020,2020,False
+15476,Departamento de Boyacá,Motavita,Acuerdo N°033 de 2020,2020,False
+15377,Departamento de Boyacá,Labranzagrande,Acuerdo 023 de 2020,2020,False
+15180,Departamento de Boyacá,Chiscas,Acuerdo N°028 de 2014,2014,False
+15087,Departamento de Boyacá,Belén,Acuerdo N°030 de 2022,2022,False
+15187,Departamento de Boyacá,Chivatá,Acuerdo N°014 de 2019,2019,False
+15189,Departamento de Boyacá,Ciénega,Acuerdo 044 de 2008,2008,False
+15090,Departamento de Boyacá,Berbeo,Acuerdo N°025 de 2020,2020,False
+15494,Departamento de Boyacá,Nuevo Colón,Acuerdo 016 de 2019,2019,False
+15097,Departamento de Boyacá,Boavita,Acuerdo N°024 de 2021,2021,False
+15599,Departamento de Boyacá,Ramiriqui,Acuerdo 025 de 2021,2021,False
+15114,Departamento de Boyacá,Busbanzá,"Acuero 011 de 2014
+Acuerdo 020 de 2020",2020,False
+15162,Departamento de Boyacá,Cerinza,Acuerdo 026 de 2020,2020,False
+15232,Departamento de Boyacá,Chiquiza,Acuerdo 021 de 2020,2020,False
+15204,Departamento de Boyacá,Combita,"Acuerdo N°025 de 2013 
+Acuerdo N° 015 de 2022",2013,False
+15224,Departamento de Boyacá,Cucaita,Acuerdo N°025 de 2017,2017,False
+15276,Departamento de Boyacá,Floresta,Acuerdo N°016 de 2020,2020,False
+15299,Departamento de Boyacá,Garagoa,Acuerdo N°047 de 2020,2020,False
+15317,Departamento de Boyacá,Guacamayas,"Acuerdo N°022 de 2011
+Acuerdo N°014 de 2019
+Acuerdo N°018 de 2020",2019,False
+15403,Departamento de Boyacá,La Uvita,Acuerdo N°015 de 2015,2015,False
+15426,Departamento de Boyacá,Macanal,"Acuerdo N°031 de 2017
+Acuerdo N°005 de 2021
+Acuerdo N°026 de 2021",2017,False
+15455,Departamento de Boyacá,Miraflores,Acuerdo N°017 de 2018,2018,False
+15500,Departamento de Boyacá,Oicata,"Acuerdo N°024  de 2012
+Acuerdo N°018 de 2020",2020,False
+15514,Departamento de Boyacá,Paez,Acuerdo N°003 de 2023,2023,False
+15621,Departamento de Boyacá,Rondón,Acuerdo N°29 de 2017,2017,False
+15646,Departamento de Boyacá,Samaca,Acuerdo N°031 de 2016,2016,False
+15660,Departamento de Boyacá,San Eduardo,Acuerdo N°018 de 2020,2020,False
+15667,Departamento de Boyacá,San Luis de Gaceno,Acuerdo N°031 de 2020,2020,False
+15673,Departamento de Boyacá,San Mateo,Acuerdo N°016 de 2018,2018,False
+15690,Departamento de Boyacá,Santa Maria,Acuerdo N°28 de 2020,2020,False
+15693,Departamento de Boyacá,Santa Rosa de Viterbo,Acuerdo N° 000004 de 2020,2020,False
+15720,Departamento de Boyacá,Sativanorte,Acuerdo N°016 de 2019,2019,False
+15740,Departamento de Boyacá,Siachoque,Acuerdo N°200 de 2022,2022,False
+15779,DEPARTAMENTO DE BOYACA,SOGAMOSO,024 de 02 Diciembre  de 2024,2024,False
+15761,DEPARTAMENTO DE BOYACA,SOMONDOCO  ,026 de 20 Diciembre de 2020,2020,False
+15764,DEPARTAMENTO DE BOYACA,SORACA      ,025 de 29 Noviembre de 2018,2018,False
+15774,DEPARTAMENTO DE BOYACA,SUSACON,027 de 30 Junio de 2016,2016,False
+15776,DEPARTAMENTO DE BOYACA,SUTAMARCHAN,028 de 26 Diciembre de 2017,2017,False
+15778,DEPARTAMENTO DE BOYACA,SUTATENZA,014 de 31 Agosto de 2023,2023,False
+15790,DEPARTAMENTO DE BOYACA,TASCO,01 de 23 Enero de 2017,2017,False
+15804,DEPARTAMENTO DE BOYACA,TIBANA ,019 de 08 Junio de 2017,2017,False
+15806,DEPARTAMENTO DE BOYACA,TIBASOSA,018 de 21 Diciembre de 2018,2018,False
+15808,DEPARTAMENTO DE BOYACA,TINJACA,017 de 10 Diciembre de 2020,2020,False
+15810,DEPARTAMENTO DE BOYACA,TIPACOQUE,049 de 30 Noviembre de 2012,2012,False
+15814,DEPARTAMENTO DE BOYACA,TOCA ,020 de 01 Diciembre de 2018,2018,False
+15816,DEPARTAMENTO DE BOYACA,TOGUI,"019 de 23 Noviembre de 2016
+032 de 28 Noviembre de 2017",2017,False
+15537,DEPARTAMENTO DE BOYACA,PAZ DEL RIO,021 de Diciembre de 2008,2008,False
+15001,DEPARTAMENTO DE BOYACA,TUNJA ,0433 de 28 Junio de 2023,2023,False
+15832,DEPARTAMENTO DE BOYACA,TUNUNGUA,100.01.006  Agosto 31 de 2016,2016,False
+15839,DEPARTAMENTO DE BOYACA,TUTAZA,10 de 31 Mayo de 2012,2012,False
+15842,DEPARTAMENTO DE BOYACA,UMBITA ,"020 de 22 Diciembre de 2015
+001 de 22 Febrero de 2022",2022,False
+15407,DEPARTAMENTO DE BOYACA,VILLA DE LEIVA    ,001 de 31 Enero de 2021,2021,False
+15879,DEPARTAMENTO DE BOYACA,VIRACACHA ,021 de 05 Diciembre de 2021,2021,False
+15897,DEPARTAMENTO DE BOYACA,ZETAQUIRA,021 de 30 Diciembre de 2021,2021,False
+15466,DEPARTAMENTO DE BOYACA,MONGUI,"011 de 30 Diciembre de  2017
+004 de 18 Marzo de 2021",2021,False
+15820,DEPARTAMENTO DE BOYACA,TÓPAGA,"031 de 29 Noviembre de 2020
+002 de 24 Febrero de 2021",2021,False
+15755,DEPARTAMENTO DE BOYACA,SOCOTA,"017 de 31 Agosto de  2017
+004 de 17 Mayo de 2021",2021,False
+15676,DEPARTAMENTO DE BOYACA,SAN MIGUEL DE SEMA,"003 de 28 Febrero de 2021
+ 020 de 06 Diciembre de 2023",2023,False
+15106,DEPARTAMENTO DE BOYACA,BRICEÑO,"025 de 28 Noviembre de 2013 
+032 de 26  Noviembre de  2020",2020,False
+15580,DEPARTAMENTO DE BOYACA,QUÍPAMA,022 de noviembre de 2022,2022,False
+15542,DEPARTAMENTO DE BOYACA,PESCA,017 de 15 Diciembre de 2020,2020,False
+15696,DEPARTAMENTO DE BOYACA,SANTA SOFÍA,"026 de 10 Diciembre 2015
+021 de 19 Diciembre de 2020",2020,False
+15686,DEPARTAMENTO DE BOYACA,SANTANA,"024 de 30 Noviembre de 2017
+
+019 de Diciembre 2020",2020,False
+15757,DEPARTAMENTO DE BOYACA,SOCHA,017 de 29 Noviembre de 2016,2016,False
+15176,DEPARTAMENTO DE BOYACA,CHIQUINQUIRÁ,027 de 29 Diciembre de 2020,2020,False
+15681,DEPARTAMENTO DE BOYACA,SAN PABLO DE BORBUR,029 de 28 Noviembre de 2020,2020,False
+15131,DEPARTAMENTO DE BOYACA,CALDAS,"015 de 30 Noviembre de 2013
+021 de 30 Noviembre 2020",2020,False
+15600,DEPARTAMENTO DE BOYACA,RAQUIRA,"022 de 17 Noviembre de 2020
+018 de 23 Diciembre de 2024",2024,False
+15236,DEPARTAMENTO DE BOYACA,CHIVOR,"025 de 28 Diciembre de 2018
+020 de 04 Diciembre de 2020",2020,False
+15507,DEPARTAMENTO DE BOYACA,OTANCHE,017 de 16 Septiembre de 2019,2019,False
+15469,DEPARTAMENTO DE BOYACA,MONIQUIRÁ,"011 de 2012
+030 de 18 Diciembre de 2020",2020,False
+15380,DEPARTAMENTO DE BOYACA,LA CAPILLA,"027 de 2008
+017 de Diciembre de 2020",2020,False
+15531,DEPARTAMENTO DE BOYACA,PAUNA,028 de 17 Diciembre de 2014,2014,False
+15572,DEPARTAMENTO DE BOYACA,PUERTO BOYACA,023 de Diciembre  de 2016,2016,False
+15185,DEPARTAMENTO DE BOYACA,CHITARAQUE,036 de 22 Diciembre de 2013,2013,False
+15632,DEPARTAMENTO DE BOYACA,SABOYA,021 de 10 Junio de 2006,2006,False
+15047,DEPARTAMENTO DE BOYACA,AQUITANIA,032 de 24 Noviembre de 2017,2017,False
+15051,DEPARTAMENTO DE BOYACA,ARCABUCO,022 de 29 Diciembre de 2018,2018,False
+15368,DEPARTAMENTO DE BOYACA,JERICO,008 de 31 Mayo de 2023,2023,False
+15362,DEPARTAMENTO DE BOYACA,IZA,Acuerdo 008,2023,False
+15293,DEPARTAMENTO DE BOYACA,GACHANTIVÁ,"013 de Noviembre de 2018
+018 de 30 Noviembre de 2020",2020,False
+15272,DEPARTAMENTO DE BOYACA,FIRAVITOBA,017 de 15 Diciembre de  2020,2020,False
+15491,DEPARTAMENTO DE BOYACA,NOBSA,026 de 20 Diciembre de 2020,2022,False
+15223,DEPARTAMENTO DE BOYACA,CURABA,20 de 01 Diciembre de 2022,2022,False
+15183,DEPARTAMENTO DE BOYACA,CHITA,034 de 30 Noviembre de 2017,2017,False
+15092,DEPARTAMENTO DE BOYACA,BETEITIVA,"019 del 29 Noviembre de 2016 
+010 de 04 de Septiembre de 2023",2023,False
+15798,DEPARTAMENTO DE BOYACA,TENZA,019 de 30 Diciembre de 2020,2020,False
+15022,DEPARTAMENTO DE BOYACA,ALMEIDA," 037 de Noviembre de 2012
+
+025 de 30 Noviembre de  2020",2020,False
+15109,DEPARTAMENTO DE BOYACA,BUENAVISTA, 028 de 10 Diciembre de 2013,2013,False
+15212,DEPARTAMENTO DE BOYACA,COPER,"004 de 04 Mayo de 2015 
+026 de 05 Diciembre de 2020",2020,False
+15226,DEPARTAMENTO DE BOYACA,CUITIVA,"015 de 31  agosto de 2017
+020 de 29 DE Noviembre de 2020",2020,False
+15296,DEPARTAMENTO DE BOYACA,GAMEZA," 023 de 07 Diciembre de 2012 
+009 de 30 Agosto de 2022",2022,False
+15322,DEPARTAMENTO DE BOYACA,GUATEQUE,"22 de 2017
+10 de 27 Mayo de 2021",2021,False
+15325,DEPARTAMENTO DE BOYACA,GUAYATA, 013 de 27 Diciembre de 2021,2021,False
+15401,DEPARTAMENTO DE BOYACA,LA VICTORIA," 023 de 23 Diciembre de 2016 
+017 de 8 Noviembre de  2022",2022,False
+15442,DEPARTAMENTO DE BOYACA,MARIPI,"001 de 13 Enero de 2014
+016 de 21  Noviembre de 2022",2022,False
+15464,DEPARTAMENTO DE BOYACA,MONGUA," 023 
+003 de 22 Febrero de  2021",2021,False
+15480,DEPARTAMENTO DE BOYACA,MUZO,032 de 25 Noviembre de  2020,2020,False
+25053,Cundinamarca,Arbeláez,Acuerdo No. 12 de 2020,2022,True
+25099,Cundinamarca,Bojacá,Acuerdo No. 020 de 2020,2020,True
+25123,Cundinamarca,Cachipay,Acuerdo No. 016 de 2020,2020,True
+25224,Cundinamarca,Cucunubá,Acuerdo No. 014 de 2020 - Acuerdo No. 004 de 2021,2020 - 2021,True
+25260,Cundinamarca,El Rosal,Acuerdo No. 20 de 2021,2021,True
+25288,Cundinamarca,Fúquene,Acuerdo No. 017 de 2020,2020,True
+25290,Cundinamarca,Fusagasugá,Acuerdo No. 100-02.01,2016,True
+25312,Cundinamarca,Granada,Acuerdo No. 008 de 2022,2022,True
+25386,Cundinamarca,La Mesa,Acuerdo No. 007 de 2020,2020,True
+25596,Cundinamarca,Quipile,Acuerdo No. 034 de 2021,2021,True
+25899,Cundinamarca,Zipaquirá,Acuerdo No. 018 de 2017  - Decreto No. 148 de 2023,2023,True
+63690,Quindío,Salento,Acuerdo No. 021 de 2016,2016,True
+63001,Quindío,Armenia,Acuerdo No.229 de 2021,2021,True
+63130,Quindío,Buenasvista,Acuerdo No.012de 31 agosto de 2010-Acuerdo No.22 Dic 23 de 2020,2010,True
+13212,Quindío,Cordoba,Acuerdo No.05 de mayo 26 de 2022,2022,False
+63302,Quindío,Genova,Acuerdo No. 030 del 21 de diciembre de 2020,2020,True
+63401,Quindío,Tebaida,"Acuerdo N° 019
+(Diciembre 27 de 2019)-Acuerdo Nro. 023
+(diciembre 29 de 2022)-Acuerdo Nro. 011
+(diciembre 27 de 2020)",2019,True
+63470,Quindío,Montenegro,Acuerdo No.013 Diciembre 24 de 2018,2018,True
+63272,Quindío,Filandia,Acuerdo No.017 octubre 28 de 2021-Resolucion No.099 nov 21 de 2023-Remisión acuerdo municipal No.015 de  29 agosto de2022,2021,True
+25785,Cundinamarca,Tabio,Acuerdo No.019 Diciembre 28 de 2020-Acuerdo No.004 mayo 31 de 2021,2020,True
+25797,Cundinamarca,Tena,Acuerdo No.039 de 2020 Act 31 del 2021,2020,True
+25805,Cundinamarca,Tibacuy,Acuerdo No.012 de 2016-Accuerdo No.014 de 2021-Acuerdo No.014 de 2020,2016,True
+25861,Cundinamarca,Venecia ,Acuerdo No.15 de 2020-Acuerdo No.08 de 2021,2020,False
+25535,Cundinamarca,Pasca,Acuerdo No 11 de 2020,2020,True
+25843,Cundinamarca,Ubate,Acuerdo N°17 de 2021  Acuerdo N00°1 de 2022,2022,True
+25269,Cundinamarca,Facatativa,"Acuerdo N° 107 de 2016     AcuerdosMunicipales182 de 2020 y Acuerdo Municipal 208 de 2022,",2022,True
+25175,Cundinamarca,Chia,"Acuerdo N° 107 de 2016     AcuerdosMunicipales182 de 2020 y Acuerdo Municipal 208 de 2022,",2022,True
+63594,Quindío,Quinbaya,Acuerdo No.007 de 2024,2024,True
+63548,Quindío,Pijao,Acuerdo No.004 de 2022,2022,True
+25297,Cundinamarca,Guachetá,Acuerdo No.014 de 2020,2020,True
+25898,Cundinamarca,Zipacon,Acuerdo No.012 de 2008,2008,True
+200,Cundinamarca,Cogua,Acuerdo No.12 de 2016,2016,False
+25214,Cundinamarca,Cota,Acuerdo No.15 de 2021,2021,True
+25407,Cundinamarca,Lenguazaque,Acuerdo No.05 de 2019,2019,True
+25799,Cundinamarca,Tenjo,Acuerdo 004 de 2024,2024,True
+95015,Cundinamarca,Viotá,Acuerdo No.17 de 2020,2020,False
+25035,Cundinamarca,Anapoima,Acuerdo No. 015 de 2022,2022,True
+25154,Cundinamarca,Carmen de Carupa,Acuerdo No. 001 de 2023,2023,True
+25245,Cundinamarca,El Colegio,Acuerdo No. 022 de 2020,2020,True
+25286,Cundinamarca,Funza,Acuerdo No. 024 de 2021,2021,True
+25295,Cundinamarca,Gachancipá,Acuerdo No. 021 de 2024,2024,True
+25599,Cundinamarca,Apulo,Acuerdo No. 007 de 2021,2021,True
+25781,Cundinamarca,Sutatausa,Acuerdo No. 007,,True
+25793,Cundinamarca,Tausa,Acuerdo No. 23 de 2019,2022,True
+63190,Quindío,Circasia,Acuerdo No. 018 de 2021,2021,True
+25745,Cundinamarca,Simijaca,Acuerdo No. 25 de  2021,2021,True
+25740,Cundinamarca,Sibaté,Acuerdo No. 19 de 2021,2021,True
+25743,Cundinamarca,Silvania,Acuerdo No. 13 de 2020,2020,True
+25769,Cundinamarca,Subachoque,Acuerdo No. 09 de 2016,2016,True
+25126,Cundinamarca,Cajicá,Acuerdo No. 12  de 2020,2020,True
+25430,Cundinamarca,Madrid,Acuerdo No. 15 de 2020,2020,True
+25040,Cundinamarca,Anolaima,Acuerdo No. 012 de 2020,2020,True
+25486,Cundinamarca,Nemocon,Acuerdo No. 21 de 2016,2020,True
+25817,Cundinamarca,Tocancipa,Acuerdo No. 23 de 2016,2021,True
+25645,Cundinamarca,San Antonio de Tequendama,Acuerdo No. 16 de 2018,2022,True
+25754,Cundinamarca,Soacha,Acuerdo No. 30 de 2020,2020,True
+25758,Cundinamarca,Sopo,Acuerdo No. 22 del 2020,2020,True
+25649,Cundinamarca,San Bernardo,Acuerdo No. 22 del 2016,2016,True
+66001,Risaralda,Pereira,Acuerdo 23,2020,True
+66045,Risaralda,Apia,Acuerdo 007,2020,True
+66075,Risaralda,Balboa,Acuerdo 005,2021,True
+66088,Risaralda,Belén de Umbría,Acuerdo 14,2017,True
+66170,Risaralda,Dosquebradas ,Acuerdo 33,2020,True
+66318,Risaralda,Guática,Acuerdo 011,2021,True
+66383,Risaralda,La Celia,Acuerdo 009,2022,True
+66400,Risaralda,La Virginia,Acuerdo 021,2021,True
+66440,Risaralda,Marsella,Acuerdo 025,2010,True
+66456,Risaralda,Mistrató,Acuerdo 012,2018,True
+66572,Risaralda,Pueblo Rico,Acuerdo 009,2020,True
+66594,Risaralda,Quinchía,Acuerdo 017,2021,True
+66682,Risaralda,Santa Rosa de Cabal,Acuerdo 071,2013,True
+66687,Risaralda,Santuario,Acuerdo 001,2015,True
+97001,Vaupés,Carurú,Acuerdo 006,2021,True
+97666,Vaupés,Taraira,Acuerdo 003,2023,True
+99773,Vichada,Cumaribo,Acuerdo 010,2021,True
+99524,Vichada,La Primavera,Acuerdo 020 ,2018,True
+99001,Vichada,Puerto Carreño,Acuerdo 030,2021,True
+99624,Vichada,Santa Rosalía,Acuerdo 020 ,2020,True
+73024,Tolima,Alpujarra,Acuerdo 020 ,2020,True
+73026,Tolima,Alvarado,Acuerdo 08,2016,True
+73043,Tolima,Anzoátegui,Acuerdo 17,2015,True
+73055,Tolima,Armero,Acuerdo 015,2020,True
+73067,Tolima,Ataco,Acuerdo 020 ,2020,True
+73124,Tolima,Cajamarca,Acuerdo 04,2021,True
+73148,Tolima,Carmen de Apicalá,Acuerdo 005,2016,True
+73152,Tolima,Casabianca,Acuerdo 011,2019,True
+73168,Tolima,Chaparral,Acuerdo 019,2017,True
+73200,Tolima,Coello,Acuerdo 019,2016,True
+73217,Tolima,Coyaima,Acuerdo 011,2021,True
+73226,Tolima,Cunday,Acuerdo 009,2010,True
+73236,Tolima,Dolores,Acuerdo 017,2016,True
+73268,Tolima,Espinal,Acuerdo 029,2020,True
+73270,Tolima,Falan,Acuerdo 017,2013,True
+73275,Tolima,Flandes,Acuerdo 041,2007,True
+73283,Tolima,Fresno,Acuerdo 015,2021,True
+73347,Tolima,Herveo,Acuerdo 021,2018,True
+73349,Tolima,Honda,Acuerdo 022,2021,True
+73001,Tolima,Ibagué,Acuerdo 0015,2021,True
+73352,Tolima,Icononzo,Acuerdo 14,2023,True
+73408,Tolima,Lérida,Acuerdo 019,2021,True
+73411,Tolima,Líbano,Acuerdo 027,2012,True
+73443,Tolima,Mariquita,Acuerdo 014,2018,True
+73449,Tolima,Melgar,Acuerdo 011,2021,True
+73461,Tolima,Murillo,Acuerdo 020 ,2018,True
+73483,Tolima,Natagaima,Acuerdo 011,2017,True
+73504,Tolima,Ortega,Acuerdo 021,2008,True
+73520,Tolima,Palocabildo,Acuerdo 14,2016,True
+73547,Tolima,Piedras,Acuerdo 015,2018,True
+73555,Tolima,Planadas,Acuerdo 013,2021,True
+73563,Tolima,Prado,Acuerdo 12,2014,True
+73585,Tolima,Purificación,Acuerdo 017,2021,True
+73616,Tolima,Rioblanco,Acuerdo 014,2020,True
+73622,Tolima,Roncesvalles,Acuerdo 37,2016,True
+73624,Tolima,Rovira,Acuerdo 017,2016,True
+73671,Tolima,Saldaña,Acuerdo 016,2016,True
+73675,Tolima,San Antonio,Acuerdo 0021,2012,True
+73678,Tolima,San Luis,Acuerdo 015,2016,True
+73686,Tolima,Santa Isabel,Acuerdo 007,2020,True
+73770,Tolima,Suárez,Acuerdo 016,2023,True
+73854,Tolima,Valle de San Juan,Acuerdo 022,2020,True
+73861,Tolima,Venadillo,Acuerdo 027,2020,True
+73870,Tolima,Villahermosa,Acuerdo016,2020,True
+73873,Tolima,Villarrica,Acuerdo 016,2021,True
+20,Santander,Albania,017 DE 2019,2019,False
+101,Santander,Bolivar,"020 de 2013, 03 DE 2021",2021,False
+77,Santander,Barbosa,"023 de 1998, 023 DE 2021",2021,False
+209,Santander,Confines,007 de 2022,2022,False
+132,Santander,California,29 de 2021,2021,False
+176,Santander,Chima,020 de 2017,2017,False
+307,Santander,Giron,"103 DE 2010, 017 DE 2016, 007DE 2020, 013 DE 2021        ",2021,False
+322,Santander,Guapota,018 de 2018,2018,False
+296,Santander,Galan,025 DE 2021,2021,False
+320,Santander,Guadalupe,017 DE 2014,2014,False
+324,Santander,Guavata,05 DE 2018,2018,False
+271,Santander,Florian,025 DE 2022,2022,False
+344,Santander,Hato,024 DE 2018,2018,False
+250,Santander,El Peñon,011 DE 2021,2021,False
+397,Santander,La Paz,017 DE 2018,2018,False
+425,Santander,Macaravita,013 DE 2020,2020,False
+432,Santander,Malaga,020 DE 2012,2012,False
+444,Santander,Matanza,"16 DE 2015, 05 DE 2016",2015,False
+468,Santander,Molagavita,017 DE 2023,2023,False
+524,Santander,Palmas del Socorro,531 DE 2020,2020,False
+547,Santander,Piedecuesta,019 DE 2022,2022,False
+573,Santander,Puerto Parra,026 DE 2021,2021,False
+770,Santander,Suaita,030 DE 2017 ,2017,False
+669,Santander,San Andres,013 DE 2018,2018,False
+673,Santander,San Benito,25 DE 2018,2018,False
+745,Santander,Simacota,"026 DE 2020, 029 DE 2022",2020,False
+755,Santander,Socorro,"020 DE 2018, 531 DE 2020",2020,False
+867,Santander,Vetas,021 DE 2021,2021,False
+895,Santander,Zapatoca,015 DE 2023,2023,False
+705,Santander,Santa Barabara ,027 DE 2018,2018,False
+720,Santander,Santa Helena del Opon,033 DE 2016,2016,False
+820,Santander,Tona ,"2006,013 DE 2021",2021,False
+276,Santander,Floridablanca,012 DE 2021,2021,False
+686,Santander,San Miguel ,030 DE 2021,2021,False
+298,Santander,Gambita,025 DE 2006,2006,False
+207,Santander,Concepcion ,"019 DE 2019, 036 DE 2020",2020,False
+211,Santander,Contratacion ,"018 DE 2017, 018 DE 2020",2020,False
+266,Santander,Enciso ,026 DE 2020,2020,False
+179,Santander,Chipata,002 DE 2021,2021,False
+190,Santander,Cimitarra,132 DE 2018,2018,False
+152,Santander,Carcasi ,024 DE 2020,2020,False
+255,Santander,El Playon,007 DE 2020,2020,False
+780,Santander,Surata,008 DE 2021,2021,False
+406,Santander,Lebrija ,019 DE 2020,2020,False
+368,Santander,Jesus Maria ,02-021 DE 2021,2021,False
+377,Santander,La Belleza ,024 DE 2020,2020,False
+162,Santander,Cerrito ,022 DE 2021,2021,False
+13,Santander,Aguada,002-012-2021,2021,False
+615,Santander,Rionegro,"012 de 2008, 017 de 2020",2020,False
+169,Santander,Charta ,002 DE  2022,2022,False
+861,Santander,Velez ,"013 de 2016, 011 de 2022",2022,False
+733,Santander,Sucre,"16 de 2020, 017 DE 2017",2020,False
+245,Santander,Guacamayo ,"030 de 2013, 010 de 2021",2021,False
+147,Santander,Capitanejo ,034 DE 2012,2012,False
+684,Santander,San Jose de Miranda,"016 DE 2020, 016 de 2021",2020,False
+500,Santander,Oiba,"049 DE 2008, 024 DE 2020",2020,False
+318,Santander,Guaca ,"019 DE 2015, 05 DE 2023",2023,False
+418,Santander,Los Santos,"008 DE 2022, 032 DE 2008",2022,False
+327,Santander,Guepsa ,"028 de 2009, 023 DE 2020",2020,False
+572,Santander,Puente Nacional ,"003 DE 2018, 020 DE 2021",2021,False
+385,Santander,Landazuri ,"006 DE 2022, 05 DE 2019",2022,False
+522,Santander,Palmar,"20 DE 2020, 01 DE 2021",2021,False

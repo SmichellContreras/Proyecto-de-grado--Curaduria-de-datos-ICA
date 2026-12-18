@@ -1,0 +1,10 @@
+documento,pagina,codigo_actividad,descripcion_actividad,sector,tarifa_por_mil,tipo_tarifa,articulo,motivo_rechazo
+decreto_0040_2022_regimen_tributario,20,,"servicios integrales de aseo y cafetería, vigilancia, servicios temporales, cooperativas y pre‑cooperativas de trabajo asociado",servicios,100,especial,,tarifa_por_mil: Input should be less than or equal to 30
+decreto_0040_2022_regimen_tributario,25,313,Aparcaderos,servicios,96,general,,tarifa_por_mil: Input should be less than or equal to 30
+decreto_0040_2022_regimen_tributario,29,5510,"Hoteles, casas de huéspedes y otros lugares de alojamiento",servicios,60,especial,17,tarifa_por_mil: Input should be less than or equal to 30
+decreto_0040_2022_regimen_tributario,29,5611,"Restaurantes, cafés, bares y otros",servicios,100,especial,17,tarifa_por_mil: Input should be less than or equal to 30
+decreto_0040_2022_regimen_tributario,29,9602,Salón de belleza y peluquería,servicios,72,especial,17,tarifa_por_mil: Input should be less than or equal to 30
+decreto_0040_2022_regimen_tributario,30,,,,5,especial,83,descripcion_actividad: Input should be a valid string
+decreto_0040_2022_regimen_tributario,30,,,,8,especial,83,descripcion_actividad: Input should be a valid string
+decreto_0040_2022_regimen_tributario,30,,,,10,especial,83,descripcion_actividad: Input should be a valid string
+decreto_0040_2022_regimen_tributario,34,,,,150,general,95,descripcion_actividad: Input should be a valid string; tarifa_por_mil: Input should be less than or equal to 30
